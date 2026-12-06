@@ -1,8 +1,47 @@
 {
-  "updated_at_ist": "06 Dec 2026, 02:25:52 PM IST",
+  "updated_at_ist": "06 Dec 2026, 11:08:18 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "06 Dec 2026, 11:08:18 PM IST",
+      "baseline": false,
+      "new_count": 3,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26 - News On AIR",
+          "summary": "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26 News On AIR",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVN5TzFFVnhlQUdTVXFhX1hFRUJ4TkJFTENDWHBoTXJoNEhSZFVzTGZPZmh2akFsaG1jaUtjTmJWSVhHQ0NPQXdsall3c3pTQWFOejVOZ1JNRjRLMlk4ME9aMl9VUFBBc0J6V0M1STlqalpma2c5ZVVvUGExOEZ0endwY1I0Z1lSMFFfR0VNbmRPN195LWxsWXBDeVRJTEVoMzRYWkhQSWk1REFRZnRCQUFiNnZ4cmdVVUM3aGVCUVIya21XbWcxbS1WU1ZjQQ?oc=5",
+          "source": "News On AIR",
+          "published": "06 Dec 2026, 11:05 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "State Election Commission lifts Model Code of Conduct across Andhra Pradesh - The Hindu",
+          "summary": "State Election Commission lifts Model Code of Conduct across Andhra Pradesh The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVkNZSTRGMlFMRlB0RjRtSXhZTDJzeWQ5cEgxeFJqNmE3cEYyY0dmTjZhblUweUowQzl3VVNjZ1plZ0IxVmlranV4TlUwSXlQS0NTblZfamtMWjVXX1FJNGhESENMWGZCZHNzMzBrQ3dFTlFSLVlBbi15TjVLYUJBd3FQemlFcXJNTmNQT3JmMUhtaHM5ZExQMmFpN0MzNFV5NXRybEY5NnZ1MEp5UzVEZzd3RHd4dTYtR0dzTTNyWVQyM18yaE5JdEpoSnhBcTlNWi1CQklEaFVOYUs2TUlIMXJod9IB6gFBVV95cUxPSDNqX3FIdmZHLXhpaW1DNlc0WVZlaWlIMTllS2FhcUt6akNiYU5ic2VLa2VwUWs0YTJFSXdKajBRZWNkcXMxQXdmWnBFU1ROYXJLWS1mbFFpSVFkVWU5NzN5Tl9NR0QybG9pVTl0VDFrMFBPdGd1b2Nfb21MWGJTXzZOWVVDY0JVd2h3RnZ4U09ZZnhjMl9BMHJqY0t3V1ZyOXVBQ0VVM2hwNGlMVC1mQVRpSzdhZEl0VG81Q1RiN1ZXaWtMZmpoRS1UOG81V1J0VzFBSmdBblZiZkJMQy1SWDBqaDFOSnRYNVE?oc=5",
+          "source": "The Hindu",
+          "published": "03 Dec 2026, 02:15 PM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "SC’s holiday bench hears YSRCP nomination plea, Pinarayi Vijayan’s challenge to FIR order - Supreme Court Observer",
+          "summary": "SC’s holiday bench hears YSRCP nomination plea, Pinarayi Vijayan’s challenge to FIR order Supreme Court Observer",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjZCTkFuNFZMbmJ2Qm5wWmM2M3dfZ19QcXBfT1lxdXlSVDB1WFVoYUtYNFVJaU1hZjFZYkNhWmY1cXN2c2dHV3ZJUWNKS0lYdzc2QmVkUnlyZGxoWjdRNVlhX1hOVzBYTlFOT0Z1aGZnaHBPb3IxdHlDMHY4YnZwTExqd3h5bDY3dmJJZXRESmVUbEpQQkNkMTR6bHJtaE5PVU1iV0hWajJtY2xfOTBrTnB2alBRRXNkSVdBM0Z3?oc=5",
+          "source": "Supreme Court Observer",
+          "published": "21 Oct 2026, 12:07 PM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "06 Dec 2026, 02:25:52 PM IST",
       "baseline": false,
@@ -14792,45 +14831,6 @@
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTXNPZnBKcDMyQXBsUkN1OVBNVEIyNE1rRmRObXB5Q3pUQnQtNVhJeGRTU0RmQ1BnSDhRb2xFcEhFMm10TllNSUNxMDNkY3g5WXRkSXVGalR5VnYtUC1ETEhIenJXNXhEajFlWC1nNzI1cHc0eWtCWnRpdTJ5SzBQS2NEaVI5QkVGT2tmY3Z5aEc4Znc3YXpQM0FPVlVXV1MxZFFlRzFIQ2U5NUo0V2hRZWZFb0RMQVRNckhscGlkR25wd0ZUZURVWk5zbGRjVUpsX3JYWS1JSDctcWNrRklBVlIzS0l6MDc2N2lNRzFNVzA1N3NlT0thVkkxTnLSAYICQVVfeXFMUEdXQ2NWRVBmOFJiOEtPbTlaNU5qdklPT3VodVk5YnZIQnFRcGtzdUdwQTllUnFtOS11QUlXQVByQkdmT3pWLUw5dmhpZldLLWQ1MUplY0ZJMWNXMlA5ZjBFMTFhSTQ1QXlQak1ORS1aZTRFVWNIUXEyYXdmME05aU1wNHdzb1pWQlQ1Tm1Fbm91N0ExLWM4cG1sNS1UekZxcVNDSWR1d01rMWl5Q3ZoYmtYX1JSSy14UE4wS2NOVEx3dFl3RUpMd1RpekFZV2NNbFQzNklqWXVXZUU1dlRmNHNPODJRNGZmTVhNVldPTUwxUnZlYS1zRG9FNkRsbGNEeGhn?oc=5",
           "source": "ET Government",
           "published": "16 Mar 2020, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "15 Nov 2026, 11:06:04 PM IST",
-      "baseline": false,
-      "new_count": 3,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Kotia panchayat elections poses fresh challenge for Andhra Pradesh govt - The Hindu",
-          "summary": "Kotia panchayat elections poses fresh challenge for Andhra Pradesh govt The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVGtsOTJDem5zV2tha3Y3VUNBOEpmX0hVLXhldkdJZjdYM3RQclJFcjhWaEdhdHR2cmdTRVY4cFQtUWNLMmhRaVcwdGgxTDRsTDY2T3JnQ3BIY04yUk9hUGF0UnRNVXo2cGZNZEdzWEpmbEhZWWhQZ3FTcjRTTndfUEZ1Nkk4Z3hFbzI3ZW44M3lWVlhQYS1ES3l4Q0VqRmdXU2xBeTdNODZpMlZMdllvZHc1VGt3VlhKakU3d2NCcTJ5dnltMnFURElDVDlVUnhEWVBFNVJNV19OdjA5MmfSAeQBQVVfeXFMT3BvYUVJbFZ0aTFKZTdsaXF4QVc1OHlraWVKdzFGdWg4cEx6QkMwZzBBSGJLNUNXMEpPTkpRMlI5WHRnekRJRU5IQ0h2aS1JdV9YNXRNT3ZvcFNLTVRNRHB4V21TQkNBLXFHV3BvQnQ5RVMwNTk1LW1oOUUxd3RzSTdvd0hlQ3BibDNlYTNkS3Z6Yjd6UVR1S19wU19NSjBVcFJJVG1xaFV2SThKMFp2YjlYWjhSdndja1g3NXp2NFNyOWVDdWZlamZPUkltMWJWeWZMcUZxQldBaXItRHBuU3h2ejQw?oc=5",
-          "source": "The Hindu",
-          "published": "15 Nov 2026, 02:14 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh: YSRCP alleges irregularities in local body polls, SEC issues directions - ANI News",
-          "summary": "Andhra Pradesh: YSRCP alleges irregularities in local body polls, SEC issues directions ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObzJJTWJDRnFJRkJuV2QtNE9yM2U2NDFkdk9yQmx6eUhFUTF3X0YwZ3JWV1FzS0xfMzlGcXNaaTZzMGdSQmF5MnpsLTBZMUJmN0U1a19JdXN4TEtkQ3AyQUNZZzBkUktiS1VONnoyOGJCb0U3QVlTMWRJOVptQVdCQWJjUlN1dHhkQnVaT2dmZ19LSGZIbXpVazRKeEVSTWgzQ19yQjNONU9ZQy1HZXVVdjJ6N051MmlkVElrQlFwa0llVDRLVEZWU05uU3c2SWdWRF9sMklUYkNSZzVyRUE?oc=5",
-          "source": "ANI News",
-          "published": "04 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh CM Jagan Reddy’s party YSR Congress sweeps local body elections - Scroll.in",
-          "summary": "Andhra Pradesh CM Jagan Reddy’s party YSR Congress sweeps local body elections Scroll.in",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY1RvRmgyMVVoZlZPVnpnV044dTYyQ2ZjbTRSOGpJdHVGSUttaXIyaDlNYURvX0lmTm5sSk1IeFJEUDZTa21DOG5jdFRrZU5XOW94bkJqSVFsVGU1OUFMaTdXb01QOHQ0TktmQkhpUUk4VDVETURNYUt2TDlCb2xwc1lqTlF4ZE9Mb0xiMlJHSGtzNnlxV1NUVmNJUTVpUnFPdlNYNlUwcnlYRWNjbXhr0gG0AUFVX3lxTE5Ebl9pNGEzWm1ZMzQ0cEVKSDFGUXNHdjFRVVMtN0I4aHV6OF9ZR1ZqaWE5eXB4R3BfNDNoOWJfVGQwX0hSeVRxY01oZF9nVnNDWlpVOE0xVnkyOEdwZDdDVkZCSkYwaHd0dkF0MDdncE5hQjZ3c2FtclczeW00cWJ5d2R3Vk9KRDRxcnFBdXQ2TlM0VnpSVG9UODZ6UnV0ZE16Z3RXQnk2NGxxZ0t1aTNEMldEbw?oc=5",
-          "source": "Scroll.in",
-          "published": "20 Sep 2021, 07:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
