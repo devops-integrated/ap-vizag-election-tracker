@@ -1,8 +1,77 @@
 {
-  "updated_at_ist": "07 Dec 2026, 09:41:57 PM IST",
+  "updated_at_ist": "08 Dec 2026, 10:31:17 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "08 Dec 2026, 10:31:17 AM IST",
+      "baseline": false,
+      "new_count": 6,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "40 villagers leave Garapadu following post election tension - The Hindu",
+          "summary": "40 villagers leave Garapadu following post election tension The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU08tcG4zU2NnLXk4OHB6X3kyVV9IM0RFUGlfX3FIWmhMTld0S3Z5X252LWtoUkNpWVRWSHB2Y1pzU1RvOXhFUGluN1A1RWh4cDczd01WWUN6bHlySllKUkdHYzItaUI2d3pNRlAzbHhuYV96aDg2dkg3a2cxcEVxcUxvSHBQeVF6NlNlR3B1d3NtaWdaOGROTnRYNW9qQS00bHRPNDYta1g1TmdUZkE5Qk1teUNSZTRXekRMQWNtSFNESE9pWUZFNDBNNTk2UdIB1AFBVV95cUxQTjFuVjZrU3I4YWRSN0ZmU1hMRk5iNWwzZmRpekJtb3JlOEFvQllBS19heVRoNWVJMmxad2lJMFJhbnpUVEc5QXMwYW8zR2dabk1BaDFIZWM2b1N4YXZzWmgyeEwxSEV6aWdvM3R2Q2QtbmRpdG93RkVKMU1TbHQ1YTk5X0RaN1Z3by1nZTNqaklOQ1ZKZy1ZUy11a0lNR0tOQ2xNanVaLXVVQ1k2QjBpajRmVHNGSWZaZi1Pb1ZhTmRIcURFM0JGRFctb1AyUkt3MDlSbA?oc=5",
+          "source": "The Hindu",
+          "published": "07 Dec 2026, 05:13 PM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "A.P. government increases incentives for villages which unanimously elect Gram Panchayats - The Hindu",
+          "summary": "A.P. government increases incentives for villages which unanimously elect Gram Panchayats The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVVVuOV9Jb2MtelZwTUJXOEhlTFlpMnVoM0Jjb2ZBTnhoWWFKRWRpd184dHdwUTYwN0poODlmNGlsZWMzMkU5TDhmMkFyOWlGeTcwVUpTbk1LSi00YTN4cURsb21CbzJNaFJPbXR6ZmpTSDJxVUlodXhJVXBtbUhRbmViOUQzVWxZNE5iR3Zzbk9qU0QydXFlbjA0WUN0dkVKZEkwRGpmbUhxM25pUXNGMEZteVRoaWpDbzk3X0p3Ry1xbFJnTzZteWRhMVhiMXFfNENGWTlGVm9tZE84MzduVm1KMTBVcG5DcndHNEFfUFR3LUHSAfoBQVVfeXFMT0tkYUxzY1V6eGJpQ1YwSFQ3bDRZMTVBOWR1dGRicXVUeGRSSkh0a1pRWlFtMkw1eHNfbmtlb3JRWkNKcUYxcXZZZms2TEhmVHAxcUNiWlI2M0o2WXhNX0hLVTVOdmxnaEpaamRyRjQyS1ctdHJkb2FwTTk1UFJHM0Q5XzJ2Tm9UeXhFOW85Q3ppbXdtOXByRGoxYjlOZlM4UnhicHotb3RIRGtKUXZJbGUzS09LM2dHOEwzYlZRTlk5MnRMRkVpTnlfQlIyb1ZnSXIyZEtGNjNlX3c2MUI0RVA2bFhVcmZ3LWV6YzdpbW5NSFAzcjlVUWZTUQ?oc=5",
+          "source": "The Hindu",
+          "published": "26 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "After women’s quota, Naidu pitches for ‘One Nation-One Election’ - The Times of India",
+          "summary": "After women’s quota, Naidu pitches for ‘One Nation-One Election’ The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVRFcVBJaGpEUWRYUG1LNWNGS3Q1Ync4ZERsZGhtSkRPN1hLZm1KR1NYRklVRGRZOFQxOHdZYVdqaHRkSkIzcFhmNGlNOHBTQUFFdXppQ3NKNXRfaC10MklZQWo3ZmtSNkdOSUw0aXU0UnQ4Zm1DNXNDVmNIMG1ENjFMOG1kdTVZQTZwVnRDWWozeklUNlFTUlM4Q0tjb0hVaHp2eEkydFRRa01QVThKR085Y2tXUHZYNVBHWXN1MzhiTmlQUXFTaGpUb3NuZWZ5NjNUc9IB2gFBVV95cUxQcWc1TGF5dWo0WjJJcnBJWGF4ODg2ckNORkZxNW5vUW1TUTNua3I4VmVQeDJ6ZzI3VXdPRUR3N3dETHlDYmF3TXE5YXp1YnNLYTU3c3duOG9sV21XSTZienM2RjhLQ3pFcDRZc1o4UjZBbHVULWRDUTJ5cEZfMVBCbU80UFFLdHlQUjM2TXNMWEdoWE5UbmlGT3NuRWxWRFQ4T1Z5RHpPcFRiMG91Y2JEVmFiSHVQdG1oUXh4Mm1LVEsySmo3amFrdVgyMHBVeUlwVUExcFhMbTFHZw?oc=5",
+          "source": "The Times of India",
+          "published": "08 Dec 2026, 01:21 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh SEC halts election process for 100 ULBs after Supreme Court order - The Hindu",
+          "summary": "Andhra Pradesh SEC halts election process for 100 ULBs after Supreme Court order The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQkx0bXNlTGNZMGl0dDBNMWZJVEMwU3Y0YV9ZTjJmcEFaTUE5Z2hvTlEyTHFNRnRtOHQ0NmU4WV9iVkFfQ0E2RFB2VGZMdGxXNm44eUloVnZ0Z0R3RUhWSkNabVRENmxFekhMOVI1LXVEdDZiRHIyU2JBeXRwcE82Q1V6TUVqYTViOEk0TllGbjcwdmRyQk5jd0dvNmNpVHRBRFZTVjdPT1Y4X21rb2VvWkFoRW13MDFBQzNIQkc0eG9Hd29rTGdybkxESFBlQlhXYVlHWklhZWZ3WTBPNk1oZWZSZlFqVWZi0gHvAUFVX3lxTE5DbTB5U2dEUmZUOUZxVmE5SDN6VHBBNk5sMGNWRlE4LTVuZm9wNW9DYTQ5M1YzcDNuZHNFSTdqc1hQU00zdlJneEc1UlJvUEgyVVUwd3dqeVdOekJyS3JacUh2YmRQQkdLYzBPUGYxZXRfck5lOWlxUkE5U05MRzgyYWtKdHo5b0lHQWJ4Q2E3ZkxtY2JzcmM3NjRDOXBxTkcwbDVBeTd6RS15Z3dTMmpKVmdnV3E2RWhRM0QwZjJWRnR5eXpWcDZSYnY4YWc4WXJNbVlraDlaVjgwdTV1VFJ0MEdiMEl6S0dRSXp2b2pR?oc=5",
+          "source": "The Hindu",
+          "published": "21 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "What NDA’s clean sweep in local body polls means for Andhra Pradesh politics - The Hindu",
+          "summary": "What NDA’s clean sweep in local body polls means for Andhra Pradesh politics The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYUh2TnNkNzVPOFViYUZyTC1VLWw3bExfbWJpWUJtMmV0WmEwa3Y4NzBRU0tLRXVyakVfYWpQX1pKdVM0UkRJcWpmZHJia0c5dmljb0JOdUFOY1dqdlBQMHdCV3cxaVU0Y1M2Z2QwclN3ZXdzSHMzR1lxTzRDZktvZlpaTkQ1aEVQbC05VHdGMDNRV0JmWkNhZVRzczhmVXVoaUI1aUR4anBGZVpjb1NBbUdycEkyNzhaQjU5VlktaEoyMXNGbWJ5M20yb1kybWFpdVk5UGpYT3JmemU4aXNCUjh1d9IB6gFBVV95cUxPVWd5UFU0ZmRhSkxIRktSQlI3N1V3OFVCRjFzWEdvdGwxU2ZxNmVZUEZPa2xyREE3UnJ1UXpUS2M5SXg0dmhvRXZZX3I3YmFNNkFqczBkc0dqa1lRdFJ4T0N2VmFrNmo2QkxQckNuQm13OHZTYXRGdzdvZmNpXzN0cV9fcGlfZGI4ZWhReTFTMmFfcExhSlVGbENxeW9PZHJ5X0NsQ2U5aUtTTm00ZzlUelBueG1zVUprekV1QVFnUTFsVW5JUGxXM0pqalJoTk5ETmJicDA0NjhiQnVuWlNZTFVkOFRHcXZPUkE?oc=5",
+          "source": "The Hindu",
+          "published": "05 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "NDA leads local bodies elections in Kurnool, Nandyal and Anantapur districts; YSRCP wins Nandikotur - The Hindu",
+          "summary": "NDA leads local bodies elections in Kurnool, Nandyal and Anantapur districts; YSRCP wins Nandikotur The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHdPeUJRS3Jmd082WGxkOHpUWGlyVTZuQm5tVE1KekVkR2J2dGVvNDlHaGV6eVBjYlRKOWVYUS1iSzRnd2tvQm5GenhOblM1UzFGRlo1YjJ3eUJvVTNSWTRYWjM2VkpXdEp5RnBFa21nNTlQdy1xWUhxTGFaQ1hWZXV5ZzNWaU1KTnlwX0FJckdVMnpibFhaZ3RscFRTQWxGQ016UWVobWxKZTdjWUZvWkROQkdzRkt3dDRxX19aZGZYNm41bGptMWh2WEI0eUJ3dlMzRlZwbGRJUDZmLTZMeFFsbFFoTHVOTnRPUk1XRF9xdUtn0gH7AUFVX3lxTE9lSjRrejFvSTBnaGxyN1FsT0c2c3JJZks5VWlQM1c0eHpaaS1sT21rbUtMdGMtTGMwVjM1WC1MMkE0Q1hkZ05lZVRLUnREcV8tUkR0c0NoQXlfY1lTYXk2eWFqSExMMkhWNU1YNnc1c2FfVXpqTzBLRVYybklzUi11NmE0em50NlB4LWxJR3JKcGtfc0J1dFo5anV6ZnRYQ2JiSGh0aFpNdDJIRTA0S1lfaTczeXZXVUNkRnlBeEppM3J2MWJEZ3NfUzdFTENZWWhJUEhreU1URzlGSkpRNXJhUkI3UFpGVWRNS0s2V3Z2NEd4TzBHRzdSOGlZ?oc=5",
+          "source": "The Hindu",
+          "published": "03 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "07 Dec 2026, 09:41:57 PM IST",
       "baseline": false,
@@ -14583,155 +14652,6 @@
           "source": ": : AP State Election Commission : :",
           "published": "14 Oct 2026, 08:26 PM UTC",
           "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "17 Nov 2026, 12:27:14 AM IST",
-      "baseline": false,
-      "new_count": 14,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "AP SEC Issues Notification For 2nd Phase Of Gram Panchayat Elections - Deccan Chronicle",
-          "summary": "AP SEC Issues Notification For 2nd Phase Of Gram Panchayat Elections Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUh2NjRTWXBBUk1KdW9aSFVfcEZEcE1QSXpMdjR4UUg2SnU3WlhFWVkydUhaZVljZkRKVFRjZzVRaTNPcjZhSHZLZTMwRHFWNFNSUGxDeUZHaVo5ckszWFBKM3k0UERDVHVQZG0xOS1lX0lEMDRTMG82d2plZkdYWG1hX09xSDZEdW9QbUFod0JhbW9jbDFIUUtDclhpUHpUUXczQUVRUGI0ZkNqdzlsWHhTaUZYVFVsMGoyUV8tREJ4NWUwUy1YdmNtTjByTVl5N1Y4U0J30gHbAUFVX3lxTFBiSkcza2U5Yi0wTkR1emY2WEdhY2I1MDBJNjh2azhDZ0c4UTBvUjRDdjk3MDZfbmVpUEZCYkd4bEFrRE05OWZPcEpMU01lcUdpbE04blh3ZDMtUkpxN2kzUEhhczVLUXBjMjBfbXU4NkF6Y0k3Q0ZBMHVjbkYyQ3lWTkpPbW9DZ2w4SW9xenJjY1FYLTVhQmd5N0d6SUpkeDJjcEt5ak1kNm81VkhycElrRnJRcWVDMkg1VGc1bXVISnNDRzhCWVBsUGgwVkg1R2JLOGFJR3NJSDQwbw?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "16 Nov 2026, 09:07 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Kotia panchayat elections poses fresh challenge for Andhra Pradesh govt - The Hindu",
-          "summary": "Kotia panchayat elections poses fresh challenge for Andhra Pradesh govt The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVGtsOTJDem5zV2tha3Y3VUNBOEpmX0hVLXhldkdJZjdYM3RQclJFcjhWaEdhdHR2cmdTRVY4cFQtUWNLMmhRaVcwdGgxTDRsTDY2T3JnQ3BIY04yUk9hUGF0UnRNVXo2cGZNZEdzWEpmbEhZWWhQZ3FTcjRTTndfUEZ1Nkk4Z3hFbzI3ZW44M3lWVlhQYS1ES3l4Q0VqRmdXU2xBeTdNODZpMlZMdllvZHc1VGt3VlhKakU3d2NCcTJ5dnltMnFURElDVDlVUnhEWVBFNVJNV19OdjA5MmfSAeQBQVVfeXFMT3BvYUVJbFZ0aTFKZTdsaXF4QVc1OHlraWVKdzFGdWg4cEx6QkMwZzBBSGJLNUNXMEpPTkpRMlI5WHRnekRJRU5IQ0h2aS1JdV9YNXRNT3ZvcFNLTVRNRHB4V21TQkNBLXFHV3BvQnQ5RVMwNTk1LW1oOUUxd3RzSTdvd0hlQ3BibDNlYTNkS3Z6Yjd6UVR1S19wU19NSjBVcFJJVG1xaFV2SThKMFp2YjlYWjhSdndja1g3NXp2NFNyOWVDdWZlamZPUkltMWJWeWZMcUZxQldBaXItRHBuU3h2ejQw?oc=5",
-          "source": "The Hindu",
-          "published": "15 Nov 2026, 02:14 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Kakinada Mayor race heats up, all eyes on JSP’s candidate choice - The Hindu",
-          "summary": "Kakinada Mayor race heats up, all eyes on JSP’s candidate choice The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHFJc2ZGS2lMcktUTlA2d2dNbWNzQ0pKRmZUT3Q1T0o4V3N2ZmlxOGNSaG85Z1BhbXdLLTdCUkNFWXpfTldsZENxY2xzN19US3pnZ21ZRnZyZWlKVWV1a2FHLXBnMFhzdXM0LWtZbHF0QkFkS1lBNWpuTXlGMDBCcEpzMmoyZ002eFRxSHMxb0M4UTNaN0RlM3hWX0xYOUxEc3o5T1ZpQnRReVVxenFNVmI5ZDFIeUdmN3duZGVWQW9ueUljbUVwXzhQYTNlNnlqckHSAdgBQVVfeXFMT1dRTE9pcGdVTlpkUW50bDFZbGw1d2ZpV2o4a1ZuaDJPZlVEd0R5ZGI1YTd4bWNjZW91TWlQODAxRnQ5MmE4VjhjOHplSDFkd185YWVybjFGYVVmSGgwWUFTSGxZeTE1TERQdXpBT2dFOEVYMHRYZnppSTM4bjB5eHVSbTdCZkNyRmxtelpLUk5zRlZjSjc4ZDEwTVhmMzlzcnczMlVjNjcxb1piN3BLWV9EYktOWlZRWmh3enMzWU1La0szUGFzRE1zM2otNjdqNXhKbi1DcGxB?oc=5",
-          "source": "The Hindu",
-          "published": "13 Nov 2026, 03:58 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "SEC announces Nov 26 polling for 23 urban local bodies - The Times of India",
-          "summary": "SEC announces Nov 26 polling for 23 urban local bodies The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3I3dVNDSl9OZEVBa0R5ckQ3UEljZkw0ZGpQRkRLRElWQThjV09hSDFOZFdtR3F5VmhyRVZVS3RwTnF5V2RnUC1PRU5hNTJSV0YxSmMxMWRVWnBBNDlYN0VGdlZTR0hwRDRHbjRBYmRzNjU3RVJhRG9RTlUzbXE2Q0xnQ1JRTXVwV1gzVENVTElQWVVTT25mS0ZhLS02aDNUNUMyQ1NpaTM5OVEySkpzaXhvQnpFUGkwRGIxRnRyLWg3QllEbEUwTlFnanPSAdIBQVVfeXFMTkc5MnluRHhaa21leWhDelNYZjZyVW5hbjVpdkNTMU5KSnJnV1VXLWR0bW9rTnI1VmtoTU1OZ1V6amczN3l4akdDZFgxS0pQQzVscnJfMmJtdXg3eGM1RHc4cEZoU1ZHVzVSWWNUX2JmaTlFaUg3RnRGMkpYNlF2dk84a0tONk5Vb05naElpWDE2b01SMUF5Um85WUd3alZwdUkxN01mZDZUajZMeWxfZU84UkFLVWNGOGZRZEM5bjFzZlpQYjFOaENRVkxUZms0d2V3?oc=5",
-          "source": "The Times of India",
-          "published": "12 Nov 2026, 05:23 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra local body election results: TDP-led NDA leads in 62 municipalities - The Federal",
-          "summary": "Andhra local body election results: TDP-led NDA leads in 62 municipalities The Federal",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2tiVWFXQWNURGF4UlY0dWFJSklETjVjMmZ4MzZGMjB0ZS1oQW1YMjZXQmFZZ0Z3Yml1dmVCczViOENCS3dSNm12ejZlZjVYVGVTbFBUbWJuRkM3MjZERXNyRENjNGg1SWNuNlZLOERNcFVTVm1xZXZQQlY0T096cFRpdFI4S19PZWJ5Q2xvQnkxM3FJY2cwM241V2NDREhtSnAw?oc=5",
-          "source": "The Federal",
-          "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "NDA Alliance sweeps local body elections with 58.9% vote share: Andhra CM Chandrababu Naidu - ANI News",
-          "summary": "NDA Alliance sweeps local body elections with 58.9% vote share: Andhra CM Chandrababu Naidu ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQXVNWkR1YVJvYnIydF9qSVE1WXVrTUJzcjcxMWVqVFphU08tQ2JlM3FOX0t2bG1ZcTZXQ2V6RzN2VFR1MTdhOHR4c3ZqbGF4ejZKSjl1QlRUcUV3dERXU3dvRU1RSHJackktMlNYSlFqYk5uTHNQWTFFRDlyZlFiSWctVTZPVHhiRkNzUF9xeV92ODR5N3llX0tRZWQxSE9KQ1BKVWtEa2ljemQyUmV4TG96M1BkcUp1UU8zMU5QSnduemJCWWgwSkhKal9SNlZieGI3QkRFZldUZE0yTUcxd0Nn?oc=5",
-          "source": "ANI News",
-          "published": "09 Nov 2026, 11:01 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Elections for 23 ULBs in Andhra Pradesh to be held on November 26 - The Hans India",
-          "summary": "Elections for 23 ULBs in Andhra Pradesh to be held on November 26 The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNzVrQXUwaTNCbW9hZlExUXNYanBCUXhnRURzUzFhRHVlNXFyWHNwR0Jwb1pscjRVUHlGN0ZuTUNzdGRCek11OUVGZ205YnZ6emdWNnlzTEVGYWZ3LWVGRkFURW50c3llQ080R2xrWWcyd3pJOFE2YU1Ick94VGlTWE01dmVrMVhnQk9Rc20xWDNpSU9kMXdONDA1VmtQSlpOWnRJQkdWNklfa1VzSzVtWXBRVk9XLUhnNjFMMk9BX3c4Zw?oc=5",
-          "source": "The Hans India",
-          "published": "12 Nov 2026, 11:16 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "YSRCP Demands Free and Fair Gram Panchayat Elections in Andhra Pradesh - Asianet Newsable",
-          "summary": "YSRCP Demands Free and Fair Gram Panchayat Elections in Andhra Pradesh Asianet Newsable",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNC1udlE0SzNnd2QtM0ZRSGM0S0pfc3dQWHFwN21HUGI5dmVWVGVfblFDU0FBUkd4OE1qYzdQNWpsRWtybVN6LVctVkpkd3pnbDRLMWhXLXBsWHV0ZWtpYVBxWXpNTGlkWFctcmZtcXRPNVdZSXgwSndfRWpVYjYyUnplUFBPcjRnZVZVTG50d0NVWmt6MlhGVjZicmpWU3JiZE1Mcl9Edm9zNkpxQ2NCT0dGMHlmd3hmX2VpcVNZN01mTmg5M0ZPZNIBzgFBVV95cUxPem80dFdva3h1akxEOEEyRlF0U2ZfWUdsZHRXUlUtM0g1dGg2aDdzX0R1end6d1VtanBGVFBlS0VGWGlqR0ZGQVdBaXNrNGJ4dnlKbDlZVU1jV3dKMVhvZkpLOUFWN204WXR6aDctUTZrVnBVeEN6QW90T05scTFIZXNsSjBxYnRRVzVZWElPdkFJejM0d3pIcUhyLUludFFycG1QMXFsTF9WYlVRbUtDdFRCbEJ1TVBSM0VKVkg4ZGVjWFNQc1ZYalY0d3dQZw?oc=5",
-          "source": "Asianet Newsable",
-          "published": "13 Nov 2026, 05:30 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Women Outnumber Men, Nearly Half of Polling Stations Sensitive: What AP Panchayat Election Numbers Reveal - Telugu360",
-          "summary": "Women Outnumber Men, Nearly Half of Polling Stations Sensitive: What AP Panchayat Election Numbers Reveal Telugu360",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaHVmdUdmakZGc19qeGY3cHBpQXlWaUtGcTM3MlgzeE1WeERnRmJtdTl5S1g1NWZRclFQN3hzWXZ5cWtsbmo5a0xkR2pEN0habEZVTGNWaVFJcGdYUTIydlV5a2lzNTMwdnJ2VlVxNUhsQjU0bTdRT3lNWkN6YmllU0ZUdDZxbDdEZUppMXVMM2hkdzdsSE4yUHBpbXEwLUFHdDF3aGoyYTVEeHRFdk9vR1dtTzZ0SFlMVWtlTHRpSGw2ZUJfcVgwcXZn?oc=5",
-          "source": "Telugu360",
-          "published": "13 Nov 2026, 08:51 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh local body elections: TDP-led alliance wins 2-3rds seats - NewsBytes",
-          "summary": "Andhra Pradesh local body elections: TDP-led alliance wins 2-3rds seats NewsBytes",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmR4Rkx5S09yLW5lZWFZOUFnSktXaGJZSllzdnFqR0pNOHh3S0FSOXdFSGlndzA2bVBVSFNnVFN3YUVDZlJzWlFqVDhKeS01bHg4QkF4M2dkVk1RMFNsekNxYjB6aXplSWpWSlZCVmJSSlBCVF9aei1VWERFZEFzODlib19rcTNNU005UnlBUDB4Wl9CZjhLa0xB?oc=5",
-          "source": "NewsBytes",
-          "published": "09 Nov 2026, 06:33 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Nominations for MTMC, Bapatla, Narasaraopet and Ponnuru Municipality begin today - The Hans India",
-          "summary": "Nominations for MTMC, Bapatla, Narasaraopet and Ponnuru Municipality begin today The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOUNBNU9FSFlWcDF5ZzBVSjFFNkZucGctMjJNd2NoN1BDOFJMalhjaVIya0dhNExwd2xJQ0Nab2t5cnBYNHhmbmNlOUJGbDJERVJtWGQxcXc5SW4yd096TkFRYUlJWmV2WGEyTlFOVXV6ekRQWFZCMEVPMm1lZ3pIZVBscnFET0FOOVp4QktZVlhiVmZIT0dJc3BrdnlZOGMzZGgtckwza3Q1M1NVazZVTnZNY29Qb3d1YnBwNGlXQmxuazY4UkpiR1hB0gHPAUFVX3lxTE14NmxUN2g2QmZyMGV3NWVQNVZscldjV2k2enBfMFU4dmpoRmJIMkUwcmdvVVA1SmpvWWRJLVo3X3pSYnB6cU1ldDBLS0NpRGJIU2NvMjZDQUJDWXdVQVFSbXJtMDJnNGR3YWc5dmpvR1RUNUlqVmVsRUprY09jTmp3em1KTjNfc2QtUkdYR19LcjVfNGllZWVXaTNRRUhLdVBaLVlzeVM5aDJ6bkhRWGNCcGMzbkVUeFpTR19pTlhhRDlyanlHa1JHUER4bmlkaw?oc=5",
-          "source": "The Hans India",
-          "published": "14 Nov 2026, 05:19 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "AP ministers congratulate CM Chandrababu and Pawan in local body elections victory - The Hans India",
-          "summary": "AP ministers congratulate CM Chandrababu and Pawan in local body elections victory The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNWdpRE1UQnd2UUJXaGtMZWZJOXJRdjB1Yk1YZjBYTlUzMTZKeTRERkVwSTBFY194YkdBMVJ5bklXT1N5MS1CZk5wMTY1UHVlczhpQWg4MnpzOGdJM2RwamltZzFCVHBrZGpDU045OU1ZVEkxYm91eGE3RVJsQlo4NGNaTzVoa0hoVU1qSE9FaTdWWkplVjFyZDBlS0pKcHhlT3Q4bEdHUzdYelVBRlVtV0FsMlNwOURJUF9vQjhNVzYzTDdRT1dneEtaTVhYRFE?oc=5",
-          "source": "The Hans India",
-          "published": "10 Nov 2026, 08:16 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "CM Naidu rigged Andhra local body polls to conceal growing support for YSRCP: Jagan - Munsif News 24x7",
-          "summary": "CM Naidu rigged Andhra local body polls to conceal growing support for YSRCP: Jagan Munsif News 24x7",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWTlDVVN6bmpEblYzQzJ5Q1R4aVpwWmFBV2hySnZjbjRCSnA3XzdscWRfZWswUktpLTBNUElTS2hUSFRJZzU1Tm4xOUx3RVNNVkJWMldHcDF5Wk9wMWQ4MV9PaEJOVXMzN2d4TXo1UnI2MFNpcnBCMGdJLS1FR1JjcA?oc=5",
-          "source": "Munsif News 24x7",
-          "published": "11 Nov 2026, 12:19 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "YS Jagan Accuses Chandrababu Naidu of Rigging Local Body Elections - Asianet Newsable",
-          "summary": "YS Jagan Accuses Chandrababu Naidu of Rigging Local Body Elections Asianet Newsable",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGZJYW1sdm9lb055bnRILW5hSHAyVGUtS2pvQS1XLUV1cjdkZmNnQnBmZ3V3cmkwZE5wR0FOcWN3NDFpLTFYYzlRX1pSNzl0cTdQYXVIalo1TFhqZTNfNk5aT1N2ZXNjb3ZYQ1dXdm5LWGhyd1lmbVV2alF1ZEY4V3I1UkhvT1B5YTVaRGZxdGthWndnZ184MVUzRnRGdnVjVnVQX3FwanFpZDFBenF1X3QtMUVGbWRkN0FNRlBNUzZSQm_SAcgBQVVfeXFMUDEtMHBVcjhvVzJ2M1c1VkxyTG5rSjdHSE9YUllsSVJaakRqamk4NnlIeXQzbHdaTU81aGFDalJsM1hYbHVuR2xaMTFzZ2pTbUUyakM4Z2hhdzlNSC1XYU9WdTRuYk94bFBwNnR4QzNCdHVIdVN6YWFzUndtbHB6djVFTTBEUEo1c1dfQmVEdC1tS2U0RGRnZkJVLUZDcFpRMFR5ZHNHbnE2QzhURFhXQm9iVlZJUzZjcDVDaGpjQjVETUg2d0kyWHo?oc=5",
-          "source": "Asianet Newsable",
-          "published": "11 Nov 2026, 10:40 AM UTC",
-          "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
         }
