@@ -1,8 +1,57 @@
 {
-  "updated_at_ist": "13 Dec 2026, 01:24:46 PM IST",
+  "updated_at_ist": "14 Dec 2026, 04:53:40 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "14 Dec 2026, 04:53:40 AM IST",
+      "baseline": false,
+      "new_count": 4,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Andhra Pradesh local body polls: TDP-led NDA wrests 12 of 13 Mayor posts; Anantapur only solace for YSRCP - The Hindu",
+          "summary": "Andhra Pradesh local body polls: TDP-led NDA wrests 12 of 13 Mayor posts; Anantapur only solace for YSRCP The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON3hGZEUyX0hWTy1KRUd6bDM2b2xvZ0tPdjcta0g5VDZhZ19jbVp1bDRIMWdfYlRCc2JyT1lsWmJrMmdjeUZINjVGNUl6UERqYTVfSVhtek93eDZLUTdZV3dUQzdFX3BlTk01T1lOU0d2OFVTN2dYOG5idlM4c2d5M0RYdWx1VXltZHZTTm5NRGVQbjVoWW12dWZ5UGhLVGo5N1p1ZVIxbDl4NGpKZzAweGpjeDFYNDBPVVFiN1dWellFaE5ldE9ZRUxmdEQ3LThZTFJoanVFN1R0bkR0dnJmeHBmVTFQZlVJeDd1YTVwSTBtVGF6V2xhR1VUYUh2Q2dQRFY4bWxTR3LSAY8CQVVfeXFMT3haWGUwd0FiVFJaSWFmRDFSbm9tS1pfaV9jR2x4bzdLanRLTlBCazM2cld1djRUNjRQOHpkTFNCNE80Y0M4dnlkYUVDZ1BRa3NCb2VNX3V1MElneFBrYkFHSU5xLXBtRDhiWXZCcm1RdmhvM3hLWG5YOEN3cVBNLTc1cHhBaURuTlI1c0tEZDFOSTJsNVI1TzgwSUc4Skk4bXk1SGVCN0V2XzEzZ1BjSUUxa1R1UnFPMnNvTGVxNG56TWFjTTk0TEtvSjFOMXN2NkVSSXZlYml3Z2pvOUN4MWpiSm1nZEVjTm5wRDFVaF9DY0tIeUozSmFtTXQtXy1ON0tITkZST3c0RWF6Q1NTRQ?oc=5",
+          "source": "The Hindu",
+          "published": "04 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh Municipal Election Results: TDP, Jana Sena Record Early Wins - INDToday",
+          "summary": "Andhra Pradesh Municipal Election Results: TDP, Jana Sena Record Early Wins INDToday",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHlCRmlLS1N4S1B4bEFPdXZOX3VqUTFKeVNaRmxhNEROOFNPVmZ0Wl9jYUU1QnNUN251Q1E0aGpVOGpRdGpGcFhNQlo3UXpsTWF5RkJPS0llV2VwdVExLVgwazdCVXpGTkZDdVRqTTZmYmh3bFZTZjI0SXRMRF80YVZhR1paM3ZIRk9vSU9qQk5vS0xoUFZPWGd2NA?oc=5",
+          "source": "INDToday",
+          "published": "03 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "83.52 Lakh Voters to Participate in Second Phase of Andhra Pradesh Panchayat Elections Today - Hello Vizag",
+          "summary": "83.52 Lakh Voters to Participate in Second Phase of Andhra Pradesh Panchayat Elections Today Hello Vizag",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYW5WM1BEeWxjSkhGc08tRDl4cFlvVDh4NUliRVR6R05pVjJGSEt4TUFBNnpKMURReEkzSWphb1h2emRvOE9wWHVFczNJSXl1OTRIeHduS2VpY2pqRlI0SXFUblNBUGYtdlgxM19BMGN0Qm9CLXA5dWRXYk1MckR4UlpJTWFOMlhKdGh6ZjZCQW5DRjZFckFMcUdUY2FrUEh3Y3VQXy1VQUo4cXFnWTdoU2RRaGwydG1uN0E?oc=5",
+          "source": "Hello Vizag",
+          "published": "29 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh urban local body polls: TDP-led NDA sweeps Kuppam, Macherla and Yemmiganur - The South First",
+          "summary": "Andhra Pradesh urban local body polls: TDP-led NDA sweeps Kuppam, Macherla and Yemmiganur The South First",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXhyaVk2SkEwcTZQdDhINGF0TTdJaGFpX3dHMmc1T1pwdXVrMC11bDJzcVBCTUMwcllsTnJXUjdCVmlkNjJ5eUhJcWdMNjdmbG1PUUEzQ2xwbUtKU3BhOHhMT2w3bXdHbXF1MGpBcVN3OWk2N3l5WXBNMmVQcE43Q1F5NEc0WjhSMnlNdFMzaWN2VVdXVktnYzVDRENBelNLbHBoUV9fTlJJYi04Y3ZnYmd0YkZCN0ZBNUxLUVlVbVdPQ2pHeEs0?oc=5",
+          "source": "The South First",
+          "published": "03 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "13 Dec 2026, 01:24:46 PM IST",
       "baseline": false,
@@ -14863,85 +14912,6 @@
           "source": ": : AP State Election Commission : :",
           "published": "26 Mar 2026, 07:00 AM UTC",
           "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "20 Nov 2026, 04:46:21 AM IST",
-      "baseline": false,
-      "new_count": 7,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Jana Sena Appoints Poll Panels for Kakinada, Srikakulam Corporations - Deccan Chronicle",
-          "summary": "Jana Sena Appoints Poll Panels for Kakinada, Srikakulam Corporations Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYTYtUTlVaWdYSVF6TzcxZlpyWG5FR0ZLZF9ZdDdiUVFlZ3hPdVNJeUMwZ1ljaHljZlhNOWt3MVlqRzdHYUNPR01YQk1qMlBRb243RklnVGVKYTZ2NzlXb1JiUzN0UFRtaXR1d0loZnAtSTJmMkU1dlI4bDFTX3VSTVBEay02cGMzaWZScndRZlBBRnBzcFcwNEdHdnZTS0hRTzVxbkFnZDU5RGtlZHJDVHhUcTNDRXhrUkhJLTh3Ml9nMUYxMk1Kb0VzWlBfZlVqOGdvN9IB2gFBVV95cUxOdEJFRzg5Wi1reWVpeEZscWx1cmhhRnpCbVVoLW15cW9EQ005NHBSZlVOTWZVZWw1enowcHV4WVRwNVl1OHNXeElsdkFzRkUwMTY2c19PZlNrNEF4XzBZX1ZMTGllNFhjZ3ZmLU5QU1BhcDJ0c2gyVE45eEVRTWVlaGppQXBkQVJGRHRULW9DYkFvWlZQTGtablF6QXJQeElaTVo4N0Z4NTBiZnViU1Bod29qYXhDbVVkcEwydkRPUExPREFJZS1UZV9jUWxwbzV4ZkYzRHRPdU5vdw?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "19 Nov 2026, 05:29 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "60.96% turnout recorded in 91 urban local body polls - The Hindu",
-          "summary": "60.96% turnout recorded in 91 urban local body polls The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMWNDNlRPSFJ4eXRzWF9ZNVZNQXI4dTlZWVlGV2NuQW5PSzl4ZXY0ek1qNlFFWTlhUF90WlVTV3NxdGp1MTZEd0I4d2ItVnU0RnZiUUJmM2k3QTlOcXhPWTNpYU9ySmJDZFI0LTBtSHNESUdhamxPb1dDNnNoYWJjdktMRkRudXRUenozcDM1dHhxNUV2YkYyOXctc1BnS1N1ZTBZQTR6ZlhrWlFFQksxbFV0QlhKaFJpZjNTWWlFV0tBZ9IByAFBVV95cUxONDZsUzU1QmdrZlA3bkpuNjNwaWNXbHZlTUtpUGdSY2EtU0JRZUNaT3ZveDNmTXdVSmFJZlRTQ3BNbkhDOXctdm8xQVFnZkVyT0p2eU5wYVIxQzlMVk5PeW43ODBYaDhkOHhJS3Mta2dmOUx2VzMxaVFZQ1NjdkJ4cFI1YXRvZ0FZWmw5RHBYcE9zRFNkNUVUQXRmNG96QnpacVh1Zy1nazFERGxiQVZMUDRMSkM2TW4yQWhZRkFVazJTbm1hLWtLYg?oc=5",
-          "source": "The Hindu",
-          "published": "02 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh ready for local body polls, awaiting SC verdict on BC quota: Narayana - The Hindu",
-          "summary": "Andhra Pradesh ready for local body polls, awaiting SC verdict on BC quota: Narayana The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQT3A0WFZ4OGxkVml5R3lhNjY1d1pJRGtySkZCUmVRZlFmWGV2STJxX1dXaExoSUFTM3lpX2FkMFMzblBoOGUzYUdYQmZHeFlxVHFMSlN4M0hUU0tUbG1QcDFJTzFDMVRJclFCR19ORFNEMk5Sc0pZRmNDd05Cd1pSemxsNk1uTENhVGJPb1lNSklhd1UxZXBFT1NqUXNmWXRVOUhSOXZRRnYwWXNGLVc2ay1IZnJ6UGtsU3RXV1VoQUxMVDZzRVlEQk9GRXU3SVRkdUdWWWVnRVIxR05VM2lkYVhyUmEzdlliTU5kTNIB8wFBVV95cUxNZHZ4OGMtV045aVBXdzBieVlUeEpHYzlfNWh0S21iZWdMVFhVRTBwX0R2SW1aUmZIZkV1MFdwcWpaWk1adTAtTkhRaDV1NS1IeUVsSkFXSFJTcEtmTVoybnlTMHBGZEl6YmdPWnY3cHF6R2w2TzNNX3VBSVllQ0oxZUR0NUNvOUpLWHB5RXU1QVBacW5UUFpWTEVuUFc3TVc5V2NILVN4YXJGY0ZsdEtwVlZ4cHdYdzBsQm40QWY3OEZJSGJmZGRyQWZyUDJZSS1Bc3VvRW03OFgyVWpMQTNqMDBfdk43X2xNdUZDS1EycnpLdmc?oc=5",
-          "source": "The Hindu",
-          "published": "04 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "AP local body polls: Government plans urban elections first, rural ones later - The South First",
-          "summary": "AP local body polls: Government plans urban elections first, rural ones later The South First",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTVU0Vk9WaGVzWFVJUW11UnhOdlRaWmRBZVBoWkZLVlRpVEVzLXZoZmtrS3pmdUgtWEE5MGR1UTdzS0pSSGFiZFF6Mko3VHg3VmtCVW5SWGlzNTFuclVpQVExMGY5TzZucU1YQ0s1ak9HMVhiVTR4UUs0UG5yV3FCMVNaeVV0U0JDU1FuMUVJZVAwTFFoRkhRRk9STXhuZ2hWYS1kZUJqQ3ZWeEc0aXZlZHdoLW9ueUk?oc=5",
-          "source": "The South First",
-          "published": "10 Sep 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Alliance Sweeps GVMC Polls, Wins 98 Of 120 Wards - Deccan Chronicle",
-          "summary": "Alliance Sweeps GVMC Polls, Wins 98 Of 120 Wards Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2VFYzg3ZmlnMjZ5UnYtY1FMeTAzUGpOV2xSQjRtUGVNTmJPb1FReEd4MDFTNlZqSHc2ak1iM2gyYWZkN2VYYThvdVFKajA4bHdqcTB4dGl6RmtZVHJJZzhUSzNSenFVeVRGTUVFVERaUGFIODBUcjQ1SEEwQzI0MkNlMkxoSk9qSG1LN3VremRqSk45QVhJSlNwUGFETVJQMGlSMmFMcmpPLWJiU0hQdkdLa1NhRVp6c1HSAb8BQVVfeXFMUFYwWVhtRzJUQ3lpSFMyTDRNNEtidVBCU3JmeHdOWGkyTVF2WDhsekVJZ2s3bVpNdVJtbmNIYlVjcmp5MWZpdW82ODc2TVZEWFp5UF9WV2l0TW4tRUpsN3NxVkNJYkRvVUwtbU02RWc4eVEwTE02aVVMb1JPVW1oNmpLVXhUV0tDT2gxTGR5V2FzMUVPZDdOQ0dmbk8xblZfb0I0eUJOTS1ob3BZVHdXeXlGSnV5VGlSQUVDa1RkdEU?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Visakhapatnam / GVMC",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "TDP leads in 8 GVMC wards as counting begins - Awaz The Voice",
-          "summary": "TDP leads in 8 GVMC wards as counting begins Awaz The Voice",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0VsdFcxcmpaMTBlRnNzLWFOZ1YxUXlyWjdmbWg4ZVZzVXZVYVQyZE0waGdDX3dRTUJMSnh6WXBvaHZmWDhxVERkYkdkMUw0NWlxVmhKX1BxMF94emZiaDVYdnplWWZYamlmMXh5STNaWHJCazAwYlo3cHlYQlYtb1VBT0d0X2FnLWdmNXJGMWRVQnNXeTFN?oc=5",
-          "source": "Awaz The Voice",
-          "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Visakhapatnam / GVMC",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "TDP Mayor candidate Mukka Sravani files nominations - The Hindu",
-          "summary": "TDP Mayor candidate Mukka Sravani files nominations The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY2dPbG5qQWZ0MWtxTndDZUI5UzUzY2lGTFR2ZF9TaFBuUTd0aEQzMktkMDF1T216d0Z0Z1R0M01fWnhUOU5BemJ5R05PT2hsMm5PYmNuSlBFbWxrWnYyU3ltRXJEbUYzZnZIcTFmZGFlakZoTGNZSlJiYWp1VWlyS3pTZ2xMMXV1OXI0TXpUZ1NjSlQ4d3p2ZjBzVXU3QXlkQTNTN3hRZVd0b3NxTVpmb1ZPVTFGaXpOSlY5akFYONIBxgFBVV95cUxPdHJhY3k5ZWJSYXMtNF9FUHZ0R1FhQlRzMkcwd3VzQXczNlM1bHlEaTR2WEVRTGpHWE9oSUdwQklRQnVwbUhjQVF3eGhDdWlrVkJnVzVxYjgwTG9TZEtXTUZfb1VObUdNR2doNnozYjlDSVhVQ2lLUFdSZFZqcGoyNXJvem5OWkZoT2VSVzlURkR2WjR6LXQtbnFrMjdHclpOUF9vMGYtUFZidXphSV84Rk5jRHh6YUJ3NlpjOVlFdUhfQUZyb1E?oc=5",
-          "source": "The Hindu",
-          "published": "18 Oct 2026, 07:00 AM UTC",
-          "feed": "Visakhapatnam / GVMC",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
         }
