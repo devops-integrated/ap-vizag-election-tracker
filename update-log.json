@@ -1,8 +1,57 @@
 {
-  "updated_at_ist": "14 Dec 2026, 04:53:40 AM IST",
+  "updated_at_ist": "14 Dec 2026, 04:23:47 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "14 Dec 2026, 04:23:47 PM IST",
+      "baseline": false,
+      "new_count": 4,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Health Minister Nadda to review AIIMS Mangalagiri on AP visit - Howl.Link",
+          "summary": "Health Minister Nadda to review AIIMS Mangalagiri on AP visit Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tcUp5bkVWZEpIbXBoSWxlVkpxWktpcWxjMGFRcmpaZW5mekZpZ2l0bm14dXk0MzcyS3BR?oc=5",
+          "source": "Howl.Link",
+          "published": "13 Dec 2026, 04:34 PM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "46,080 police personnel deployed for Nov 26 local body elections in Andhra - The Times of India",
+          "summary": "46,080 police personnel deployed for Nov 26 local body elections in Andhra The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPamFNUGdXTkgzeW5ldU1DYmZPNVVIRkxobUxUdmpSQ0JZZEd2MmdjZDNGZjdvMGJWeXl0b2UxcjRXMFZnVTV2NEx5NGVMeG40cXdwNDZpS3pSaUw1SHhCaFVWTmRIQ0xfWmVPeUFwcl9kb29IZ0NVZ0RndWxndThJaW8wYWlldUlnM0RvekZ5RWEzaVc5UlY0MHF3Um0zak9fY3padWhQN3FIS3JUU0VDcjZhSVd4SWphTjhaUUVoeFdrWVloVWlhcDZyVFRyQzhmRVdQQmJ2QmZGVjJzODJGQURzX21SQdIB6wFBVV95cUxQbGlQZ3UyTDVyQV9Fb09oaFFSRF80NWEtdVJvR281QW1DVGYweGI4R01DT3dlUEsyeTBuTTJDRzJmYWZOc1RJbjhxVmhVY0Q4VWd2UGg2ZGx1Z3RUSEpvR0preWFGTFRsRnU0c2FhMG1tdC1vODA4a2JCTk45bGlyMldDVzI5NG9iNUw1V0pWYW11MWtPUHRtQ01QWHZmMjZGZFdFd05kN282N3JwOW9FenhmZGFnSFdadm1haGdmdzFiOS1EVll0T1N6RnM5LVZuYUpDSTlaNVFIN2FaMG1ISFVtMWwxRERYamsw?oc=5",
+          "source": "The Times of India",
+          "published": "24 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "First phase notification released for Gram Panchayat Elections in Andhra Pradesh - The South First",
+          "summary": "First phase notification released for Gram Panchayat Elections in Andhra Pradesh The South First",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWdnaVdMdkd5Z2w1bUVUYmNRUzZyZUFNMFZpYWRPRVFVVUtnUEQ0ZkhGTzB3c3A4cjRCSzlPUGFWS081N1A4QVVsaTdXS192QTVWYUZBZ05WYmxBLWt4bVUyalpEdk8tczQ5eV9QeExLejVXWUtCaTR6MUFucExxR3ZPYmpnQnlMT1N2Mjl5M2NCbmN2NUJaczhlaXE1QmlfZnFUbEhvUnZpYTFPSWx2b25NYk1Da0VlZXEyc3l3?oc=5",
+          "source": "The South First",
+          "published": "13 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "'Now Contest Elections': Supreme Court Disposes YSRCP Plea Alleging Obstruction Of Municipal Polls'... - Live Law",
+          "summary": "'Now Contest Elections': Supreme Court Disposes YSRCP Plea Alleging Obstruction Of Municipal Polls'... Live Law",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUkJKVktxSk9zVXJZdXNXRWRaa19TMVIwaDljUmhidkxLUUs3ZlZQNTBPU1E5b2lzR0Nva3VadjlrWUw1NUY0UmJaMW42dDVVeF9mOWhwekN2RHpsMzl2a2hKZERiZWpJYXFIbkF2ZVl5TlF3U2tOdmdaVUFPNlh2TXVCYXJHcUhka05NZGdsMUZwZkpQRUxseExhUmNXY1RLT2hHUF9XMGRMajBrWXNyU0dtMmR3MUVvRlNlS3F3TmNCcThMRU9pa2hZa2JBUjY1WEF2a1c5RUNWRnZSdFlJRThyZU9uaEJpdFlKLTNqaFBrOV9IWEtKT19ibi1yd9IBgwJBVV95cUxOYXpKbTZTdmNsR1RTSG5MLWNTaDVfUGlZcExvU1pHeXBsU3VSUXhOMTlzTktlVEJ2M3dOZ2xxdzF5bHBqbjUyMkh2MXhCa25Qb19wb1NQRTluR3NkNG9LVDhQM1ZQODM3YUpoN2RSWW1NUjJsRUVrZzNiZWRvd3VvS2RBZ2ZTOHV1T19aRm02UnBmcjFxSm5mZExQTHczZEd5eFZaN3oxOFdrNjd1SmZ2elQxZ0NyaHVBRnlFYjEwTlZ2UVY3QmxPeWRwbzFwMlk4bDZPVUkxTVN6Mzg3RlIxeHZPeEpmVV9RVEtVZ2dUeWZKdklxam9RVlVORXBWbjdXeGFz?oc=5",
+          "source": "Live Law",
+          "published": "27 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "14 Dec 2026, 04:53:40 AM IST",
       "baseline": false,
@@ -14613,305 +14662,6 @@
           "source": "The New Indian Express",
           "published": "03 Nov 2026, 08:00 AM UTC",
           "feed": "Visakhapatnam / GVMC",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "20 Nov 2026, 09:31:46 AM IST",
-      "baseline": false,
-      "new_count": 29,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "MPTC, ZPTC polls in Andhra Pradesh moved to November 5; civic polls stay on November 1 despite cyclone - The Hindu",
-          "summary": "MPTC, ZPTC polls in Andhra Pradesh moved to November 5; civic polls stay on November 1 despite cyclone The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcGV4V1dfZTVwcFNqcllPaWM5dzVLQ2d5U3oxeEZBVFZ6SFlqRFVKclVWLTJKY04wS21jRkNIX0Z2NEhrNHlLTTZJYTh5cVVuY0ZMbVFLM1BjX2JUbllUdjVhczFnUEM1VnZmSHNTZ2huajdCNnRpMUFObERHOHk2cGpCYXpXbm1FaHYyVXhxUmdrbXNtYnFMVVVTcENMOWQ2a0U4TTU0VERmYjhCVzBrTURRSXdMOTZpN0lEQWJMbmpJaUNwR2pzS0xOZEcxaVFQa2RtbzJSRWhGZEtSdDBJY0UxNGQ3cEtYbUVrcUtwRUo0U1Uxa2E4MHhRZmZLZi10aGhlbw?oc=5",
-          "source": "The Hindu",
-          "published": "28 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Local body polls in Andhra Pradesh: YSRCP welcomes Supreme Court directions, urges SEC to ensure free and fair elections - The Hindu",
-          "summary": "Local body polls in Andhra Pradesh: YSRCP welcomes Supreme Court directions, urges SEC to ensure free and fair elections The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOX2pMd0E3aFBmQW9nYWcxVEVSNE5Fc2NWRjVseXNuQ0VrS01pTlNubVV4dDRnMFdTRGczVnZhUVBWTENtQzB5N3Blem9uTDBvbVRxVFRZOHVuMUx0Y1BoNWp5bmMtWU03ZzhqWFlqaksydl80Q2tfRGxaRTg4bTBFeGhWWU1abk5ra2g4ZkY0QmV6MXVScG12d1d6V2FTcWZmU3h3c2pzaVdCRTBTWU1DeVNWMXNmcHV6YWFoanJ6MFg3NkVoYkhaWjB1XzdlZFgtT0dUd0VYSXFmd28yTWRHaUhqY0YwVnhvRnJ3blZXN2xMWFVwVFJXY2lWckNGX2JOZDRLZjY0NWZPQ3QtUm9HZ0E5dkZKSnZoaWlBVdIBowJBVV95cUxNMk1VOUZNalAxM1JJN0kwQnFnV2trY0dHNXRPZWNCM3dzZ3k0MVczOWdDWjRLVWNpcnJjQjFkZlZhNElEYVlmRWdDeU15RDNVMGJOS0VOLV81Mm1Zb2QwUElBbGlrajZlUFVTeWw0VWJoVXVDSFJSd2lDbm5sMnpOaF9uMTVVaGVLZi1nd0V0NlF5bGo0dWhhQlJCd2RCNmEwRmhJSjlEdFl2Vi1LMkdPQUFWMnYxU0FXSS1FZUl3QXpxV1hLOUJQTUtnYzBpcERHV1Z2b1hZcnhsNUd2d1dvczlLamQxYjFiR1BlY2E4cHVNeUc0aU82SDBMUk0xRzNpc1d3UWtFVUotbmE5SFJnU2JhS3FSamR0ZkEzbnRQN2pSU2c?oc=5",
-          "source": "The Hindu",
-          "published": "21 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh Local Body Elections Schedule Out: Check Dates - NDTV",
-          "summary": "Andhra Pradesh Local Body Elections Schedule Out: Check Dates NDTV",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnpQdTFQRWxpOE5yekRvT3JJbVZWSHdFdXcyclZwTS1tY1l6Y1pFdy1qdE1oVlRja3hpM1Ayb0tYTzBvak0yQzNGTldvc0hfenpSVWR1TzRUbU1zWllZSDhWVEV3WmNRZ0lXdlZKS0pfa1kxd09DU2tBUWlKOGE2d1RfNDN0RERqa3ZiVU41N1FzLTdoMnRvcHpZQnd0NGRYS3dN0gGrAUFVX3lxTFBONzREX21sWmtEV0syMzREWFgyaWxydlJkSnJyRFZWREYxNTRfUEFMbHpCV0FCOWJXU3UyMVlYc1h4QjJ1b0RONkNFeTkwRzFEa0JJNUFGN1FqUGxTX0s2enlEeU1JM1BnT3hWVlRuYUE2YzFoR0IzZFdrZWRCYmVrRVpFTWIzNG9uU2VTeWNYUEJEN29jQVVldU1mQVlDTnpYU3Fpb3g2QnpGRQ?oc=5",
-          "source": "NDTV",
-          "published": "15 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1IbmNNQTEtNVV4VDJ0ZGlTeXlFbVZCdlpxSXl5YU5lTmFNMUM4bUJFaUp3NWhSTlBzT0E?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "31 Jan 2021, 08:19 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZZ19DNTJSQ2VuaUhJSXFfNGhTVXp1UWRadE12MkVlc2JNaVl0T28wOXdOUUJhVHdRdHQzY1ZRdUFmWHFfdE5rYi1HTQ?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "14 Oct 2026, 08:26 PM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE04Rzl2QmhPalZyZjlTVTNKSE9GUXM2REphUEhmR3ZIM2VYSjYxeUpDR3EwQnByeEJCaWZjNmpB?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "28 Sep 2026, 10:04 PM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "OM NAMA SHIVAYA - : : AP State Election Commission : :",
-          "summary": "OM NAMA SHIVAYA : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTmVDLXJnRnlKNnFfWllKbUhDY1dSaTBqQTloWmwzN2ZiUExoVWJmWmdieDIxYkNPMUJDTmdrVUN6R255Qk5fbERtalpWaEVMNmRHOXdLUXgyNnhOU01IRUdtTUtBc0tacnhxc2pPRTN5U1E0YWpUd2pIQ1cwdW1ncWU5NXFPanIxLWhZVzk2clkzRzRQSGxSWWhadkY0WThhZ016NUlDVFE2MThX?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "30 Sep 2026, 11:02 PM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9BNVlMLWlIcGlCNGRSSEhKV0NVUnRYNVBSS2ZSeWo1dVQ5aVNQZnBZT1QxTnViVnZfVVVBX0I2UHJiR0dMektCdWtB?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "28 Sep 2026, 09:11 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5nQ0RnN0k3c2hIbV8tMFdKRXVvWkdiZTJYdDJLUWh3cG9Bc1Uzc2ZCSTZxd01OU2RYXzRMMUlpSEREX0U5?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "27 Sep 2026, 10:48 PM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Date:02.11.2026 NOTIFICATION - : : AP State Election Commission : :",
-          "summary": "Date:02.11.2026 NOTIFICATION : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUI5ZlJmUElCSS1mTHl4YUtZX0lpOHhUdjBGZWd3TWZFQ1gyWDE2LVdVeHB2MjF2TU82S1BXWkljdTNlWTROajB1TkJEUmlLWXBGZnpfY2MxcF80aEUwYmM4Ml9DS2tEWEN3SGlHVTNJWkZfa2tPTXRDWjFUSU42N1ZDQzBXcVlwSlg3aENnNjVudEh2cXFpUW5jb1k?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "02 Nov 2026, 08:00 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "ANDHRA PRADESH STATE ELECTION COMMISSION, VIJAYAWADA ELECTIONS TO MPTCs / ZPTCs - 2026 FREQUENTLY ASKED QUESTIONS (FAQs) FOR THE - : : AP State Election Commission : :",
-          "summary": "ANDHRA PRADESH STATE ELECTION COMMISSION, VIJAYAWADA ELECTIONS TO MPTCs / ZPTCs - 2026 FREQUENTLY ASKED QUESTIONS (FAQs) FOR THE : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFEzSlk2M29wWmt0aHZ1MVZMVFhGbnR4elpZS21vUDA0c1dvbG10ZE9OR2NZVWxLdEVCV3EzcmhsUWVvY1kzTUMxcGlCV05Hbzc1WnFKeUVtd0ZOLTI5ZHZ3aUlpWWk1aXQ4b0Ixc19WYWdySW5jSDNLcmtYQ2R0S3JPdzl5SWNC?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "04 Nov 2026, 11:23 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Untitled - : : AP State Election Commission : :",
-          "summary": "Untitled : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcjNrWGJkSlJwTEpoZkl4QjJtOUliVEhHQVdERkZLd2RpQmcwWkd4SDYzZlROcnJ6MldoWXRXaC1wMURKZ0dLemZYdUs4aHp6MWNtdXFwcE0ybUpNQW1Na1J6c0UwbGdtYU1xNEZ0ZlZRaTU3Q3ZLTkF3b2NrenozWFBmeUFNY2NpYjRvNkg2MWFKMTVIYWpsbEpvMTRHdnJVd2Jv?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "22 Oct 2026, 10:23 PM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "GOVERNMENT OF ANDHRA PRADESH ABSTRACT Elections- Ordinary Elections to MPTCs/ZPTCs- Polling on 03.11.2026 -Declaration of local - : : AP State Election Commission : :",
-          "summary": "GOVERNMENT OF ANDHRA PRADESH ABSTRACT Elections- Ordinary Elections to MPTCs/ZPTCs- Polling on 03.11.2026 -Declaration of local : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnN5dHRRT2lmSFVvT0ZSaE96TkdITzFXSVo4bWlzRHhiQjBFYmRabFNFQ05wQ3NEdzBkMDUzUkdlT0hfRTNSaUN4SHdzT2dYOEJ4cmdFWWVMUjdFSnh4NDdNVkhBb0pISXRROFlCWVV3QzQ1TUlYMi1tX0dvQ215Qk1tRmJMdTVzXzVuWkotS2laYVNITWE1UmwwWDhTaC1vOUE?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "ANDHRA PRADESH STATE ELECTION COMMISSION ORDER Yuvajana Party and Rastriya Praja congress (Secular) (which are ,.gisLr.a \"o - : : AP State Election Commission : :",
-          "summary": "ANDHRA PRADESH STATE ELECTION COMMISSION ORDER Yuvajana Party and Rastriya Praja congress (Secular) (which are ,.gisLr.a \"o : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFByWGJlWVBIZlRzUnZIMTA2amViVDRTcV9LT2loZ3lZSmlPRmlyMElqZjNsVGZ2R3ZKTGZEMy1BM2ZFWGw3NlV5N1pPVmxtWFZvUnhtQkRaTmZfQ3NSR21Tdi1SS1dtbjByeVZzWE1EcnpLVWFkNGE2aUtUSkc?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "16 Oct 2026, 07:00 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5iVHJxNXBpdVNOdHNtcC11NmlUZlJFNWQ0T1JDTlFuYnRjSzJFRzZQaklzNmxRYlFac3Y1SWpR?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "29 Sep 2026, 12:39 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DdEpLaE56TkxDa2lzYjdSdjVwTjN4QjZYMEdTdW5iV1c2b2p1cUdzRnJRNFRkSHd1OWZQU1JfMlJGd0twNzdjdUd3Mk1Gdw?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "28 Sep 2026, 12:03 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "ANDHRA PRADESH - : : AP State Election Commission : :",
-          "summary": "ANDHRA PRADESH : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORVdzWEg5bXA2ZldrZzNBYk94ZlFLM2ROcEdXY3VrbjdLbnNtZXVUS0ZhOEFYazlxV3lBLXRsd0Y0NHpOSjV1NFhwdEtKV3ZBQVQ2MVRBdlM2amhFOVZQQ0xGYWFfQzVwV04xZEVYUnVLdnFBS1B3Tkk4M0t0TGg1ZUczWFJ1Y3A3UzgwQWc3NHdleG1TbDZzc1BER3c?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "04 Nov 2026, 08:42 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "ANDHRA PRADESH STATE ELECTION COMMISSION 1st Floor, New HODs Building, M.G. Road, Vijayawada - 520 010. NOTIFICATION No. 81/SEC - : : AP State Election Commission : :",
-          "summary": "ANDHRA PRADESH STATE ELECTION COMMISSION 1st Floor, New HODs Building, M.G. Road, Vijayawada - 520 010. NOTIFICATION No. 81/SEC : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jS3dFMDBVWnE1ZVdPemp2dnBnZ05PbEZFR1JnUnpHY1B4YVVpNFZIRDJ1LXhpd0F2dFlZVDAyWjI3QWJWSFhoVkhVQ1JwYzZLdlk3eFZIV04xa2h5aUd3MlA4emhKV1M3akVqMkl5R0pIc2Zh?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "12 Oct 2026, 04:53 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "RETURNING OFFICERS - : : AP State Election Commission : :",
-          "summary": "RETURNING OFFICERS : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZlRuMzUwbVdXV0M3VzdSdmRpeG9wYVRJY3pDekZYNHBtUnJvVW9uZmdSOXlicndHUlBwem9wWlliUGdPcWJ5c0NsaF9VdXhpWkxCVU1jMEU2UG5HclFfYm1wSFBEaVJqRFIyWkVwY1dNLXl3WnE0VWRSWnJPQU5JOVVraTgza2dhbHc?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "15 May 2025, 07:00 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "PANCHAYAT RAJ - : : AP State Election Commission : :",
-          "summary": "PANCHAYAT RAJ : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGJmMzZyd01OSWdmWnRXaGdJMHdPdlpIWnVaNmtTcmwtVG5vTHVER293aW5qNGtsWFVHZnpUanQ0ejV6VmtORUNMZ0pJV2llUXpXX3hackpORFhzN0lNbV9Ta1RMcDk2YmlZQ01RV20tN1NwMUtrZ3E4X0E3anRYbERSZS1ROHM?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "30 Sep 2026, 06:22 PM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Election Results - : : AP State Election Commission : :",
-          "summary": "Election Results : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsbXZ3NVIyX1NXUXZTV1JxN3JPbmo1MTFWQWVfWm9IV0xLVWhjNUEtOElTa2JsTUI1Vl9uZFkyWUZwMUt0akVna0V3TEZnSXRqRlBnemRPSl9ISFEwMXc?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "30 Sep 2026, 03:54 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": ": : AP State Election Commission : : - : : AP State Election Commission : :",
-          "summary": ": : AP State Election Commission : : : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wRExBMzdURkNJRHJEcS1SaFg1TEhYcmFpQkE1OUdxSWFqM1J5WktmSmlXcXgyWng4WnJqTGJKOTB1NVUzYzRXenVqaEtTSlY4UWFkWWJn?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "11 Feb 2021, 08:55 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "A. P. STATE ELECTION COMMISSION 1st Floor, New HODs Building, M.G. Road, Vijayawada-520010. NOTIFICATION No. 78/SEC-F1/2025-1 Da - : : AP State Election Commission : :",
-          "summary": "A. P. STATE ELECTION COMMISSION 1st Floor, New HODs Building, M.G. Road, Vijayawada-520010. NOTIFICATION No. 78/SEC-F1/2025-1 Da : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dGVlM25YSUFweEU4X3g3TmtlMXhJXzFWZWRLXzg0OWdXcm9TT0JrQ08zLWMxQXRkUXhOZHJGcTEzQnQ1QzRGVU44cFppUlgwVDRKY3JZZmN4S3VjWUFpeUNfSjI0cHpBNlNidU44dU9ENkZlNHc?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "08 Oct 2026, 10:33 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "PART- II - : : AP State Election Commission : :",
-          "summary": "PART- II : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkpyQUJ0WjE4QnphZktOX3o3Rm5UbVlUdUdaR1ZMNjQyZVEycUMtQTA3NWZPV21XMlpNQ0xVMTdpaVc4V1l5bF9TanUxVmNHOGFUYndYcW8wRXlVNXBUckZsMl9vWXNtWkZiTzJUUW5LOW1RdXY5b0ZfMlVlRXY2eFAzX0xqWmRFOTdYZDl3dHlUdnRVZnFPVVJOaWk0VjdEcWtlUlBJWm1aeklocDhB?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "30 Sep 2026, 06:10 PM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "A.P. STATE ELECTION COMMISSION CITIZEN CHARTER I. BACKGROUND: - : : AP State Election Commission : :",
-          "summary": "A.P. STATE ELECTION COMMISSION CITIZEN CHARTER I. BACKGROUND: : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IZkpsU1BfTnRMeEg4QlpfOWV5RnJNeXMtM0s3SzQtUHRsRHZwQTk2X0FFZUtQaGgyb0NWcGRNMy1aMjR5enk2TFlpS2xEMHdURlJhX1FpaEFNMmxzX28zVXBGTV9WQQ?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "20 Oct 2026, 11:40 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "VIJAYAWADA ELECTIONS TO MUNICIPALITIES/NAGAR PANCHAYATS - 2020 TRAINING MATERIAL - : : AP State Election Commission : :",
-          "summary": "VIJAYAWADA ELECTIONS TO MUNICIPALITIES/NAGAR PANCHAYATS - 2020 TRAINING MATERIAL : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMTE3MTlPcnVIR0lUYWw4RlVsMTRzaFNTbUlXVXphT2hzUmg0aThmNGtaU0gyQ3VVcXMtd2dXNTMxaWliUHJfd0g1YXNkTmF5QlBfc0dHYVJvNENSbHFpNFlXV3FoNUg5LVVkZ3MwNTkxV3g2eGhKMHFXSllQS1lBTVBobVNyVm12SzY5b25uQWVpSkllSldZeS1iV0tiNXZRRW9Oa2ZPejBnazlBOWJVYXVkSFlGa0U?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "08 Oct 2026, 02:33 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Untitled - : : AP State Election Commission : :",
-          "summary": "Untitled : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVjVmM3hGMGdweU5HWmpWUXEzbFd4YXQydnNmMGFvU1FQSHkzN0RqT3RNNzRoTDZUYmNmODk0NUlVUmo0OXlmV0dCT0pJWGdKQzhYZGFEYWpfNnBuVDNaZDhmdmdvZHZ1ZHZIWFh6eEJQVVJfN24wQm1wb1F6dGZyZy1TcHpST1V4OVk1bTVB?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "08 Oct 2026, 07:00 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "MUNICIPAL CORPORATIONS - : : AP State Election Commission : :",
-          "summary": "MUNICIPAL CORPORATIONS : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLWJlVTFOXzZMd2hwRVBHR2FfTjZRaGxMUTYyblgxbW9SMm1xd3VoV3dsMGwzNUZxaEJJVEo5Uk9aS3ZLTTFCQUFaOTFmcGptakw4U21FNDBJWjN3TG5fU3Y5M2lVbVc2M21WUE9SelR6U3FEQ3AySUdrbDZKTUJkVDJEbHdCdW91ZF9zN0M4a0k4R1Y0MjYw?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "18 Sep 2026, 07:00 AM UTC",
-          "feed": "AP State Election Commission",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "COMPENDIUM OF INSTRUCTIONS - : : AP State Election Commission : :",
-          "summary": "COMPENDIUM OF INSTRUCTIONS : : AP State Election Commission : :",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYklRdVNXZkJlUHF2ZmVYdV9Tb1BNd25TbG90a0ZNNlh4Q2RMandrU2xSTDVxZHFOY1ZTWHh5ajFEcXlxV2RJeEs5WTJBbXNvMFF3Z3ZZNzhiUDAzdG9KZmxnaVZEajI3Q0NBZW15SFpidUxkSzR5WnVIaXl4UFVjUzJxLTBLRnhyUDc0cDhhTm9kQQ?oc=5",
-          "source": ": : AP State Election Commission : :",
-          "published": "26 Mar 2026, 07:00 AM UTC",
-          "feed": "AP State Election Commission",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
         }
