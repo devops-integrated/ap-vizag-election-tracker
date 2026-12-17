@@ -1,8 +1,92 @@
 {
-  "updated_at_ist": "17 Dec 2026, 08:10:07 AM IST",
+  "updated_at_ist": "17 Dec 2026, 02:23:04 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "17 Dec 2026, 02:23:04 PM IST",
+      "baseline": false,
+      "new_count": 8,
+      "total_items": 8,
+      "new_items": [
+        {
+          "title": "Affidavits of Contesting Candidates for Mayor",
+          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
+          "link": "https://www.gvmc.gov.in/",
+          "source": "GVMC official website",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Official source",
+          "note": "Official link collected; the linked notice itself still needs to be checked."
+        },
+        {
+          "title": "Know Your Ward Member",
+          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
+          "link": "https://www.gvmc.gov.in/wss/static_content/GVMC WARD MEMBERS_WITH PHOTOS.pdf",
+          "source": "GVMC official website",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Official source",
+          "note": "Official link collected; the linked notice itself still needs to be checked."
+        },
+        {
+          "title": "Notifications",
+          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
+          "link": "https://www.gvmc.gov.in/#notification",
+          "source": "GVMC official website",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Official source",
+          "note": "Official link collected; the linked notice itself still needs to be checked."
+        },
+        {
+          "title": "AP State Election Commission portal: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/",
+          "source": "AP State Election Commission portal",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC election notices: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/electionNotice",
+          "source": "APSEC election notices",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC contesting candidates: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/contestingCandidates",
+          "source": "APSEC contesting candidates",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC results: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/electedRepresentatives",
+          "source": "APSEC results",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC voter portal: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/voterPortalHome",
+          "source": "APSEC voter portal",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "17 Dec 2026, 08:10:07 AM IST",
       "baseline": false,
@@ -14492,55 +14576,6 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFlNZ2hQTmR0THdxS09HV0pJd2hhUl9EOHdyczFmdHJCdjZXd210T0R4bkxDOGc4ZzJVYXhqdGQ0QUZPSWtSbzA2QS1ZVm40Q2tkVUUwT2JxWVZmTlAyUUI5Y3lYenBmeEFzX00tV3kyQ3FmMC0zU09GWGlSRTBUYy0zdm1BTm5tWjFKLWVha01zdw?oc=5",
           "source": "Hello Vizag",
           "published": "20 Nov 2026, 01:48 AM UTC",
-          "feed": "Visakhapatnam / GVMC",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "22 Nov 2026, 03:18:45 AM IST",
-      "baseline": false,
-      "new_count": 4,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "17 municipal chairpersons elected unopposed in Andhra Pradesh; 15 of them from TDP - The Hindu",
-          "summary": "17 municipal chairpersons elected unopposed in Andhra Pradesh; 15 of them from TDP The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOdzAyUnJpRW5LMjRvdXllM1pWcUhya01Dc2d3Uy1fR3JIdzEzYy02ekFKU2lXY2hfa2RVVDgtVGlFdkVVRDJtWUQzaTdkaXV2VThuYTMzQzZ0TzRtaTJnOTF5dUdNUURZb01ocWdtRlVvOFdlTmVyQ29yVUktcDV6ekRaa2JTMkR6aHRweENOeG5PaXFsRXdmUlk0Mkc3NHJXR0lVMVF2aEhkdERTZUFIcXZGQTFvc0tPaWF2RDBWZXdqN051S2g5bEVBVlBwcDNVQ201eVpJX2ZPZFh3VGRnSENWVmJXQzE3cmdmMDBKUmFqcnVXZmczdWM1ZzVxZmpTNlFZ0gGKAkFVX3lxTE90Q1RlRmV6amZrVU5KaGV4ZWwwdzNLa1lFZTVmby1PNFd5Y2RoNFRIRzM4akkwSFdjY2Y4ZG5UX0dVVFFJa050cTZCeWhyb0NPQjQxNHc4NzhnaHBNTkg5dmFlVnY5cHlYRmUtMUFveEk1OFNVRnVuQTlBdjBFMzJmekxhR1hVbWdkdTNMOGQ2QVZhdGx1Ujl3bTlOVWFsRGtYdjVXZWtBSVJENTh5UVdHSXdELWdWY3pmRS03bXlkQ2JYMDR6S1V3Qjl1dXBVcWRwV080RE1pVjlxdHBCOXZhMllnUDlCQ1JjS244OXpvZHlROVgwazBvbXIxOWQtM2RyaHVXREhDTV9B?oc=5",
-          "source": "The Hindu",
-          "published": "26 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh Election Results 2026: NDA Sweeps Civic Polls; Check TDP, JSP, BJP And YSRCP Candidates, Latest Trends And LIVE Updates - Jagran Josh",
-          "summary": "Andhra Pradesh Election Results 2026: NDA Sweeps Civic Polls; Check TDP, JSP, BJP And YSRCP Candidates, Latest Trends And LIVE Updates Jagran Josh",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT2RlSERqWGdWUm9TYjBMckhQb00zVFN0Vk1weFhrQU9ZWE1VaHBPalhOTzJ5UWZMbDdZMG9rY1U0X0dhbDZ1OVpJMk5yY2tJbHNFSXJDb1lISjNQTGdyYUctOVZRQmhJRDNEbjBXamNCekswc3E2U3pGRFVjS1pKakJTdGxNaDd2OVR0MTVPRjRlQWZRb0FjTjdCMG51MloyaFJLSmdRTDg1azAyWlRuZFBPZnNfdDkyTUNFOXh6SnJIVUczWXhOQzAyeGRuUkx4aGdyTXNiOGZValZxcTFPMHZpZWJNZFJucjhoTG9ySzBLaUxCQ1BMbEFoUVp6QjhmcHRDWl9oSFZwclHSAZICQVVfeXFMTjFHd2lzR1Iya25RSTh0OVNrTkU5SUdfdHBZVWtFZXQxTWpHdFo1SkVUOHdIOWZYc2ViaTF0UmgxZ3N0UlFBSWlTYXQyOGpyUzhuM0h4Vy1XREVxSEFzUTJVWGhWajhuODVmV3JpMzF6VzJNZE15dHV5WUFQQjdqSEdvZVhJcVgyVFF0N3ROa01DWVhmVHU3N3hudHdjeTBjT2JHSThuYnprU1pHQzFMazNaZXJuclBFVjRxeVZIQ3Q3WTlFMUpCYUNUOGNaUzluWWp6cl8yNGtNa0ZEUWF0RHhlalVxLUhNN0czak9tSlU2Y0o2LU1mM3Y3YUZGc0ViYVVJSnhUeE1RdVBiSHd3MEJYUQ?oc=5",
-          "source": "Jagran Josh",
-          "published": "04 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "AP Municipal Elections 2026: Polling Underway For 100 Urban Local Bodies In Andhra Pradesh - ETV Bharat",
-          "summary": "AP Municipal Elections 2026: Polling Underway For 100 Urban Local Bodies In Andhra Pradesh ETV Bharat",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNkY5NHpaTEU0Qk9UVFNjbzRaTndhTzVYQmhsU1lxYVgtYkJmc2JxSDdyUGJfN2VvZG0xOGVKUllqLUtMOVl5a2ZUVjB2MjExVnZJeFdvWUptWVk4ZVVxLVkwZkhWTnB5UlIwazdOX0tqbVZZelhQZ1pvcHIwNWRyTFBXR2xlYlpMRVREaDhhS3hGVEZ2WWJpel9IZHhPQml4c3ZmdTU3SDNUR25UV0lyZzctTDRxeHhSQVdvTmg1bjRYOHgtY2lXaVUzNFrSAdIBQVVfeXFMTXJJSVktZmxzYkZWQ0FvaV96d18tWGtxY0t4bF8yaWJ1TEEyR1lyY0NYVld5ZGVYbGZueEtISEVoRVRnemRldG5ndzNDbm9jUE5CTk1lVDlLZm1nZ3hWX2VFdUdHYU1vR3g5cktCdnVSZzMzT3QwWGlTdkhYc21ZSlJBRTZjTl94MWNNOFVjbzM0T0JUOHE0MWVsOWVuVktLRW5LQkc2TDFNQTg4RG5JZGlsYW1MQm9LVmZvZWItNE5kd2hmZnI1bldsV0VGa19EYndB?oc=5",
-          "source": "ETV Bharat",
-          "published": "01 Nov 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "18.37 lakh voters to exercise franchise in Visakhapatnam municipal polls: GVMC Commissioner Ketan Garg - The New Indian Express",
-          "summary": "18.37 lakh voters to exercise franchise in Visakhapatnam municipal polls: GVMC Commissioner Ketan Garg The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVTFWaTBtaEh0b1pLdTRJWXhVTC1sQzFyUWZ3VEh1UUliaUFjQ2Y2S3pCdHZCZmFxRUN2SFpQUXJidUhPanV5OHB4MTlaSERrVUNjNFFxSmtkd2FOMDh5UWVIMjlyNTZ3VzhaYjNLdm1id3FIWGo0Tm5Va0tlM3hDOXQzRWJnRDVJR2dqbHJMRmZwZEl0ZzItRWcxWUZfakNwRXkxUmhBa3Y5RldkTFI2eFV1Qk12Umt1algwbW8tVUVwNDRyTk1lWGVxOTFwalFDWjJ4LWtGT3gzODZVaXh2elBDVFNFeDlsMU42V2lQSdIB_AFBVV95cUxOVHJ3dC02RW9odVM0ZXdaNkFlLVNtOU1EbjktTjd2MXVYNW5hd0JuTk5ELWlzeWZ5YVB0bUtfSFZGTFNrVDhBMHVTWFZLc1hvOFpjdU9id3M0clhFdWhGZGZlSjNQVGpselBkejBSWElaekdnbk1oZHlXMGN2T1IzMFRKT3JiSFlDZm5YQ2JwRkRhSGRXSlR6bjhHbWtaSXZKSUpGQXY2M0RwQ3J5WExXdWM3M2VSdEJ2Rm9xVkRoQVlPcmNjWTRfLWtxd2RCU2ZqclhCTkREWlFYOTBDUUxhOGhjZEk0YWNhVUVyNFRILWJNeFkxNFZveThmUko?oc=5",
-          "source": "The New Indian Express",
-          "published": "11 Oct 2026, 07:00 AM UTC",
           "feed": "Visakhapatnam / GVMC",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
