@@ -1,8 +1,57 @@
 {
-  "updated_at_ist": "18 Dec 2026, 07:57:28 AM IST",
+  "updated_at_ist": "18 Dec 2026, 02:08:29 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "18 Dec 2026, 02:08:29 PM IST",
+      "baseline": false,
+      "new_count": 4,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Kotia Polls Pushed to Nov 5 as Andhra SEC Avoids Same-Day Clash with Urban Counting - Pragativadi",
+          "summary": "Kotia Polls Pushed to Nov 5 as Andhra SEC Avoids Same-Day Clash with Urban Counting Pragativadi",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWxOUGpkaHZJMmZVV19NaUtEaTFQclRvSnhJcHZjRm02LWhtUllncDZHdTdFd2x0SXg3aThYV2dRc1RUME1vZlNkRXRSck9wQnhfeUt1bE1ZUWRNOF9zSkJPSHVYNlk2Z2JvNURoUEdFSnpQZXRjMUpNNGFwb0RJanlyRkxjV1RrazlMVm9DT2hMeFVGY1pOeDM3d0h0Mlk4bTNjdnNuOXZpbXhr?oc=5",
+          "source": "Pragativadi",
+          "published": "17 Dec 2026, 10:58 PM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra: SEC halts election process for 100 ULBs after Supreme Court order - ANI News",
+          "summary": "Andhra: SEC halts election process for 100 ULBs after Supreme Court order ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeVdPTm5wNHhUVHBrajVyTjZlVktYamJlaE1CYjYyWWdYMUxUTFlGYXNPZUdndmRINWZ3RTVuUlpzbVNuVmhKekZDRFhLX25MMnVQeW0xYXpmQ1VrRFBwTjl6NVJqSE1tMENYNGo0SEQ4R3V6QkZxRHBvdk02Z1FfWkJDZDlSanI4WUFKZk14RlJNS3VyU0pkRjZzVTRQMnVmSGZ3YjN1MlFlMXRWTzE2SEdEaFJjSkxEMUFnbFlKRGp2UTZFUmZ1MmZNYWpoVy1VcjdJ?oc=5",
+          "source": "ANI News",
+          "published": "22 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Landslide victory for TDP in Mangalagiri -Tadepalli elections - The New Indian Express",
+          "summary": "Landslide victory for TDP in Mangalagiri -Tadepalli elections The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRnR1d3dHakJ4TXl3dG1nVVFhLURQNlJjVkg2THpsYVdOTGZITWtWejB4Z1o0YVZGbmpnRm44SDJnV0xPSFBreS1HTGZvZ2FPVVNKb09nQ0o3SjJTUGx1eElzc0FyUVJjXzRfcVBrX3A3WGsxS0hvbUNSaUl3WWlLVFZtRF9ERmpvM2hIMC0xQXEwMHFhSEZzMEYzeGlLM084V3l2ZV9JV0V2Q1lkTmFSRl9EeDVEZm1JRFRpNkx0cXFVT3JsOWfSAdMBQVVfeXFMTjlSd2MxdHhSN2tyMGtYOFNGU0l2Y0Z1QnU3U3BLaEdkUVZDSDFkUWhWWnNXTjBERUNlN0NXQVBUTmFJcDVEOWVmUXNRTDc2R0w1TlFwZUFYcFFUWlF0RGlfUFNKdDZ1ZzhXQlBHNjQwc29iaVU5MmFkWXh6amx6Y3U3M0dwRzB4SHJpYmpiQWppaE5mcG5NUnFMc2ZER3ZEUzlzX3prVUU0aWJoYUZ4OXV5QUM1eVNJVHZ6b3JxZ0ZwYi1oOGJXcHRMN3AwTE12UkRpYw?oc=5",
+          "source": "The New Indian Express",
+          "published": "01 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "First phase notification released for Gram Panchayat Elections in Andhra Pradesh - The South First",
+          "summary": "First phase notification released for Gram Panchayat Elections in Andhra Pradesh The South First",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWdnaVdMdkd5Z2w1bUVUYmNRUzZyZUFNMFZpYWRPRVFVVUtnUEQ0ZkhGTzB3c3A4cjRCSzlPUGFWS081N1A4QVVsaTdXS192QTVWYUZBZ05WYmxBLWt4bVUyalpEdk8tczQ5eV9QeExLejVXWUtCaTR6MUFucExxR3ZPYmpnQnlMT1N2Mjl5M2NCbmN2NUJaczhlaXE1QmlfZnFUbEhvUnZpYTFPSWx2b25NYk1Da0VlZXEyc3l3?oc=5",
+          "source": "The South First",
+          "published": "13 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "18 Dec 2026, 07:57:28 AM IST",
       "baseline": false,
@@ -15277,65 +15326,6 @@
           "source": "The Economic Times",
           "published": "23 Nov 2026, 09:23 AM UTC",
           "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "23 Nov 2026, 08:12:09 AM IST",
-      "baseline": false,
-      "new_count": 5,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Unanimous rural polls will spur development: AP CM Naidu - The New Indian Express",
-          "summary": "Unanimous rural polls will spur development: AP CM Naidu The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmNWTUktTmhtcE9QWWowd2Zya3VXUE9KNGJXMDgzR3dEWWRXVzRKbjVuX2VSSk5jNlVVMnJfeTJpemhDUkZKSm5jcU1kcTJQbDh6bnZxRVF0Vm42anhoTFhYdXpTTC0tblh5bXE5NTNLdXpYRnAyYzd0aHotMldmRE1QSTRjUUhBNjAwLXdOOUxLV0ZSYjdVWjhVMlduY0thSTd1amJfOTFSRmdFRTdBdXhWbzkwQmNhakkxbTR4UdIBzAFBVV95cUxQT2FabkhBVS1sdDQ2cXd5cVdLdG5vOUVqTm9ZUWJwaS13UEtISlVGMUhqbEFqaGxuRlNwNUpqQVFpUTlYN2pIZE9GTW1MM1EtbWdaM3RFVEdrYWp1cXJBVnkzOVF0eG80cmh4WnhLUnBrLVhoY0p3SFpXRHoySF9SMlJYVmNwamlxMjdZZG1IN19GTmJRbmdKVDQxeFVPWnJjS3VuWWJ6Q1RkR2lQUUREekZqQnVna3VMM0x3b0pfU1pNZXlaMmxFYTVRMGo?oc=5",
-          "source": "The New Indian Express",
-          "published": "23 Nov 2026, 02:31 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Kasimedu fishers call off strike as minister agrees to hike death aid to Rs 20 lakh - The New Indian Express",
-          "summary": "Kasimedu fishers call off strike as minister agrees to hike death aid to Rs 20 lakh The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVVkWVFEb2FxeVNfbG5hdDNTQ3Q5RDdaSXRielBsUVMySVdJekZCYjVaT2JiZjJyeXh5UmRWdkE0ZXl5bFI2Qk4wbmRfS1BCZW83bWdYQVRMeWg3VFhtOWN6V3NLZnZLV1ctSlpGeHFtSkx4QWgwSHZBSVV6QjRZc19yTndiMVhYQmUzT19zYzA0ckxuZDQxZHhDcVJYdmh1ZUFGMGxmM2ZydUVodjhwQl9YZ0VYMmJIUWVKZ09fOVJWVk9rVVRGOWFoa3hOYVZ1TGRmNlBWaHhLdEnSAegBQVVfeXFMUExnVkhCTGxCX0JyZHNMZDZRcV9yTElGRDlBaFphWWF4cmRMUjExOE9zdmFCck9uZlNVZVZEWVd1OG9mQzhQRkdsOGpOWXZOeTJKMzlVQldkc0hRd0EzcmNUSzlvbmdKMXFSMHBoUEZHLVMwazVxN0NQUEUyaFN0NF9RcUVZNlJkVEhNeUpQNDEyOHdfODF2V1h3MG5neGs5WVJ5UmEtdEp1STEzRXRxS054dWJaaURBUmxDaUNUZ1RyaDJEelNnOFAwWk5KcHkyVTZLbkF0aGRFN3h6M2ZJTDF1aTBSOFJpMw?oc=5",
-          "source": "The New Indian Express",
-          "published": "23 Nov 2026, 02:22 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra local body election results: TDP-led NDA leads in 62 municipalities - The Federal",
-          "summary": "Andhra local body election results: TDP-led NDA leads in 62 municipalities The Federal",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2tiVWFXQWNURGF4UlY0dWFJSklETjVjMmZ4MzZGMjB0ZS1oQW1YMjZXQmFZZ0Z3Yml1dmVCczViOENCS3dSNm12ejZlZjVYVGVTbFBUbWJuRkM3MjZERXNyRENjNGg1SWNuNlZLOERNcFVTVm1xZXZQQlY0T096cFRpdFI4S19PZWJ5Q2xvQnkxM3FJY2cwM241V2NDREhtSnAw?oc=5",
-          "source": "The Federal",
-          "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh local body elections: Municipal polls on October 28, panchayat elections in 3 phases - CNBC TV18",
-          "summary": "Andhra Pradesh local body elections: Municipal polls on October 28, panchayat elections in 3 phases CNBC TV18",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSW5tVHQ2OU1HdE4tQzdKTzRpT0tTZm1JUVVKbTMxR1FObU4taXFkblQ4TnVnWmdGVjhHTVlMcnFyQW5FSnZIeEtIVnp4WGZZN0JiTXotTGh6b1BSU29peVVpdXhUQUdwQmphcTJQc3FjN3dqSG9vQkhOZXpyaFdqSmxRMUVYRFpmMWJrdnJPNzdxRlk3MnNTRjhvZmZfaE9VSUY2VFNCUGFOX2JtOEljWHdCazlnRFBYYWtfNVBXVmFXdlNUQ1lUQXlNN1N0V2Ex0gHWAUFVX3lxTE83V0lXNmhSaVJBYmNFWXBUdlFqcV9hR2xCLVl1eFhMUUk0d3g1T3hFT2ZWUHVVSS1QeFVidzc0bTJUUWYtYTdGWVlzeEhlanFHRFhBRWFVTjdNemdzXzlWWTZNWV9YVW1BNnFCNFFmMG83SlhlVHUwLThIQW9YQ3c4ZTc2ZkpRT0tLUHI1VVgyU0hQdm1xMVNqUUJlZVlITTlRMmVoLWRFd1JzTy03cWJxclVtSzF2akh1dTV1QTlNZU9qVWt6ZXJXOC1JVzJKYmVlVklXR1E?oc=5",
-          "source": "CNBC TV18",
-          "published": "14 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Visakhapatnam Gram Panchayat Elections 2026: Polling on December 2 - Hello Vizag",
-          "summary": "Visakhapatnam Gram Panchayat Elections 2026: Polling on December 2 Hello Vizag",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2RxNmh1Ti1vQ01JQWY5YzU2LXQ2M0NzMGRubnVKZ3BJVUtTVkUwS1lMLUFDU3RMbDZ1TzM2UWlRaVVBSDgtRVhpRHdqVTlfMkdEbmYwM1lGNXluM0o3MkNoYkxRZlZpTkZza2RmRGlySUY1a1dhMGdvcEJjdXVaMUFCZFpQTS1HWW9QaWozNjdfUF9hZ1E?oc=5",
-          "source": "Hello Vizag",
-          "published": "23 Nov 2026, 12:43 AM UTC",
-          "feed": "Visakhapatnam / GVMC",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
         }
