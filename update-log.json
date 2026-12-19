@@ -1,8 +1,47 @@
 {
-  "updated_at_ist": "19 Dec 2026, 07:08:40 PM IST",
+  "updated_at_ist": "19 Dec 2026, 11:24:28 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "19 Dec 2026, 11:24:28 PM IST",
+      "baseline": false,
+      "new_count": 3,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Vote counting underway in 92 urban local bodies across Andhra Pradesh - The Pioneer",
+          "summary": "Vote counting underway in 92 urban local bodies across Andhra Pradesh The Pioneer",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOem1idmJiX01TSmgtN3Q2eHhSWmtLR3EtVWRnamxHS3BfbUZwclNTLWtoS3RFdEhpZXpyOG9haGh1X09XdXJucjZkYjFmRm8wTjdPWkJ6RTlSWFJ0ZnhFX0FOVFJiekpEaGR0bzNCQXpubURlbEpTQjFMTnFuQm5CbUxnXzJoRE9sNmfSAZcBQVVfeXFMTldqNVJDYTJ6c3JFX1FQTFZNZk9CT0RyaVNiTy1TY3FfR2dVOGh5NFdMaFdLR1pvZk1DT0l5TXE1Y2xnaTlHSy1qWE5FQmlDVHkzMUJRVHJFU3l4N2ZwQzUzd1hiWEJrLXlQQktKd2Zhdm5OMmdteWNVWTNZSllWMk5TWjJEbDhfR3F6dHVObFVvcUJNZlIwOA?oc=5",
+          "source": "The Pioneer",
+          "published": "03 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "SEC reduced to coalition’s pocket institution: YSRCP alleges irregularities in local body polls - ANI News",
+          "summary": "SEC reduced to coalition’s pocket institution: YSRCP alleges irregularities in local body polls ANI News",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRnFfTmlFazRvRndLSzFPc0w4ZWVVaHJjeEJOcXMyTjN3S0VIandNNmZHNUlWT2gtZTZzMHRheC1OMUVaYjRpR3BqOVlsWUprTDlkOE53NkxvYUFTY21xZWRiZWR0X3lncmdqZVlfT2xTNFN4UXVXRzlGUWEwQXNzRWxzWWo1WjBtZW0yTXVBa0EtUExXSElwSjNPX2NxZU5QampYYTNrb2FkS3lIeXRxRm9LXzF2VHZZTWl0dHlTQ0FXZUlZcEl5NjlZMFJNTmtOdDhGVThXSFhXbWR4VEluOXJIc3RMQTExWDVkYnF0NA?oc=5",
+          "source": "ANI News",
+          "published": "03 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "ULB polls: Andhra Pradesh SEC extends nomination window for Kadapa, Rajampet, Mydukur and Tirupati after SC order - The Hindu",
+          "summary": "ULB polls: Andhra Pradesh SEC extends nomination window for Kadapa, Rajampet, Mydukur and Tirupati after SC order The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMnUyR3EzU3J3RDhTS3VuS1hKWjVRZDRXZW1RYnd6S3dFODI1YWNhbEVnX3dya0F6VUMzOGN4bkVXVEpEd2dPX0pqeDVvWmNsQTV0MG14YWtwaERoRGNEMG5NZXhfcGhqZ0s1aW8td2ZsRWJOdHdxUzAwMC1zMnFMWFhpUXRRcnB1U1lPbkVMVzl5bnJXVk8wM2JvMkkzVTQwQkxaVzV2ekNNVWgtWUo3U3RBVFZ4eU9wWDI3aXFibEZkckQ4dUt0RUdlLVFydFRPWXZhMV8wSHJyNVV4eHUzWmowd3BOZTRwdUFHcWVaN3FoNnBwU244TUJJSGdHMkV5cGFrR3kxcVQ5dG5ramJoUFlR0gGYAkFVX3lxTE9pOXRvQTFRZnVxZ3QyRVgxaVdOVjV5ZDF4VG5feVJmendDUHEzZ2hNY21GaWc2T1FsVm9pZEd1YUtQbUJCMW9ib2dPTjlmZWExdDVsREJOLWZlZjNHVVZvaHR1ZVc2ME1sLWRDNVJYeW8weEtuR01CNDZYZTZYamp2NFNTSnFkTGJIZUZqeWRIUDlrY2ZZclI4UWN6YmFyUENXeE0xN2lJT0JoRUVObHBhaUdoeXVkVkpoTGViMXZnUEczNUYzSGF6MlpDT3lBZ1pVOEJjZzNwRDVDYWp5T0xHdE5QTGFBbVpEYmszZEJnUXlXbzQ0dG9XSmtBR2hmU2ZjUzJNMWU2SEVMeXZwbmdyRnNtZHkyNVc?oc=5",
+          "source": "The Hindu",
+          "published": "23 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "19 Dec 2026, 07:08:40 PM IST",
       "baseline": false,
@@ -13115,55 +13154,6 @@
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLUt3VkxIeGlQdkFTMkxrN1Z3QW9vQzh0X2xpbnp5cGlDRF94cGo5dXZWWlhNZ1dKTlF6enFXOS1PdkhocTNqSkhlQ1RTTF9LbGNGN1dfUlN2NERtLWc0bFl1cWYzRklqRGJZLWc3TG1tbF9PNVVQQWxUQ2lUOEtzVF9VX05kZjRpeGlQRU96c3laTF8tRFhSTDFkdGIweG1fcDhaOXJQeXRXLUZaYWxDZnVSSy15Sm40U2ZqSjR3QnowelFfTjJBYXdyd2RWdG13aVpuV1FqTXJMOGJL0gHjAUFVX3lxTE12X3B5Vm1KQ3dRNkdYNkU5THRtQ01DLW9Gb2xMTFdZbjNEeU9QdHBpU3pwYVJZS1FqSkgxNjBrMDJIZmJCdjBudHJNdEVzX3BrTUhPa0xXVDdUOUJVNDJoSTloTWtkcEdTYzRWYVNxX1JUQVBNanEyU01rZTJtajFCb3NscEVWNnh6NnIzUm1jWFZBalpoLVlmd0plQUJKNmc4dGlIdkFUVFp3ejR6WHhlbHdxYUgtVm5fQzZhLUFxUG5hYklaVE5YZ0x3VFRmeDlwS3ZlQnJweTB2aFA5SmNDYUhB?oc=5",
           "source": "BusinessLine",
           "published": "01 Nov 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "26 Nov 2026, 02:06:22 AM IST",
-      "baseline": false,
-      "new_count": 4,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Polls for 3,803 Sarpanches, 29,608 Ward Members on Nov. 29 - Deccan Chronicle",
-          "summary": "Polls for 3,803 Sarpanches, 29,608 Ward Members on Nov. 29 Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUkpJSWd3R0V5ZnRlTXhJOW0za2FtMjB6MHVkTElPVU5DRUJCdVZOd25UVlhFdUQtcXRXRW1LX0gtOG5WejBTc25kX0xZWUNoQTE3M2RrZ2FTcm0xVHd3S3Zyck43a2o0OVduYjFpazBMYXVaeGZsalEwMjBIY2lxc3Y2aU4zV0kweXJ3alJCNmRBNVcxRkp5b1E4M0JlNmVabS0tWDhPNTBDR215N3A0QjZKMG9ydGxVLW1maUpGWkUwSTDSAcgBQVVfeXFMTkpCT1pmNDJCMTJtZ0pkVktBbGV1YTZuZWU4dksxckNQcC01QzNsUzViUldjamFxaUZWRmxFUzRiQU5uaWR4V181aW1neXJsNWgwLUN0ZXhndjNNcUptbU1Vam4zeUlFa1lVeFFkWlhhOWJWZFpkajM1Q2pfZjh2eTFxSU1WQ19xN2hkS0xoRWtSM1ctbDNxOUJGOWxPWjVxbmlMeHdFOWVSb3BidXRzazVPbDk4UTJ2S0d0anNDM2ZxdjlZY2Z2YVY?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "25 Nov 2026, 07:02 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "AP ULB Polls: SEC Orders Indelible Ink On Little Finger Of Left Hand - Deccan Chronicle",
-          "summary": "AP ULB Polls: SEC Orders Indelible Ink On Little Finger Of Left Hand Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYnBjM19Zb29LdFBvR2MtalJ4TFVJbmdMR1FidEtITjFhWGVDa3kzRGM2bFp2QldxZGZEVGNPYWlNMFNneXV4eEtSN3NEa1JZdTFtU2c3cHJTWGE0d0tqVGE2WG5NSDVFRVVuZmJRTklWYUFSMnBVc2hEaGowdGdUWk14NmhSREFzLWFrZDcyT1pCdzBLeEd5NUo5TkZvT2lkSmEwRWpfdGpxTjlxNWI3S3ZYSWZkMFRLaDUwZFBfT3pnMUJKcm54RldvV1IweDJydlhzazlZc2Ewd9IB2gFBVV95cUxNYnBjM19Zb29LdFBvR2MtalJ4TFVJbmdMR1FidEtITjFhWGVDa3kzRGM2bFp2QldxZGZEVGNPYWlNMFNneXV4eEtSN3NEa1JZdTFtU2c3cHJTWGE0d0tqVGE2WG5NSDVFRVVuZmJRTklWYUFSMnBVc2hEaGowdGdUWk14NmhSREFzLWFrZDcyT1pCdzBLeEd5NUo5TkZvT2lkSmEwRWpfdGpxTjlxNWI3S3ZYSWZkMFRLaDUwZFBfT3pnMUJKcm54RldvV1IweDJydlhzazlZc2Ewdw?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "25 Nov 2026, 12:31 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #pawankalyan #janasenaparty #apelections2026 - Facebook",
-          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #pawankalyan #janasenaparty #apelections2026 Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd3ZPOTBNQkVVUE96VWtwMEE5dlBPR0NiQ3JfZkE5YV80SVdDTjlBeFBUclRGaE1ZQmdxLXl3OW5KS3FxX0xoMU5NUEd6U0pqTHA0ZGJ0Vk94VzJOM1VueFZJZkI5Y3M1dDZBT2xZU0tBZEVzZG5TdWFqLUdQYk1rcERLaUVvWXRMSUZFOTEyWXVNdW9meC1QMVBsNGVGR3M3M2FxdzVpd2huZVU4S1FzVlpFc3E4a2NwV1pqRms3V0h3YndRRlpCWlZhVkpTY1I5RUhwdTlhRWlaVDBESURSeQ?oc=5",
-          "source": "Facebook",
-          "published": "02 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #pawankalyan #janasenaparty #apelections2026 - Facebook",
-          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #pawankalyan #janasenaparty #apelections2026 Facebook",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR1Nmd3VkLUc3RnhxTjd1QWZ6Xy1laTlBX09ncVh6UHptZjM4ZjlZSEgzdXBLU3NUQjM5RnNTMGVYM2NOUmxGLUdxci1QWWo3RjBLdE9PTkVDMDJqRl81TGxHblluc1M0REJ3MXVVTDBmNmNzX2VWS2N6RnNDUFkzb1lQQ3YwYjFueTlWNGJhODJ6M2doQU1LQXhzR0ltdno1dnktY0lhUkpYV0VMWVRWWUwtMFVLT3p1c2lWZTVteC14RVVXbGJkc0hrRmJQcmt6M3ZSSldDbzJRRXEyRVZr?oc=5",
-          "source": "Facebook",
-          "published": "02 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
