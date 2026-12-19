@@ -1,8 +1,27 @@
 {
-  "updated_at_ist": "19 Dec 2026, 11:24:28 PM IST",
+  "updated_at_ist": "20 Dec 2026, 02:16:10 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "20 Dec 2026, 02:16:10 AM IST",
+      "baseline": false,
+      "new_count": 1,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Andhra Pradesh: SEC halts urban local body polls after SC orders scrutiny of alleged nomination obstruction - The South First",
+          "summary": "Andhra Pradesh: SEC halts urban local body polls after SC orders scrutiny of alleged nomination obstruction The South First",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOTYtcmRNZ1FPNGdpenRuQnlYdEN2dTR0QjBCMng5V3o5S214b2RGS1lLYUVIaGNBYVlsaXdRaGtsM1pwU0JsbW1KdHpoakxFdm04aDBjWHY0aGhwZ3NCb2hiMnNsTDEzTWZxblpIalJRbVdyR291MUI4TTRBejJPNkt5cUxwbXA1cGI3aU9PMjVjWGRxVWdUUjYzWGRrT1dEdDNSRUptX1dMQXZHZXNDNVVhMDRYV0htMVdjV3lnLWZhQmhsTEZxMG1ZeFVpU0tGOFZPVHJGT2NOaUo3RWhrUg?oc=5",
+          "source": "The South First",
+          "published": "21 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "19 Dec 2026, 11:24:28 PM IST",
       "baseline": false,
@@ -13098,65 +13117,6 @@
           "feed": "Official website monitor",
           "status": "Source check failed",
           "note": "The site may be temporarily unavailable or may have changed its page structure."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "26 Nov 2026, 08:33:42 AM IST",
-      "baseline": false,
-      "new_count": 5,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Polls for 3,803 Sarpanches, 29,608 Ward Members on Nov. 29 - Deccan Chronicle",
-          "summary": "Polls for 3,803 Sarpanches, 29,608 Ward Members on Nov. 29 Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSkJPWmY0MkIxMm1nSmRWS0FsZXVhNm5lZTh2SzFyQ1BwLTVDM2xTNWJSV2NqYXFpRlZGbEVTNGJBTm5pZHhXXzVpbWd5cmw1aDAtQ3RleGd2M01xSm1tTVVqbjN5SUVrWVV4UWRaWGE5YlZkWmRqMzVDal9mOHZ5MXFJTVZDX3E3aGRLTGhFa1IzVy1sM3E5QkY5bE9aNXFuaUx4d0U5ZVJvcGJ1dHNrNU9sOThRMnZLR3Rqc0MzZnF2OVljZnZhVtIByAFBVV95cUxOSkJPWmY0MkIxMm1nSmRWS0FsZXVhNm5lZTh2SzFyQ1BwLTVDM2xTNWJSV2NqYXFpRlZGbEVTNGJBTm5pZHhXXzVpbWd5cmw1aDAtQ3RleGd2M01xSm1tTVVqbjN5SUVrWVV4UWRaWGE5YlZkWmRqMzVDal9mOHZ5MXFJTVZDX3E3aGRLTGhFa1IzVy1sM3E5QkY5bE9aNXFuaUx4d0U5ZVJvcGJ1dHNrNU9sOThRMnZLR3Rqc0MzZnF2OVljZnZhVg?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "25 Nov 2026, 07:02 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "SP instructs police staff to remain vigilant against malpractices during Guntur urban local body elections - The Hindu",
-          "summary": "SP instructs police staff to remain vigilant against malpractices during Guntur urban local body elections The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdElZelpEU3RpTWpQeDVEOFVBczV3bDI5a1l5a3JnTGJIdG5CMHRpZW9pR3l0a04xUFFHSEJ5LWRUYU9jektRNnB3UW41d1FLTW9oLUh0WWZFTnF1aUZFdDNsM1NsczVYZ0Fhbm0yZzhSTVk0aTlrbzByOXVyNlRfdmtIeWsycHFSaHBVUVo0TEFGTktZSVFzYXRRTllUdXV6Qjc4U2l4aVJaZ1BueXdHQU1yM0FTRndpbXhJQWIyTjlSakI1akRISDZWQVEtT0hkZHBrNzJJRmt1WEQtTDBHcjQ1bkJ5NFpfWW1VbERkWmdfRU9mQ1dGMVBNS01NaE5RaVFRNldHNDhjWGN50gGTAkFVX3lxTFA0VVE3YmZGUVZybWh1WE81d0xEZmQwaHRaMkcxMUF5SWMtYUxuSUxEUlR2V19nTGJfU3NoM0ZWRTh5Tjg0VzZJQVg3NU9JNEhENUJCc25adFZhMDg5LV9MMmIybWxwSG5IU09VWTBFcmRZaktsa0xHZW5BODBQVUVqamRheHdRbkJ5YzltaWdiajdmTEliZ0xlMnl2ZkVfTXczYlR4SWo0V1gtVmltR2pOQlVKRm9DS2hCZXVHNmZRRkVvSTlHSGhsOWk4cmRwa2VGTndobS1Hc1lvQUVteDF5bmN3MTRDZzdUdTRYMTBMcWk5blpnVFNFSXQzd0xPYzN3SEVkaWZfdi1WajBZZDZyeFFB?oc=5",
-          "source": "The Hindu",
-          "published": "25 Nov 2026, 03:15 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Kasimedu fishers call off strike as minister agrees to hike death aid to Rs 20 lakh - The New Indian Express",
-          "summary": "Kasimedu fishers call off strike as minister agrees to hike death aid to Rs 20 lakh The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbVVkWVFEb2FxeVNfbG5hdDNTQ3Q5RDdaSXRielBsUVMySVdJekZCYjVaT2JiZjJyeXh5UmRWdkE0ZXl5bFI2Qk4wbmRfS1BCZW83bWdYQVRMeWg3VFhtOWN6V3NLZnZLV1ctSlpGeHFtSkx4QWgwSHZBSVV6QjRZc19yTndiMVhYQmUzT19zYzA0ckxuZDQxZHhDcVJYdmh1ZUFGMGxmM2ZydUVodjhwQl9YZ0VYMmJIUWVKZ09fOVJWVk9rVVRGOWFoa3hOYVZ1TGRmNlBWaHhLdEnSAegBQVVfeXFMUExnVkhCTGxCX0JyZHNMZDZRcV9yTElGRDlBaFphWWF4cmRMUjExOE9zdmFCck9uZlNVZVZEWVd1OG9mQzhQRkdsOGpOWXZOeTJKMzlVQldkc0hRd0EzcmNUSzlvbmdKMXFSMHBoUEZHLVMwazVxN0NQUEUyaFN0NF9RcUVZNlJkVEhNeUpQNDEyOHdfODF2V1h3MG5neGs5WVJ5UmEtdEp1STEzRXRxS054dWJaaURBUmxDaUNUZ1RyaDJEelNnOFAwWk5KcHkyVTZLbkF0aGRFN3h6M2ZJTDF1aTBSOFJpMw?oc=5",
-          "source": "The New Indian Express",
-          "published": "23 Nov 2026, 02:22 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Unlike 2024 General Elections, Andhra voters show little interest in local body polls - The New Indian Express",
-          "summary": "Unlike 2024 General Elections, Andhra voters show little interest in local body polls The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUEFHMWtmOG42ekFCREFQWWd0QWRnUm1xV0tyZFdzU1VmVEd1Tk02OWF3QU5CdElNSWt0RjdzTWtOSHc3bEdCYzlud3lTalNxMnZoR2w1R3o4aTNRSDNjUGdXSzcxRE1acTBtWDNwUTlCUEF4VnBaWkpZdkdIMkswelVEa3dBS2Y5VGlSVDNxa2dkajRRMXZORE1hUGJ4bTJUYlhjeUlib3pGNnlBTlJDN0RqcF9CZUN0TnZ2UC11U3JFbVBqck5VMDJTTTBNZ1ZCVXZyR1VTaXJva0VTNXRraGx6eXVKZ9IB8wFBVV95cUxPVmFoYWFuSmRlbnVqcmhJVkFfUzFfbjRIYUJ3Y3NZR1RHamxUN3o4UWlPOVN4QW9LNkNoaXBhQmtlYVJoVkZ6dzJnb2dlQURIRG9UR3JMaWQtZGpBMk9zcmpTWE1XM2d2WEJjcXFyWkJROERncmxIVWY3YjNzT1NCLTEwOG45M0xyV3poTDNSb2lJTV9jNVViaHlpWV9KQ203d181T1dxSVRWb2daMFV3MDJXa1lxWnlqSVMxRmpvTVZjNE1acy1NS3NfRFM0MTZKS1Bud1N6SGFTOWlGeWpjRzhMNmFCRjNyaWY5dnNOdnh1Q00?oc=5",
-          "source": "The New Indian Express",
-          "published": "01 Nov 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh municipal polls largely peaceful: State Election Commission - BusinessLine",
-          "summary": "Andhra Pradesh municipal polls largely peaceful: State Election Commission BusinessLine",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLUt3VkxIeGlQdkFTMkxrN1Z3QW9vQzh0X2xpbnp5cGlDRF94cGo5dXZWWlhNZ1dKTlF6enFXOS1PdkhocTNqSkhlQ1RTTF9LbGNGN1dfUlN2NERtLWc0bFl1cWYzRklqRGJZLWc3TG1tbF9PNVVQQWxUQ2lUOEtzVF9VX05kZjRpeGlQRU96c3laTF8tRFhSTDFkdGIweG1fcDhaOXJQeXRXLUZaYWxDZnVSSy15Sm40U2ZqSjR3QnowelFfTjJBYXdyd2RWdG13aVpuV1FqTXJMOGJL0gHjAUFVX3lxTE12X3B5Vm1KQ3dRNkdYNkU5THRtQ01DLW9Gb2xMTFdZbjNEeU9QdHBpU3pwYVJZS1FqSkgxNjBrMDJIZmJCdjBudHJNdEVzX3BrTUhPa0xXVDdUOUJVNDJoSTloTWtkcEdTYzRWYVNxX1JUQVBNanEyU01rZTJtajFCb3NscEVWNnh6NnIzUm1jWFZBalpoLVlmd0plQUJKNmc4dGlIdkFUVFp3ejR6WHhlbHdxYUgtVm5fQzZhLUFxUG5hYklaVE5YZ0x3VFRmeDlwS3ZlQnJweTB2aFA5SmNDYUhB?oc=5",
-          "source": "BusinessLine",
-          "published": "01 Nov 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
         }
       ],
       "note": "New feed items compared with the previous successful run."
