@@ -1,8 +1,16 @@
 {
-  "updated_at_ist": "20 Dec 2026, 02:16:10 AM IST",
+  "updated_at_ist": "20 Dec 2026, 05:06:17 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "20 Dec 2026, 05:06:17 AM IST",
+      "baseline": false,
+      "new_count": 0,
+      "total_items": 100,
+      "new_items": [],
+      "note": "Check completed; no additional feed items detected."
+    },
     {
       "checked_at_ist": "20 Dec 2026, 02:16:10 AM IST",
       "baseline": false,
@@ -13033,90 +13041,6 @@
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "26 Nov 2026, 05:45:09 PM IST",
-      "baseline": false,
-      "new_count": 8,
-      "total_items": 8,
-      "new_items": [
-        {
-          "title": "Affidavits of Contesting Candidates for Mayor",
-          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
-          "link": "https://www.gvmc.gov.in/",
-          "source": "GVMC official website",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Official source",
-          "note": "Official link collected; the linked notice itself still needs to be checked."
-        },
-        {
-          "title": "Please cast your valuable vote for GVMC in the SKOCH Awards Click Here",
-          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
-          "link": "https://exhibition.skoch.in/exhibition/greater-visakhapatnam-municipal-corporation-gvmc",
-          "source": "GVMC official website",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Official source",
-          "note": "Official link collected; the linked notice itself still needs to be checked."
-        },
-        {
-          "title": "Notifications",
-          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
-          "link": "https://www.gvmc.gov.in/#notification",
-          "source": "GVMC official website",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Official source",
-          "note": "Official link collected; the linked notice itself still needs to be checked."
-        },
-        {
-          "title": "AP State Election Commission portal: source could not be fetched during this check",
-          "link": "https://demo8.cgg.gov.in/apsec/",
-          "source": "AP State Election Commission portal",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Source check failed",
-          "note": "The site may be temporarily unavailable or may have changed its page structure."
-        },
-        {
-          "title": "APSEC election notices: source could not be fetched during this check",
-          "link": "https://demo8.cgg.gov.in/apsec/electionNotice",
-          "source": "APSEC election notices",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Source check failed",
-          "note": "The site may be temporarily unavailable or may have changed its page structure."
-        },
-        {
-          "title": "APSEC contesting candidates: source could not be fetched during this check",
-          "link": "https://demo8.cgg.gov.in/apsec/contestingCandidates",
-          "source": "APSEC contesting candidates",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Source check failed",
-          "note": "The site may be temporarily unavailable or may have changed its page structure."
-        },
-        {
-          "title": "APSEC results: source could not be fetched during this check",
-          "link": "https://demo8.cgg.gov.in/apsec/electedRepresentatives",
-          "source": "APSEC results",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Source check failed",
-          "note": "The site may be temporarily unavailable or may have changed its page structure."
-        },
-        {
-          "title": "APSEC voter portal: source could not be fetched during this check",
-          "link": "https://demo8.cgg.gov.in/apsec/voterPortalHome",
-          "source": "APSEC voter portal",
-          "published": "",
-          "feed": "Official website monitor",
-          "status": "Source check failed",
-          "note": "The site may be temporarily unavailable or may have changed its page structure."
         }
       ],
       "note": "New feed items compared with the previous successful run."
