@@ -1,8 +1,27 @@
 {
-  "updated_at_ist": "25 Dec 2026, 02:21:33 AM IST",
+  "updated_at_ist": "25 Dec 2026, 06:25:56 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "25 Dec 2026, 06:25:56 AM IST",
+      "baseline": false,
+      "new_count": 1,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Andhra State Election Commission agrees to publish candidate affidavits online following PIL - The News Minute",
+          "summary": "Andhra State Election Commission agrees to publish candidate affidavits online following PIL The News Minute",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOODdfX19sbjRoYmtYUElLbWFnNk9ybE9xWXEyVzh5SnJqZVNXUlBjLUpGaW96SHJLOGtVTldYRkZEOEpPSWVVMmEyMjV0aTZ4Yk8tdmZHS0s0QW5QNVNFbWlPSE5INlhOdlJwZXE3SWd5LWJZcUNXZ19QNktYZ1VzencxRnFXZ1VGLXF6QllMUXNscFZTcGY3c3hSamt4S08zNFVMLVpDck1pMFE1eVRBQWhQalg4czhBekoyQjBmWXhBU2ZHY180clRVelVJdEZSU1o0?oc=5",
+          "source": "The News Minute",
+          "published": "30 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "25 Dec 2026, 02:21:33 AM IST",
       "baseline": false,
@@ -5618,55 +5637,6 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHotRjVMMlE2N184a2pXM1JmVnk4MXlOU1FVUElnRVdDT0ZNYlFPQ0VnbUVXeUxrbWlwUUZFX1ozVGNiY05mdk8tM1JfX1Z1VDdfLWpHUnlxb3JUUzZIMGVUQlFSNnl0RXlhZXQ2Q2dEM3I5ZWdxcEV5Y3B3Wk91ZGFaVmVSOFpZUV9MSjZHMlNtc3RaOGd4YThCMGFILWc?oc=5",
           "source": "tennews.in",
           "published": "30 Nov 2026, 06:17 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "06 Dec 2026, 01:09:48 AM IST",
-      "baseline": false,
-      "new_count": 4,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "State Election Commission lifts Model Code of Conduct across Andhra Pradesh - The Hindu",
-          "summary": "State Election Commission lifts Model Code of Conduct across Andhra Pradesh The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSDNqX3FIdmZHLXhpaW1DNlc0WVZlaWlIMTllS2FhcUt6akNiYU5ic2VLa2VwUWs0YTJFSXdKajBRZWNkcXMxQXdmWnBFU1ROYXJLWS1mbFFpSVFkVWU5NzN5Tl9NR0QybG9pVTl0VDFrMFBPdGd1b2Nfb21MWGJTXzZOWVVDY0JVd2h3RnZ4U09ZZnhjMl9BMHJqY0t3V1ZyOXVBQ0VVM2hwNGlMVC1mQVRpSzdhZEl0VG81Q1RiN1ZXaWtMZmpoRS1UOG81V1J0VzFBSmdBblZiZkJMQy1SWDBqaDFOSnRYNVHSAeoBQVVfeXFMT0gzal9xSHZmRy14aWltQzZXNFlWZWlpSDE5ZUthYXFLempDYmFOYnNlS2tlcFFrNGEyRUl3SmowUWVjZHFzMUF3ZlpwRVNUTmFyS1ktZmxRaUlRZFVlOTczeU5fTUdEMmxvaVU5dFQxazBQT3RndW9jX29tTFhiU182TllVQ2NCVXdod0Z2eFNPWWZ4YzJfQTByamNLd1dWcjl1QUNFVTNocDRpTFQtZkFUaUs3YWRJdFRvNUNUYjdWV2lrTGZqaEUtVDhvNVdSdFcxQUpnQW5WYmZCTEMtUlgwamgxTkp0WDVR?oc=5",
-          "source": "The Hindu",
-          "published": "03 Dec 2026, 02:15 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Unanimous rural polls will spur development: AP CM Naidu - The New Indian Express",
-          "summary": "Unanimous rural polls will spur development: AP CM Naidu The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmNWTUktTmhtcE9QWWowd2Zya3VXUE9KNGJXMDgzR3dEWWRXVzRKbjVuX2VSSk5jNlVVMnJfeTJpemhDUkZKSm5jcU1kcTJQbDh6bnZxRVF0Vm42anhoTFhYdXpTTC0tblh5bXE5NTNLdXpYRnAyYzd0aHotMldmRE1QSTRjUUhBNjAwLXdOOUxLV0ZSYjdVWjhVMlduY0thSTd1amJfOTFSRmdFRTdBdXhWbzkwQmNhakkxbTR4UdIBzAFBVV95cUxQT2FabkhBVS1sdDQ2cXd5cVdLdG5vOUVqTm9ZUWJwaS13UEtISlVGMUhqbEFqaGxuRlNwNUpqQVFpUTlYN2pIZE9GTW1MM1EtbWdaM3RFVEdrYWp1cXJBVnkzOVF0eG80cmh4WnhLUnBrLVhoY0p3SFpXRHoySF9SMlJYVmNwamlxMjdZZG1IN19GTmJRbmdKVDQxeFVPWnJjS3VuWWJ6Q1RkR2lQUUREekZqQnVna3VMM0x3b0pfU1pNZXlaMmxFYTVRMGo?oc=5",
-          "source": "The New Indian Express",
-          "published": "23 Nov 2026, 02:31 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "TDP sweeps four Municipal Corporations across Rayalaseema - The Hindu",
-          "summary": "TDP sweeps four Municipal Corporations across Rayalaseema The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXNURlZzQjZKdm4tU0ZkVjdGcC00SHJ0LVlhR2pDRXUyY1JDV092eElrTzZ6M0NselBTRW1YLVZOWE5YVU9iNXk0UDRUR2NFbFRTUXRwbXdaYWEzMHF4cVVldlRLNDZjUG1tZHduSFB3cTJMYlMteGlxalZSVHFNUmdNaDJpVWllWU1xLTdqSFJyTTROZm1TSHF1Yk1GcG9uVmw1U2FBdjRfcDBJbktFNVBabEdWWVZNd2xkUlF6NEkwR0hYbi1lSG9n0gHQAUFVX3lxTFBGeS1FTXNQak93N3YtVE9pZ3FtUFdHaHQ5ZUVxRnRPNnlqYWF6aU1aZEx3UFVZalpFSWF5VjF2MWl1aXZzdFVXc3VNdnlkMDQ0X2djR3lwYU92NF9vc244U19OTWFNNFJ2NEVZTkE3SXNWeTBqa2oweXFsOENFV2pYcW5KNmxrbVZ0eUJUZ2tXaE5PTmhQQUhBZHp6X3ZUcEZtWmdlNDBDcHhPX0l6Wkkxb0FybTRKbU04cFo3bm1SMTVOVFg0TEFnQUxJV18tc00?oc=5",
-          "source": "The Hindu",
-          "published": "04 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Municipal Elections: 60.96 percent polling recorded - The South First",
-          "summary": "Andhra Municipal Elections: 60.96 percent polling recorded The South First",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanJjVWZMMjJsbzVyVkZlZVR3NVlud1QzOVJyRFJjdGVuZW5vb2ZpTlA0RWxiVFJSZmF5aW5EZDVvRzFYaVBEN0xQNE5faUlGZElUck9tMEtyT2VKUV9XQW5aNTBkVFF5S19YZkpYbnF5Z3FWVFFkal9DczBRa3kzbWJLT0hrdWVNNXIxRE1Kd1duSHNlSGVWb3E5RmUwZlk?oc=5",
-          "source": "The South First",
-          "published": "02 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
