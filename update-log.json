@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "25 Dec 2026, 06:25:56 AM IST",
+  "updated_at_ist": "25 Dec 2026, 12:52:19 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "25 Dec 2026, 12:52:19 PM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "AP completes rural, urban local body polls in record 54 days - The Times of India",
+          "summary": "AP completes rural, urban local body polls in record 54 days The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0VzS2twaFItc2hSYWJLQk1QZlN6NkpUMmRINENZM0I3X2hqQ3Vtc2Q0RXlhYzR0cFc0OGhZb3RXNHI1aWw3S2tXcUd3VGhiWjFZZ3NQWnJEZHlTZ09iOG5lS2hoa0ZvWklTblVOWXhuNmZoZEUzUFhWRHJBNHJ6NjdSUFkxTERXLVhkMkQ2N0k0Z3NaVTY0S1dxZ1NSSUdCSDNBOHd1QkZYZ2J4QVhMNEg0RHp6VTNKZ0dIWmx2Vk40T1NkVVhzSGxSSk85VklvLVFn0gHYAUFVX3lxTE5lSzRmQlJXYTluVnhDRTNnNC1DZTZ1ZEFLVmhrMm9WZWNFRnUxU0RtMzNHS05tVVJfeW50TnBkVllGWmdSbFVkN1Z5YWZPZ25ZTlZhY0ZuVExwWWtlRTJ6SU1xQUdmVm9fZWhyV3pSeERDMWpUNWtfejBfb3VDbG1NcEo4OTBkSkt3QTdMV2p0ekRkVmVlb3BIbmJWendPLWt4RG50clN0dkhUX2x2MEt0b1FPRnRNRzFXbEltQ3Q5cmt3UFJ3WXo3VFhjYlBYLUVqdjYyWjhRdw?oc=5",
+          "source": "The Times of India",
+          "published": "13 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign\n\n#burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV - Facebook",
+          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1dPeFphWEROYkx1ZW5pSFFFMnBNSml1RnJLcDNGcGoyd0tNODN3MlE3R0dpMUFVeHJYTzRRbXo4X2FJWXpDWkZCdTUyaFl0akwtLXpZaGNhVHJOSGNmWFhkZ1pZTHAxcWFkZFpsU1N3d1FlamJnOUZIUXFJdGp2aUdmOVdzRGVhT253dTJKUVJvc3lzTE9xQ2ZXZlphWG5neERZSWdjdTY4aHZmeTc3Z05hT1YzNUZiMVVveW9vYzRBejhaU2VNdVpGb0ZBM0hvTHU1WFBtYk1wa19zVzNj?oc=5",
+          "source": "Facebook",
+          "published": "01 Nov 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "25 Dec 2026, 06:25:56 AM IST",
       "baseline": false,
@@ -5608,35 +5637,6 @@
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXhyaVk2SkEwcTZQdDhINGF0TTdJaGFpX3dHMmc1T1pwdXVrMC11bDJzcVBCTUMwcllsTnJXUjdCVmlkNjJ5eUhJcWdMNjdmbG1PUUEzQ2xwbUtKU3BhOHhMT2w3bXdHbXF1MGpBcVN3OWk2N3l5WXBNMmVQcE43Q1F5NEc0WjhSMnlNdFMzaWN2VVdXVktnYzVDRENBelNLbHBoUV9fTlJJYi04Y3ZnYmd0YkZCN0ZBNUxLUVlVbVdPQ2pHeEs0?oc=5",
           "source": "The South First",
           "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "06 Dec 2026, 06:44:53 AM IST",
-      "baseline": false,
-      "new_count": 2,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "CM Naidu Hails Alliance Win In AP Local Body Polls As Historic - Deccan Chronicle",
-          "summary": "CM Naidu Hails Alliance Win In AP Local Body Polls As Historic Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcHJ2WTd2QU1VR085UlpqTlVXZHphRUJUSXFuVVA4VlRtbTFKREtQSUlYRnVidXBXSjYyWmNoSmY5TW9lZDkxcjdzLTMySDVqR3dxQkVHX0xZbUdQQ2hOajNYQ3BXTzUyU2dZUFg2Y2E0ZnhtUFYyNW5ES1pCanVVZ2ttTGFLWmQwQXpvTkY0Nnc4VGFjcTJHWWl0NEowUnFHdmVySGRUcW5OWlNpNTR4ZlNickUyRUVkTHdXY0pLNXBZYW5hME5YY1RscEEwaTBQY0dNSUlBZVDSAd4BQVVfeXFMTlZLTzhPMXRoM1pyUkQ5Sk5kdmY2amZOajc3SHlIYmxtMExRTmdFeU1qTWhaRlNJUWJZLWpzcW5Fcy1SMHF4SndrSkZQTHQ2NmNsMXNrQTBicHhpUjdBbDBzMGYxX3pCZXRHZVVfdjZ5QXJueGZJUWlDNkoyXzc0dU9FMVF4c2tseGFWcGZmdU8wQk11NmhFTG41R2FtdW9oN2Fsa1dLekZuR0RNeEhTZDUyRTE0LWsxYXB1UkRlcWtoOWhoZG9XTU5sWlhMZUFNb2FlY3hfbG5iNmE5cVF3?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "03 Dec 2026, 11:54 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "TDP-led NDA continues domination in gram panchayat elections in Andhra Pradesh - tennews.in",
-          "summary": "TDP-led NDA continues domination in gram panchayat elections in Andhra Pradesh tennews.in",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHotRjVMMlE2N184a2pXM1JmVnk4MXlOU1FVUElnRVdDT0ZNYlFPQ0VnbUVXeUxrbWlwUUZFX1ozVGNiY05mdk8tM1JfX1Z1VDdfLWpHUnlxb3JUUzZIMGVUQlFSNnl0RXlhZXQ2Q2dEM3I5ZWdxcEV5Y3B3Wk91ZGFaVmVSOFpZUV9MSjZHMlNtc3RaOGd4YThCMGFILWc?oc=5",
-          "source": "tennews.in",
-          "published": "30 Nov 2026, 06:17 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
