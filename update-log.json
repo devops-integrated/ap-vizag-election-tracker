@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "25 Dec 2026, 08:26:47 PM IST",
+  "updated_at_ist": "26 Dec 2026, 01:55:04 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "26 Dec 2026, 01:55:04 AM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Women eye bigger role in AP politics with 33% quota in legislative bodies - The New Indian Express",
+          "summary": "Women eye bigger role in AP politics with 33% quota in legislative bodies The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUFNPQXdXWlBEaXBVbEtOMXViM3B3MGNBZU0zblcxSENMOXg3RUQ2NUljb29BNDhwZ05ZbkZqTU9CZzhwZWdxYzR2cUpRWEFncDRNdW5JbWw1SGhCNExxUFFTbkt4ejhlOWV4UGJQampZRjh6UHBWenRJX0JmMXlRLVNtZG4wNUZvU3l0WmRXQmJKSmczMVo5aGJTTFA3STIwQVVtLXRZdkRTX2dsUmxtNENiZHV2XzJQaF9iZXVTa0N3T0pTcXB2bFd6djhrNTQtUjcxQXZB0gHjAUFVX3lxTE1ab1ZuRHY2UmFrb1hEdlNhRnFDT2NQNUQ3azdxZW5IMmppeHFKMDFRSU5PYWtOcTlESFJLUUFTalk4OE5rWXJWcHFuQVBmSFIxNGM1cHlwSG8yM2ZMSk00V3dZak5tanlldVN5RFlSZ0tJbDV5aWdKWmpDNnR5cU1McDJfTUprY1k4M09zTmlJMHExRkJzZ3pDRzFCYjA3dFcxZFZRMW9ZcERXTDliYlpCSUNKXzJOWVFtRkVVbERET0JuRTRmeGhGZnFqN2FUdFRIdnZuOFQ0R0xVOTMxMnF2THFR?oc=5",
+          "source": "The New Indian Express",
+          "published": "10 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh police intervene as Odisha stops Kotia villagers voting - The News Mill",
+          "summary": "Andhra Pradesh police intervene as Odisha stops Kotia villagers voting The News Mill",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTZ0aklPSDlzd2YxSFlmbDlyc1NwcFozSFlwNVo5bnVPOUxSM0lPQllpaEtXLXo5Qi1oQ1MyOGtkcnhFZUh4RC1MbFR2REpYc3pwN3N3bUlpdjJ4YWdQUGdpaDdXS1F5eXNwcFQ0SUgtUmpOMVpGemlNUFJPWGhpWXRGSGtQazBISkZ2Y0dGVnotT2NQdmZvbU9iNFlmLXc0ZjVXbEhB?oc=5",
+          "source": "The News Mill",
+          "published": "02 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "25 Dec 2026, 08:26:47 PM IST",
       "baseline": false,
@@ -5568,45 +5597,6 @@
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUkJKVktxSk9zVXJZdXNXRWRaa19TMVIwaDljUmhidkxLUUs3ZlZQNTBPU1E5b2lzR0Nva3VadjlrWUw1NUY0UmJaMW42dDVVeF9mOWhwekN2RHpsMzl2a2hKZERiZWpJYXFIbkF2ZVl5TlF3U2tOdmdaVUFPNlh2TXVCYXJHcUhka05NZGdsMUZwZkpQRUxseExhUmNXY1RLT2hHUF9XMGRMajBrWXNyU0dtMmR3MUVvRlNlS3F3TmNCcThMRU9pa2hZa2JBUjY1WEF2a1c5RUNWRnZSdFlJRThyZU9uaEJpdFlKLTNqaFBrOV9IWEtKT19ibi1yd9IBgwJBVV95cUxOYXpKbTZTdmNsR1RTSG5MLWNTaDVfUGlZcExvU1pHeXBsU3VSUXhOMTlzTktlVEJ2M3dOZ2xxdzF5bHBqbjUyMkh2MXhCa25Qb19wb1NQRTluR3NkNG9LVDhQM1ZQODM3YUpoN2RSWW1NUjJsRUVrZzNiZWRvd3VvS2RBZ2ZTOHV1T19aRm02UnBmcjFxSm5mZExQTHczZEd5eFZaN3oxOFdrNjd1SmZ2elQxZ0NyaHVBRnlFYjEwTlZ2UVY3QmxPeWRwbzFwMlk4bDZPVUkxTVN6Mzg3RlIxeHZPeEpmVV9RVEtVZ2dUeWZKdklxam9RVlVORXBWbjdXeGFz?oc=5",
           "source": "Live Law",
           "published": "27 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "06 Dec 2026, 11:08:18 PM IST",
-      "baseline": false,
-      "new_count": 3,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26 - News On AIR",
-          "summary": "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26 News On AIR",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVN5TzFFVnhlQUdTVXFhX1hFRUJ4TkJFTENDWHBoTXJoNEhSZFVzTGZPZmh2akFsaG1jaUtjTmJWSVhHQ0NPQXdsall3c3pTQWFOejVOZ1JNRjRLMlk4ME9aMl9VUFBBc0J6V0M1STlqalpma2c5ZVVvUGExOEZ0endwY1I0Z1lSMFFfR0VNbmRPN195LWxsWXBDeVRJTEVoMzRYWkhQSWk1REFRZnRCQUFiNnZ4cmdVVUM3aGVCUVIya21XbWcxbS1WU1ZjQQ?oc=5",
-          "source": "News On AIR",
-          "published": "06 Dec 2026, 11:05 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "State Election Commission lifts Model Code of Conduct across Andhra Pradesh - The Hindu",
-          "summary": "State Election Commission lifts Model Code of Conduct across Andhra Pradesh The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVkNZSTRGMlFMRlB0RjRtSXhZTDJzeWQ5cEgxeFJqNmE3cEYyY0dmTjZhblUweUowQzl3VVNjZ1plZ0IxVmlranV4TlUwSXlQS0NTblZfamtMWjVXX1FJNGhESENMWGZCZHNzMzBrQ3dFTlFSLVlBbi15TjVLYUJBd3FQemlFcXJNTmNQT3JmMUhtaHM5ZExQMmFpN0MzNFV5NXRybEY5NnZ1MEp5UzVEZzd3RHd4dTYtR0dzTTNyWVQyM18yaE5JdEpoSnhBcTlNWi1CQklEaFVOYUs2TUlIMXJod9IB6gFBVV95cUxPSDNqX3FIdmZHLXhpaW1DNlc0WVZlaWlIMTllS2FhcUt6akNiYU5ic2VLa2VwUWs0YTJFSXdKajBRZWNkcXMxQXdmWnBFU1ROYXJLWS1mbFFpSVFkVWU5NzN5Tl9NR0QybG9pVTl0VDFrMFBPdGd1b2Nfb21MWGJTXzZOWVVDY0JVd2h3RnZ4U09ZZnhjMl9BMHJqY0t3V1ZyOXVBQ0VVM2hwNGlMVC1mQVRpSzdhZEl0VG81Q1RiN1ZXaWtMZmpoRS1UOG81V1J0VzFBSmdBblZiZkJMQy1SWDBqaDFOSnRYNVE?oc=5",
-          "source": "The Hindu",
-          "published": "03 Dec 2026, 02:15 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "SC’s holiday bench hears YSRCP nomination plea, Pinarayi Vijayan’s challenge to FIR order - Supreme Court Observer",
-          "summary": "SC’s holiday bench hears YSRCP nomination plea, Pinarayi Vijayan’s challenge to FIR order Supreme Court Observer",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjZCTkFuNFZMbmJ2Qm5wWmM2M3dfZ19QcXBfT1lxdXlSVDB1WFVoYUtYNFVJaU1hZjFZYkNhWmY1cXN2c2dHV3ZJUWNKS0lYdzc2QmVkUnlyZGxoWjdRNVlhX1hOVzBYTlFOT0Z1aGZnaHBPb3IxdHlDMHY4YnZwTExqd3h5bDY3dmJJZXRESmVUbEpQQkNkMTR6bHJtaE5PVU1iV0hWajJtY2xfOTBrTnB2alBRRXNkSVdBM0Z3?oc=5",
-          "source": "Supreme Court Observer",
-          "published": "21 Oct 2026, 12:07 PM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
