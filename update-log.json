@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "26 Dec 2026, 05:51:50 AM IST",
+  "updated_at_ist": "26 Dec 2026, 11:48:50 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "26 Dec 2026, 11:48:50 AM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Andhra Pradesh police intervene as Odisha stops Kotia villagers voting - The News Mill",
+          "summary": "Andhra Pradesh police intervene as Odisha stops Kotia villagers voting The News Mill",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTZ0aklPSDlzd2YxSFlmbDlyc1NwcFozSFlwNVo5bnVPOUxSM0lPQllpaEtXLXo5Qi1oQ1MyOGtkcnhFZUh4RC1MbFR2REpYc3pwN3N3bUlpdjJ4YWdQUGdpaDdXS1F5eXNwcFQ0SUgtUmpOMVpGemlNUFJPWGhpWXRGSGtQazBISkZ2Y0dGVnotT2NQdmZvbU9iNFlmLXc0ZjVXbEhB?oc=5",
+          "source": "The News Mill",
+          "published": "02 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Local body polls: 14 cases booked on the last day of nominations, says Andhra Pradesh DGP - The Hindu",
+          "summary": "Local body polls: 14 cases booked on the last day of nominations, says Andhra Pradesh DGP The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTkU3cnBZa0MyWUlqdXRLWldiR1huVTBaeFdSNmZOdFNkNEdzaEVQbXk5Vk8xRFJvUTQ0N3hScllISGItUktBbUQxUk1Pam5ud1ltZmhndGlHS1lBVXlxTE5yZ21zRkE4eHBpOC1MNjJENFR2TnJFZHFNdjh6cEJQWmFuZDR5SFg4TVEwUzg4aDY5cDRpSzd2VTRtc1NfQmNzR0J0RTFGVlNSQ1ViU3FWS0NhcGtubkZlY0lxc1lZcWFpSnl3TnVXd3R2aWxtNHFIYXlPQndLay1lc2E1a1YwQ1gyX0l1dkt5c2NienBOX0JkNGfSAfoBQVVfeXFMUHFKN0JJT1pDNld2bnV3RXE5eW81d09aWFZTREI5Q0gteGV0cmFOX2UxTVVha29JR0FQakkwaWZ4Zl9pYlpwZVdtVWh4cnpZWUtoTUNYLXhhRHlxdmFjSjBZYUd5TTlDWkpHbFVrczNTT0dpSG12MldPem94TkMzb2NTMzZveGt5WWlaaVY4aXJ4TjFXTTFiMmc3YVN5ZkUzRU82T1dCYnpVaGo3dTRTQlVKRlFlbWRJQWRhVHZxWDNES2lkN1hVd1Itb25fOUpSQmZOWUVaSVBkX2xBZG1LSmdtczlDME5JM1BZOFJncFl1SXlPazNYeTV0QQ?oc=5",
+          "source": "The Hindu",
+          "published": "24 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "26 Dec 2026, 05:51:50 AM IST",
       "baseline": false,
@@ -5558,45 +5587,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUdWbDJrdnh5U0l4emhadDExSmdjZkptR09qaXpYeS1pbTdOMGZCaEthU0JaUzJjaE9Jb3FPZVB1aldSNmlsLUVzb3hoZ0hVN1J6My1OdGo1UjE4WHhWWWFwYnJlb2U4djNfRWxCanVXUDBqclA4TjFBRkFRYno5OGt4ZU5iMkhEblhPaVE0ZzVmS3p2bDh6bFRYaEROZDZYQ2VOYVpMenQ?oc=5",
           "source": "Inshorts",
           "published": "04 Dec 2026, 03:31 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "07 Dec 2026, 10:05:59 AM IST",
-      "baseline": false,
-      "new_count": 3,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "NDA alliance’s victory in local body polls reflects people’s endorsement of govt’s performance: Andhra CM Chandrababu Naidu - ANI News",
-          "summary": "NDA alliance’s victory in local body polls reflects people’s endorsement of govt’s performance: Andhra CM Chandrababu Naidu ANI News",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNY0lhcy02aUlUM0VWUFhKeDlBSGF3N09XV3kxWllNWlJLOVBDREYtMnkxVDZMZ3djOHk4MXhZREE4WmpCSHFNS1BwUzBnVmQ0U3QyS3YyMWJldkpCS25LNnhDRHNoQURBaGZncTItbXNJS191c1UzMW1LZS1nR2FSRlZNVm8xYmV3UjRYVFRFTmRCNnc2YWZFWE1FRzBXaHFMeW5QcXRMZ1RmNFl1eW1SYTNONFVvZEZZX0tDbXE1TlBHYm9Xa1hCbjRCaEVrYUR3dWcxaW5fbC1TeWNndjdiQmRkRTIzbWhXcEd1YWVYZ3hGbXN4Ni1seFh0SnFMZ1BGLV9xMmRqa3dOd2VtMjNrSTNUbUxDcWVOMlVQS3VLMDM?oc=5",
-          "source": "ANI News",
-          "published": "03 Dec 2026, 04:25 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Jagan to move Supreme Court again over ‘obstruction’ of YSRCP nominees in Andhra local body polls - The Hindu",
-          "summary": "Jagan to move Supreme Court again over ‘obstruction’ of YSRCP nominees in Andhra local body polls The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaWF1NUFMSFQ2NHNWZmZwQkFwc0JJbk44OHhxSmdXeUNlanVVQ2NpeXo5T2tBNkRHblZGSFladUNLeUtFNDdZdXdrT3JvVUtxbklEdmJrcGtYb0QwdVhjTERBdFp2T2pVc3ZTMzR3cFpJTXVTT3hxb1JkendGRDVjNVgxYjNiWUV0YnBnd3JpOUVialhpZmhxUEhFckt3ZHV1OWVNYzlmZ3MzaFI3X213MW9SdnpwdWZiZGxxc2RubmJ5R3BaSUJGdHhrZ2xKNGpKYklrV2wzc2JyNGpSWUFkVXozWGdhdGdJTkV4VWNLdy0weURHVFFlQmJDUDB4UdIBhAJBVV95cUxOMFdTc2Nrd2Zhd3BfR1Y0WmNhSmlLZ2NjYzZvYUxNS19odzFKVEV4SmNiS1ZlalNMMmVodkNCNTBzNi1kWDhad1RwUkRTeXMyeU56ZDdnQU04MHV1enZ5Vkd4RlU0bUlhelQxdzlsNnZ4SGhDMi1Pcks5ZlhvMjJuOGl0VTlVTmc5N3dPSVEwN3ZfY2psUW43OGpiQjBlUHhQUlJEU0ZEcVFlaWI1VnZwTTFHdk9TWFdqZndrX1lnVnBRSllQRWlvM1lJN2JsN1A4Y0JYeWZScGpMalhFYU9TcXBoX2Y1dDAtdGdMTTh4WTlnZk80Wkgza0M5MGNWUHVxcUsxdg?oc=5",
-          "source": "The Hindu",
-          "published": "23 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "NDA leads local bodies elections in Kurnool, Nandyal and Anantapur districts; YSRCP wins Nandikotur - The Hindu",
-          "summary": "NDA leads local bodies elections in Kurnool, Nandyal and Anantapur districts; YSRCP wins Nandikotur The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHdPeUJRS3Jmd082WGxkOHpUWGlyVTZuQm5tVE1KekVkR2J2dGVvNDlHaGV6eVBjYlRKOWVYUS1iSzRnd2tvQm5GenhOblM1UzFGRlo1YjJ3eUJvVTNSWTRYWjM2VkpXdEp5RnBFa21nNTlQdy1xWUhxTGFaQ1hWZXV5ZzNWaU1KTnlwX0FJckdVMnpibFhaZ3RscFRTQWxGQ016UWVobWxKZTdjWUZvWkROQkdzRkt3dDRxX19aZGZYNm41bGptMWh2WEI0eUJ3dlMzRlZwbGRJUDZmLTZMeFFsbFFoTHVOTnRPUk1XRF9xdUtn0gH7AUFVX3lxTE9lSjRrejFvSTBnaGxyN1FsT0c2c3JJZks5VWlQM1c0eHpaaS1sT21rbUtMdGMtTGMwVjM1WC1MMkE0Q1hkZ05lZVRLUnREcV8tUkR0c0NoQXlfY1lTYXk2eWFqSExMMkhWNU1YNnc1c2FfVXpqTzBLRVYybklzUi11NmE0em50NlB4LWxJR3JKcGtfc0J1dFo5anV6ZnRYQ2JiSGh0aFpNdDJIRTA0S1lfaTczeXZXVUNkRnlBeEppM3J2MWJEZ3NfUzdFTENZWWhJUEhreU1URzlGSkpRNXJhUkI3UFpGVWRNS0s2V3Z2NEd4TzBHRzdSOGlZ?oc=5",
-          "source": "The Hindu",
-          "published": "03 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
