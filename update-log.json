@@ -1,8 +1,57 @@
 {
-  "updated_at_ist": "26 Dec 2026, 11:48:50 AM IST",
+  "updated_at_ist": "26 Dec 2026, 06:57:23 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "26 Dec 2026, 06:57:23 PM IST",
+      "baseline": false,
+      "new_count": 4,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "SEC directs Collectors, SPs to ensure peaceful local body polls in A.P. - The Hindu",
+          "summary": "SEC directs Collectors, SPs to ensure peaceful local body polls in A.P. The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMFlmaVRjR0ZaT0hFeXhUMFdfS25LTUNUdkJNMUpyZG85WlhHSG0xTWFWZnhya21JUllncGdMd0JyT0dSQUVGSHpDZnpVTG51bzJxNkNRWTJmQVlUNW1FVmxBLTlzZ2F4UG93YnctM05Gb3dFVlFPTXRRUjgtelgzMlVBTkVKLXNRZ1RvS0pSby0xcGw4Y3g2bzNZLTZZNE4ydXZpNnE2TUpBYXU3cjdFMzZpVlR2SUlPUEJYYlIxb1dUbWVxaU5PQmpmMDRtbjFVZXfSAdgBQVVfeXFMUEpoLW9jd1B1YVQwYzZCSzNsTGFNUHdpS19XeFBHbmNBbTBsQW5NeEIzOXZ3SUs3Y0V4cXR5WnUxYzladjZ6RTByOWJNRGd4NjJ4VEFqcjVKaUFXQ1V1TWhaRHVxUkRDQ0F2c01CUEdWeVFZZmZBUTd0S2ZlWTRGc1RLMU91Tm1jR2luNGpXNHBFQVd4NzBWd0ppR0tzYzJrbWkwUkp1NmgwMXhFb3BhbHAyX3VONHFfTTdDWUV3d2E3LWJ2X3ltR3o2eHowVEhVWDNFcktrLTRZ?oc=5",
+          "source": "The Hindu",
+          "published": "12 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "AP completes rural, urban local body polls in record 54 days - The Times of India",
+          "summary": "AP completes rural, urban local body polls in record 54 days The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0VzS2twaFItc2hSYWJLQk1QZlN6NkpUMmRINENZM0I3X2hqQ3Vtc2Q0RXlhYzR0cFc0OGhZb3RXNHI1aWw3S2tXcUd3VGhiWjFZZ3NQWnJEZHlTZ09iOG5lS2hoa0ZvWklTblVOWXhuNmZoZEUzUFhWRHJBNHJ6NjdSUFkxTERXLVhkMkQ2N0k0Z3NaVTY0S1dxZ1NSSUdCSDNBOHd1QkZYZ2J4QVhMNEg0RHp6VTNKZ0dIWmx2Vk40T1NkVVhzSGxSSk85VklvLVFn0gHYAUFVX3lxTE5lSzRmQlJXYTluVnhDRTNnNC1DZTZ1ZEFLVmhrMm9WZWNFRnUxU0RtMzNHS05tVVJfeW50TnBkVllGWmdSbFVkN1Z5YWZPZ25ZTlZhY0ZuVExwWWtlRTJ6SU1xQUdmVm9fZWhyV3pSeERDMWpUNWtfejBfb3VDbG1NcEo4OTBkSkt3QTdMV2p0ekRkVmVlb3BIbmJWendPLWt4RG50clN0dkhUX2x2MEt0b1FPRnRNRzFXbEltQ3Q5cmt3UFJ3WXo3VFhjYlBYLUVqdjYyWjhRdw?oc=5",
+          "source": "The Times of India",
+          "published": "13 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order - The News Mill",
+          "summary": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order The News Mill",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORXoxVGpLU3djRnE0R0hYWDM0QTRmM1VtRjc2MDhYZ2NtUTY3VDYwb1VzZDNlU1Y4NldsOHhRdWVJYWdVREhQblJHNlo0Nm95R1dBMDVPV1JpOW93YTdnc05mS3lsT1JtdG5HLTlZWVB2RkVhWWI5cm5hSTgzLVJRdG1wQ2pvTGVHNjBSSlp6aEZxamp5SzcyVlUxMFl2eE9NdVFjTDktcGNMTlUzekkyeFZNTk0tRFB2NzZkVg?oc=5",
+          "source": "The News Mill",
+          "published": "22 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign\n\n#burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV - Facebook",
+          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1dPeFphWEROYkx1ZW5pSFFFMnBNSml1RnJLcDNGcGoyd0tNODN3MlE3R0dpMUFVeHJYTzRRbXo4X2FJWXpDWkZCdTUyaFl0akwtLXpZaGNhVHJOSGNmWFhkZ1pZTHAxcWFkZFpsU1N3d1FlamJnOUZIUXFJdGp2aUdmOVdzRGVhT253dTJKUVJvc3lzTE9xQ2ZXZlphWG5neERZSWdjdTY4aHZmeTc3Z05hT1YzNUZiMVVveW9vYzRBejhaU2VNdVpGb0ZBM0hvTHU1WFBtYk1wa19zVzNj?oc=5",
+          "source": "Facebook",
+          "published": "01 Nov 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "26 Dec 2026, 11:48:50 AM IST",
       "baseline": false,
@@ -5528,65 +5577,6 @@
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHdPeUJRS3Jmd082WGxkOHpUWGlyVTZuQm5tVE1KekVkR2J2dGVvNDlHaGV6eVBjYlRKOWVYUS1iSzRnd2tvQm5GenhOblM1UzFGRlo1YjJ3eUJvVTNSWTRYWjM2VkpXdEp5RnBFa21nNTlQdy1xWUhxTGFaQ1hWZXV5ZzNWaU1KTnlwX0FJckdVMnpibFhaZ3RscFRTQWxGQ016UWVobWxKZTdjWUZvWkROQkdzRkt3dDRxX19aZGZYNm41bGptMWh2WEI0eUJ3dlMzRlZwbGRJUDZmLTZMeFFsbFFoTHVOTnRPUk1XRF9xdUtn0gH7AUFVX3lxTE9lSjRrejFvSTBnaGxyN1FsT0c2c3JJZks5VWlQM1c0eHpaaS1sT21rbUtMdGMtTGMwVjM1WC1MMkE0Q1hkZ05lZVRLUnREcV8tUkR0c0NoQXlfY1lTYXk2eWFqSExMMkhWNU1YNnc1c2FfVXpqTzBLRVYybklzUi11NmE0em50NlB4LWxJR3JKcGtfc0J1dFo5anV6ZnRYQ2JiSGh0aFpNdDJIRTA0S1lfaTczeXZXVUNkRnlBeEppM3J2MWJEZ3NfUzdFTENZWWhJUEhreU1URzlGSkpRNXJhUkI3UFpGVWRNS0s2V3Z2NEd4TzBHRzdSOGlZ?oc=5",
           "source": "The Hindu",
           "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "07 Dec 2026, 09:41:57 PM IST",
-      "baseline": false,
-      "new_count": 5,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26 - News On AIR",
-          "summary": "SC directs Andhra Pradesh State EC to withhold final candidate list for urban local body polls until Oct 26 News On AIR",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVN5TzFFVnhlQUdTVXFhX1hFRUJ4TkJFTENDWHBoTXJoNEhSZFVzTGZPZmh2akFsaG1jaUtjTmJWSVhHQ0NPQXdsall3c3pTQWFOejVOZ1JNRjRLMlk4ME9aMl9VUFBBc0J6V0M1STlqalpma2c5ZVVvUGExOEZ0endwY1I0Z1lSMFFfR0VNbmRPN195LWxsWXBDeVRJTEVoMzRYWkhQSWk1REFRZnRCQUFiNnZ4cmdVVUM3aGVCUVIya21XbWcxbS1WU1ZjQQ?oc=5",
-          "source": "News On AIR",
-          "published": "07 Dec 2026, 11:43 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Local Body Polls Cannot Be Stalled To Await Ongoing SIR, Other Pending Pre-Election Processes: AP High... - Live Law",
-          "summary": "Local Body Polls Cannot Be Stalled To Await Ongoing SIR, Other Pending Pre-Election Processes: AP High... Live Law",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaVJGaXRwcWtDMTV3VDJFLW9PYUFmRERCZVFtN244MHcyS1dINU9kSzBBRWJYY25BQVRxdFRQdkVUZ2tYQ2EyMk9NRzhWd29WeU5ab1JHcVFPRE0yaEtKU1loT2ZXcjNBaUxVNEtiNWRER3AtZWlDLWFmYXBta1RnNXZRZWxlZU1iZkwxMTZqNEY0b25hdk9DSlQwSjI0TVZjdUotN3Z4NEZDR0hnMVhhblAxZlNWMWFETlF1SThSQm0yZmtDeEFVVi1oRE7SAdIBQVVfeXFMTVl0VXhYMmJJWWRZMGFlRzNsai0yR0RMci13a0kya1laaElVTnJlZmNabXJCQkl2X2VKNWZoUE12YlB3T1c0TS15d251R25jQjlMa0tSem8weFdzLTlRQUtfbmYtN0hYWDhCbHNYa2dzaWp1V1otV1BibVF2Q2FJZ3pGTGR0Tjd3cGpiZEpEaVpET25Ta21zV0pjWDd1NTJwRERrVkhnQ1FGNF9TaGZ4Z21aTGJ3ZzhzZjdGSzF1ZkRzZmFycVpmVUZZVmpVX0hkajRn?oc=5",
-          "source": "Live Law",
-          "published": "02 Dec 2026, 04:45 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "AP completes simultaneous rural, urban local body polls for first time - The Times of India",
-          "summary": "AP completes simultaneous rural, urban local body polls for first time The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOE5wQWR0ZFRWLXJOOFU4YWdfRE5mcFY4d2QzcVlPdmk1YjYtNHp4RVktLU1NSkZZTEpMOUZ1ejBLTUg3TERZV3BFVGd5M0dPQnoyZ2lQTlhYWThvY25tU3dGUmZRS3dZRk9pSU9WNTFLN2NUZ2ZGc2RNY0VRVHVKeGZETTE2UklvQ3JHajdBQTlZNU5pWHZXMC1IOFNaUnZKcklQWDd0cnBpQWNTbm9wSThSd0s3MWs5ZWxwYlpnblp6TURweVlLZWMxU1Bmdi1wUmNUM0V3Q1hRM1ZoNUE1MtIB5gFBVV95cUxPRTlKQnZSTGtqUnJYci1KREZ5WnZzSUN3ekFkUTJtVHlQaWRFd0U1ODhMX1QtcFItVWd0c0lMMlJ6bkRMd05KTHNXUDZQT2duS0xNSHBJcm9qTXJsRVBoZ004Mjg2SGJCQVA1aGVfVHE4UEl6OU1FbzBELUpzRHR5dWR3TUdvTEJWdl9EVFpDRzlyM25qYlJJM2VoOU94OG9kRzY4ejRxbjhhNVp1UDFYbzNlQ0VfVGdaeGlTNC1obHRRcnhqRzhEM3NOV1hCZkZMTHZlVzR3NUdQbzlleTlmNjdPYjQ0dw?oc=5",
-          "source": "The Times of India",
-          "published": "03 Dec 2026, 04:26 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "SC’s holiday bench hears YSRCP nomination plea, Pinarayi Vijayan’s challenge to FIR order - Supreme Court Observer",
-          "summary": "SC’s holiday bench hears YSRCP nomination plea, Pinarayi Vijayan’s challenge to FIR order Supreme Court Observer",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQjZCTkFuNFZMbmJ2Qm5wWmM2M3dfZ19QcXBfT1lxdXlSVDB1WFVoYUtYNFVJaU1hZjFZYkNhWmY1cXN2c2dHV3ZJUWNKS0lYdzc2QmVkUnlyZGxoWjdRNVlhX1hOVzBYTlFOT0Z1aGZnaHBPb3IxdHlDMHY4YnZwTExqd3h5bDY3dmJJZXRESmVUbEpQQkNkMTR6bHJtaE5PVU1iV0hWajJtY2xfOTBrTnB2alBRRXNkSVdBM0Z3?oc=5",
-          "source": "Supreme Court Observer",
-          "published": "21 Oct 2026, 12:07 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "NDA wins Andhra local body polls; Naidu hails people's verdict - Inshorts",
-          "summary": "NDA wins Andhra local body polls; Naidu hails people's verdict Inshorts",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWUdWbDJrdnh5U0l4emhadDExSmdjZkptR09qaXpYeS1pbTdOMGZCaEthU0JaUzJjaE9Jb3FPZVB1aldSNmlsLUVzb3hoZ0hVN1J6My1OdGo1UjE4WHhWWWFwYnJlb2U4djNfRWxCanVXUDBqclA4TjFBRkFRYno5OGt4ZU5iMkhEblhPaVE0ZzVmS3p2bDh6bFRYaEROZDZYQ2VOYVpMenQ?oc=5",
-          "source": "Inshorts",
-          "published": "04 Dec 2026, 03:31 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
