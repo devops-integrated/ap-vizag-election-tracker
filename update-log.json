@@ -1,8 +1,27 @@
 {
-  "updated_at_ist": "27 Dec 2026, 03:28:50 AM IST",
+  "updated_at_ist": "27 Dec 2026, 06:47:22 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "27 Dec 2026, 06:47:22 AM IST",
+      "baseline": false,
+      "new_count": 1,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "BJP rewards dedication to party, says Bhadauria - The Hans India",
+          "summary": "BJP rewards dedication to party, says Bhadauria The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUY2US1ZWk5oUDVWNm4yNTZPc01nR1pRSGRETUZIYmpMQ2MxNWNRMTdBaERKaDJSWE9aNFhCbGVmRjhaaGg3d0ZDUXl1WmFsVHJZdnpBWGZFczhqZmxqN2JndUdFcF9Fclk0UEFlS0VSWEVQVFlod3M2a1dhYWZLOUVCUmtLU0JRQ0hNRlhVR2dSOFFNZnl3X0RxdlFKMTDSAaQBQVVfeXFMTlNwMnZMNmlYdVNiX2dkRG9CcDJxSW1UTHJOZUNQWDNMTG0yQklUVzQwaEYwTVhkZ2pGaUg5TXA2LUJibnZHMTFCVzlhal83NGZwN0Ffb2N1NGpGRGdfb0VsSzZqRUxpQXNxVUg3RGdlWFZqd1ZBb21jMXBUZE91OVhKX0VwaFRjcjA0WHBGTXNVWmhYVFlxeWU1ZWFSd0FwRHVZTC0?oc=5",
+          "source": "The Hans India",
+          "published": "26 Dec 2026, 11:26 PM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "27 Dec 2026, 03:28:50 AM IST",
       "baseline": false,
@@ -5418,55 +5437,6 @@
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbm1UWUpkS1QwbVpEMHZTeF9nWWNQUVIyQllwektRX3hfWkc0TlV1Y1RZa3FRdktsR1RjdURnUnZTVGdNMzVzSUhrMk5XUzJZYldKUmVPUjc2d1AySmhRb3MyaWtENWM3aHhhdm13REJsVldsbG5vWFVXRTJlOXJReGluSnBwN0dCVXlVTXdRLU1WdkxhVktELXZZT1VQUGdKZ0xjVlI1eGM4RllSdHFYN3c5NC15ejRTeE4tM1BUcVdlMVN2VWpwU251Wm40MnhxcXdlUWxwV0LSAeYBQVVfeXFMUHhjS1llOWlKWWdzSUNUMDgtenZrbGtkTG9TZ09xcllRTks1NXAyMjVHUDBya2IxZDFGMG9ZOHFGakkzUHNwNmIydnZwSjFTakNEV1FvbVJLVFBoc0I3R3JCamtwcVhmZHFnalBObGJjRy1RWkh0RXhjVkt3TEZRQ1QxdktFQzV4R0FtQWZDM2xCbXd2bFJiZGtGM0dZSjJDVG85SDh5U1VyaHUyc092R0lwNzdQeVVabHhjazU5bVhYSjVxNkp3YXZMVFhKVlBmNnYtbjNGTFNDZnpWYmVmdDVDZnJGTWc?oc=5",
           "source": "The New Indian Express",
           "published": "31 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "09 Dec 2026, 07:34:02 AM IST",
-      "baseline": false,
-      "new_count": 4,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "YSRCP alleges intimidation of women candidates in local body elections - The Hindu",
-          "summary": "YSRCP alleges intimidation of women candidates in local body elections The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbzFBZ3JEenlXY29ILU9rYm40NE5RVWxuYVdOSDdBSmYtRzN6anBiYTY0RWdydmhULXBxb3EyT2xiMkc4MTMyWDdhTzdIZHVIdGFFRml1NmNsNVBmZ1RZYzZKYUxtd3R6OXpKVmh5dzZzcDdyWXB6VWZ3V3BLNU9pT1FMMzlJSHJYSTFkWnJrUnE0OUs5bjJldWdXX1FCYUp3bmZkeVZxaDVYeXhMenFlRmJCTjFkRUppdEZMak9kb19GMVRESVE3eXBqMUdoQjFRUDRtLTB4ZHg0MTk40gHjAUFVX3lxTE5kM1F0eTVkalVGS1VHV1B3bVZzMWg2bkN1elNaUy14QVNWZlFEaE93eE0yTjBOYlVMWWdrUkxPa0xyVkJucDdNNjJ5eXY4UEprVmdTUG9DakQxNnFRM2ZxNjBSbl8wX0hheXVZd0U5WU1RWEp2WTIyVGRMYWhmbmFKTEg1SXdfa1JiSjJ1Z3dFOTRuanpzNi1pOHJIUXpkWlFQZ0xMRnhZNU9wQm82UFFtWGZGckhRZmdpNFBEa3lqdWtycy1ZY1VjdU9qTkd0OWx0bVlUa2lIVkhmVmJoMThLY3J3?oc=5",
-          "source": "The Hindu",
-          "published": "24 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Counting for Bapatla local body polls underway - The Hindu",
-          "summary": "Counting for Bapatla local body polls underway The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWZDWVZZVnNJNE5xUnBMazNqamRKdG5nSURtQUdDQlk2aW1sa2RKT2M0bm5NaEN4Y29xZnRubzFBY3dLWFlSRVRKSkRJazBlbms3OHc4V0oxUGQxbnVrTTh1V09LdUMyakNVS1o4VTREVWhtVFJaZk9CUXlWXzRJWFNvYjEwSmw0TjdmV2M4OFhyQVk3cE9ZOGFXZHIzVDRkNGdpRFFSaWpwVDdwbFZfNnRMRHVCbzlnX3FwWNIBwwFBVV95cUxQV0JhbHlTTTBjVXY0UmVXQVBZSm1yNTRJLXg4MnYtZnRmdlU1QVZiRmdaMTZrOC1aUTZpdDJHTkp2MUx3S1JlWk1Hc21FSVFoU1JIY0ZiLUduenNoencxYWxHX1hOM2s3WHJPTkhNUWxiREFkY0NnZ3NCTUg3OGlJWl92ZUlibmttazFxY05MTHdNbkZnQlA3WFcxR3hkOTBhSW1xYzlhYXltbWtKQVFPakNydzktMEluaWh1ZWVzZXVQdjg?oc=5",
-          "source": "The Hindu",
-          "published": "27 Nov 2026, 02:50 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Stage set for local elections in Srikakulam, Amadalavalasa, Rajam; nominations to be held on November 14–16 - The Hindu",
-          "summary": "Stage set for local elections in Srikakulam, Amadalavalasa, Rajam; nominations to be held on November 14–16 The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRTR3Y3cxS1NETzJ0ZURqVjZ2WV95ZUU3NE9hU0w5Q2M0WktPTmp3UW0zQ1JnNEVQX3VRWEI5VHkxNWpWUF9zQzBWYUFaLWQtTWJjNUE4bnpqLWpxcVUwbjUxUWlubTNJeFNkQ3lEaTFhMS1EVWlCSmxhMm5scFU4Rmk4LXh2U081Uml4bTZkOTBvZXpjZnVFRDFmOEhnZmlrTy1CY2pqNU4xMTByc0U4S2poVVl2NURJczVFQXlWNlBsTGVtTlpSTDQwLVNKM01wSXFJM1plZUJ0VThiVzNmTHJJSWhoWkZUYXVDMUpZcDBjZm9FNFU0dnZ1WGNnMFRtaldEdGI3dmPSAY8CQVVfeXFMTlp0bGhmQm40VUMtcXlTY2o3TXplMDBNakhiYnN0OFdkZWg2MVRsbE1DbGl3Nk9oZmpIbFJyZTFacFY3MkwzVXdxTzNOY3lrMWRLSmt1cnVsT0hTTjItdXNpTl9WVkR4aUtmVzRPRGxha091YXNWWlRJMTVvaUh0SUdGNVlfbzlrbm5pWHRvMUlVRFp3YTIxR3p4aDRjSDBqZmhBYnpfSnhEa3liSnVNLTk0YmlQYlY4bnMyQnp3VzlZazdUc0pXNHVWZFhPZnMwZjVNRmFpWEZCV0hOWFR1UzI0dnl1RnVKXzdwQ2VQTTFGb0taWWs3bnVZQU50OHNlVlR1d1U5ZGpZeU93c1BRWQ?oc=5",
-          "source": "The Hindu",
-          "published": "14 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Detention of Kotia tribals by Odisha police triggers tension ahead of AP local body polls - The New Indian Express",
-          "summary": "Detention of Kotia tribals by Odisha police triggers tension ahead of AP local body polls The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcVItdzJKWFV1emphMnpSMmF4bVZfTXB4RVNQaFdHZDd5VVhVOHJOaEdfVXYzc05IY29jdUFJb1BIdGpJYWJBUW9YUGkzZHlFUFNDQnltaG5zUlJJV0gteDBIS2VxbUprbWx0TkxObjVjWnV4SkZ6QlBUX1BOTmphN2ZxMGI4QlR3ZUxxaGVxVTY1aVRHWmRsUHZlZmZMc0xWOG1iU2RGZE56XzM5LVEzNGEteTNOWnlqREJjbWh4SVpYdHJXTlVoZ2RlWTNjbnBGaXZQSVNYWjBBTWFVZnZINUh0bWw0VmVEc0JlddIB-gFBVV95cUxOU3JYZmxIVTJUWl9PQXN3YUFqaU5qdHh4dnBkS3pmUnpYQ21wWHBqSlJwWVJYSmw3SnNHN3dpNnh2MlUtUElIb2JVV2MxVTZ2SmYzLVJyMHV1enllbkZvZjBPYlloTkRVMzhEMWl3alRKQ2Z3aFlOQjBDaGIxS1VNeHBlQ3Q3UVhJdGRHR1QtbUxocWZQZG84eTdrLUp1UkU4RDdBb0hGbGMwX2xsbU9QelZUS0xjODA3TjJXMHZmZFpZa0thdDM3eFhkVDlGMVItQWFBaFVHOWlvbmNLbEVFaEJaMFV6ZF9xbFlVR3JCaURiZzNrSFpLbG9R?oc=5",
-          "source": "The New Indian Express",
-          "published": "23 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
