@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "28 Dec 2026, 07:57:14 AM IST",
+  "updated_at_ist": "28 Dec 2026, 03:38:53 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "28 Dec 2026, 03:38:53 PM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "AP's new sarpanches, panchayat secretaries lock horns over funds - The New Indian Express",
+          "summary": "AP's new sarpanches, panchayat secretaries lock horns over funds The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlGZ3F1bTN3RGl1dUZsUDJXTndLWjg1eUhXZWd0MTR6cGlNMmVZQXFKQzlLYWR4N0hUOGt1NTcyeTlMTGNJNFVjTDJPcnNFVFBWeUk3ZlM0VXctSnJqWTZWbE14bEJhRE9udlJoVi1neDRaZDNwaFdfOVBBOTR0S0NfVmFDd0wwbmJHQjNWcnpIUVJZRDNIZzVQRG5Edjh2TjhWXzJGVnZzLVV0UHBWa1lDX1F0X0FwY3dQWHlrVHRiZVJHS1BwTNIB1gFBVV95cUxPWm04a05jLVFNOTgzZWpuenpOM05PUkdkVTVEaTV3TVpXNEktWDk5YW9PVER5TERpaHVRSzNsZVZyMGtVMFEzUlFONWNOOXVfZ2xMZzVxbmd5eTNXUk94dEZoOG1xemxvYVlKX2JHTm04QzhNNWNqZEZJTXVZMmJUTFluajdRbU00NmtxNXd3WjJTZi1rLU5VcjlkVG1tWWJOYVMyT2JSamMyTGx3QVFDN2t6Z0xaYk9JMVh5Snc5QjJjUHhwVjRMcm1wdUFQN3JadDV1OGFn?oc=5",
+          "source": "The New Indian Express",
+          "published": "28 Dec 2026, 03:28 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "ULB polls: Andhra Pradesh SEC extends nomination window for Kadapa, Rajampet, Mydukur and Tirupati after SC order - The Hindu",
+          "summary": "ULB polls: Andhra Pradesh SEC extends nomination window for Kadapa, Rajampet, Mydukur and Tirupati after SC order The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMnUyR3EzU3J3RDhTS3VuS1hKWjVRZDRXZW1RYnd6S3dFODI1YWNhbEVnX3dya0F6VUMzOGN4bkVXVEpEd2dPX0pqeDVvWmNsQTV0MG14YWtwaERoRGNEMG5NZXhfcGhqZ0s1aW8td2ZsRWJOdHdxUzAwMC1zMnFMWFhpUXRRcnB1U1lPbkVMVzl5bnJXVk8wM2JvMkkzVTQwQkxaVzV2ekNNVWgtWUo3U3RBVFZ4eU9wWDI3aXFibEZkckQ4dUt0RUdlLVFydFRPWXZhMV8wSHJyNVV4eHUzWmowd3BOZTRwdUFHcWVaN3FoNnBwU244TUJJSGdHMkV5cGFrR3kxcVQ5dG5ramJoUFlR0gGYAkFVX3lxTE9pOXRvQTFRZnVxZ3QyRVgxaVdOVjV5ZDF4VG5feVJmendDUHEzZ2hNY21GaWc2T1FsVm9pZEd1YUtQbUJCMW9ib2dPTjlmZWExdDVsREJOLWZlZjNHVVZvaHR1ZVc2ME1sLWRDNVJYeW8weEtuR01CNDZYZTZYamp2NFNTSnFkTGJIZUZqeWRIUDlrY2ZZclI4UWN6YmFyUENXeE0xN2lJT0JoRUVObHBhaUdoeXVkVkpoTGViMXZnUEczNUYzSGF6MlpDT3lBZ1pVOEJjZzNwRDVDYWp5T0xHdE5QTGFBbVpEYmszZEJnUXlXbzQ0dG9XSmtBR2hmU2ZjUzJNMWU2SEVMeXZwbmdyRnNtZHkyNVc?oc=5",
+          "source": "The Hindu",
+          "published": "23 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "28 Dec 2026, 07:57:14 AM IST",
       "baseline": false,
@@ -4637,75 +4666,6 @@
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVVdqb0ZQQ1FoQUp0X0lkZ2NncmQ5YUZ1LWNYNTBiY3lQZmpBRWxhTV9xVGlwNEl3aER3OWdKM0N1cEgwQWNpS0paTEdJeU92Sy0xcTVjMnZ0cW9uR2tlbklMWkhsQXRkeUlHekpEdXRyMk05bTNmaXh3ZnVBTGF4LVYzVmdlYV9QVXpUamxEajZxOVNlb1pjT2NoRGNGVWF6MXc5bHRIdGI5WnBmWmt6eTBnTGc3a0gybWZ4ZkFtNzhCblYxdl9jZVJ3bDRtWUFKLVVlTVR2dFBTczNTQ3hKNdIB5wFBVV95cUxOY1R6TWFXWVR5QlBHcldxck5ldUNfVmtGbm5Kd084eXJMNUxfSWh1UWJ5M2VTdDVIYmFvcGVUX25SbDBBbEh1cENTYmtfSTJtZXJ2d2xNSExXQi1rRDJ5d01taE5rcnVCaVlYaE9ocjRxdW5NbThpYXVYb3FDZks4dWJjdTJDdWpHSlk4VkM3RVQxeW14ODlUNGZaWmgtU2VIX0JJTEhIaFNUN3Bhd2lZWmdDUkZzbWpTVk40cEJtOWpsbDVzSzB5bnJsSk9aMHlwTGpZQmNsNVRuVzFJaDlYalMzYVAtTUE?oc=5",
           "source": "The Hindu",
           "published": "26 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "13 Dec 2026, 12:28:58 AM IST",
-      "baseline": false,
-      "new_count": 6,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Newly Elected Woman Sarpanch Dies Hours Before Oath-Taking - Deccan Chronicle",
-          "summary": "Newly Elected Woman Sarpanch Dies Hours Before Oath-Taking Deccan Chronicle",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOERlNGM4OWM5UHlHRGJ3ZkIxUkt2X01Bc2pEQzZ4QmVad09CMnJZMkRlR1Z4Vmtra21FUFpUSnItdGhUOFVzUmZObFlLY29vdmZ6cmo3NEpUU3Z4eGcwTFc3N3hjRnZwTVRGSjExUThNUnNmTngtSlhrTVVjSi1vUGc1eHhYcVhiZDdIS2RyQzZGcHJQN0xJYldWVFl5ZlNsaG00VUpmUGotQWFLLU9qZjdyaFBjbGhTZXhITVRXQkpaZktXRThjetIBzgFBVV95cUxOc0dGWWFlay15b3h4dzNyaGtoZngycjN0czhvUm82Sml5QTAtSUUxcUVyNTQtdldhaXFaZkltV1dHYkhmTXF3eVZFczhuQzg1dkRidnowM1k4N1NrV0MzUXIwa3Z5enE0QUhaWXRZelUyTGxyNGlBYTJPQkRzLTFpdTNReWZlRFhsRFFLbjRvUEpERW5zVFpVaC02MWExYzVIMkpIZDF6QmY0bjAxOFNISGhvS1JoaFFGTTcyanVMUzhzNmFxa25RVlRBWk9QZw?oc=5",
-          "source": "Deccan Chronicle",
-          "published": "12 Dec 2026, 03:24 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Naidu calls Andhra local body poll results an endorsement of coalition rule - The Hindu",
-          "summary": "Naidu calls Andhra local body poll results an endorsement of coalition rule The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa3BtNC1FdUlUNG1VcUUxdkQyQ0dVeUhscmVhMVlQd2RBeFJTMVo2ZllXR2NQREdPekpSTEJoQzNFQjZWdXh5cDNYS0lmZVRPWk1CTVpuV0ZzaU5nZnllYzVhbE1HWmZOS1d0Ri12emIzaFVjMzAwaGhvVHEzNnU3RGVKNFdxWjFpRWVTUUVneHhCT1pJMno4dlB4UF9IdmtPMjhMSDZPLS1wd093X1ZrZ2hWNlBydW9Jc2I2alRQQURBZUppclZPNV9CVHp5dHFvdHh6Q2Q3ZWZ6QXZ5bXh0bG5YTdIB6gFBVV95cUxQR2JFdVJQUXVvRGcyUGNmODU4MVlRZDM4T2hEM3VTdWlwWUhKY3pzdTdoTWdiSW40X3l5aG5hWTU5S01xcTVEbDBPbmdCdl9jdkU5aVdFeHdVa0x2a2J4RWpNOFNSWnpSTmlEWEtJbENJY2J4SVNwVmgxdHNlWnBSUFR3S09IM2dqWU5aLXQ5ZVVHQ3RFN09uRnREb1QyamN3YXZmT1dPaklkcmRhMkVsbWQzR2t0aFhaTXp3ZTBoR29xTkZmNHFLSjdLT3VEMlF1Ym5lbElRWGdpSW5qbU9YNEhfVTM5SGtBMlE?oc=5",
-          "source": "The Hindu",
-          "published": "03 Dec 2026, 10:50 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Local body elections redraw political balance across three Rayalaseema districts - The Hindu",
-          "summary": "Local body elections redraw political balance across three Rayalaseema districts The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPanQzZU9NTzlLSnNySWRjalAweC1aNjN0bnpFRXU4N3d6RzRqdmpPc3dGNmt1MTcxSzFfbHMtZk56RFhoQmRlUm5kdUg5SEVBRDBNQ0h5cllNQmhQLS1VUklDbVUxQS1UOFQtTkJoR0dGZmpUR2Q2bUNITlpCNlNraGp6bGFXem84TGtjaGNrR2ZaOWZCdkMtMlozT0lQZWJ5SWZsOXhSSXIxNkJEQ0pJc1BMVzdxd0JQb3hMSTVJN1lZak9fcV9NM0RWZnE2a1ItZjJKVnJ5d2ptMUMza3lva0dYcHJwWkFQaFHSAfABQVVfeXFMT3N3akNPUHhIcEhGT3pQdFJsV2tpR0xhVnNJZnRCQUFMeUlmT29mR0JmWnNFaTdaMXJRTzg0TllGSDRaRTY1Rmk2dEZ3cVFGaUJQV3NTRnI5VVFIRThNS0lrN0h5RDRJRmpYb2RnMXdERkpsa2M3T3hxV29taTEzVXF6VVNaeksyT3dpSDl0dXljTndXQjNjTTN6bnFCMHNjWk9XWXg3V1NqWVl5ZWUtZnB3YVVNQTBVNDZHaG1YMWxXeGlMVTdoM19ZR0hPVFVmLWhNSUxLMklid2xEaEFrODdpZlNWOFRLaUlHVkNUUFhF?oc=5",
-          "source": "The Hindu",
-          "published": "03 Dec 2026, 02:41 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Over 46,000 police personnel to be deployed for panchayat and civic polls in Andhra on November 26 - The Hindu",
-          "summary": "Over 46,000 police personnel to be deployed for panchayat and civic polls in Andhra on November 26 The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeWx2bkYwZkJ6RUJvdWxRM3JneWZudEowUmU1QXNYSUpjQmlORW5WRGFkVGZFaDh5NGFyMTJ1WTJoRHJFUXQ3cUZ2Vy0tMUNHUjlBU2hadUpsUjVBRk02N1I5Z1lPVGl2RlhLQ0tjS0JGWVdGQ25nZnUwRlRnQTZ5YlJaVzBhYThvTlJOZkNZNHQ2UkFsaXpGUV9XaWJZSXhZZDluQkp2dXE5aVZOQjZ6YzlRNzdSNHd1Z25XMkV4c0Jqc0NuUDRRM0dCekZDRUhfcEJxeEp0eVVJR1JYNzdvT2JOaTY4V2xNc19kYlhWOTNLV3VobFFkRWtOdTIwdU520gGHAkFVX3lxTE5sNVAzemZzZHVfM2hpLUdraUpIM3ZnYS1yalBCaVBHWFpRdlJxT0prU0RuZEdUSFNqbzBCSDNuUEN2QjdDblRya0RTVmlhel92S2tOekdCdEJHNHZfSy03bjNFeUZNRk5PUUJpcWtmcHduMjJZOE1XSm5fVmkzdGtPbG9rYVY1OWVIREN1RGkwVGNuUFFaTlJ1TlZ5TW1kb0VzSWZuRGtGMWRLbnl1MWltZENEeDd4TUtNMU5oLThhblk1T0pyYW5GOGUwaW9aYzF3VXR0UUFrbjByNHB6OENDOGRfaXladkx4dkU4TjZmVGRJNHdNd3hCRkd5VVZYTW54RDdST2RZ?oc=5",
-          "source": "The Hindu",
-          "published": "25 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Chandrababu govt influencing officials to rig local body polls, alleges former YSRCP Minister Dharmana Rao - ANI News",
-          "summary": "Chandrababu govt influencing officials to rig local body polls, alleges former YSRCP Minister Dharmana Rao ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSWJ1Y3VMT0x2QmUzaVJWTUVRTTY3bFd1MUM2TkVXaDRNMFhNRW9EeFFDc3RLYTNCTTFha3pkMDIyZkJrM1oxa2dmTGpXbnpSSmhKUWczcXFMckYxa2tDN01jVWJBY1JOOWoxbjJfenVFQWJ0VWxNUDZhdDlZN01xVkN2QmM2cU5MZG1yb183UFlyRDlCNmh5WUVkaldoeXgyd1V1VXVQQk5Va2tUV0VGd2ZhTDl4akNmN1QwWEU0LV9yUDhrc1BwTnExT1Y2VmdSVVpSYW5KMDBBTlNPdnFieGlwd05HUk91Mnh6NzNsbXBGbWt6OUFsS0tR?oc=5",
-          "source": "ANI News",
-          "published": "29 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "After women’s quota, Naidu pitches for ‘One Nation-One Election’ - The Times of India",
-          "summary": "After women’s quota, Naidu pitches for ‘One Nation-One Election’ The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVRFcVBJaGpEUWRYUG1LNWNGS3Q1Ync4ZERsZGhtSkRPN1hLZm1KR1NYRklVRGRZOFQxOHdZYVdqaHRkSkIzcFhmNGlNOHBTQUFFdXppQ3NKNXRfaC10MklZQWo3ZmtSNkdOSUw0aXU0UnQ4Zm1DNXNDVmNIMG1ENjFMOG1kdTVZQTZwVnRDWWozeklUNlFTUlM4Q0tjb0hVaHp2eEkydFRRa01QVThKR085Y2tXUHZYNVBHWXN1MzhiTmlQUXFTaGpUb3NuZWZ5NjNUc9IB2gFBVV95cUxQcWc1TGF5dWo0WjJJcnBJWGF4ODg2ckNORkZxNW5vUW1TUTNua3I4VmVQeDJ6ZzI3VXdPRUR3N3dETHlDYmF3TXE5YXp1YnNLYTU3c3duOG9sV21XSTZienM2RjhLQ3pFcDRZc1o4UjZBbHVULWRDUTJ5cEZfMVBCbU80UFFLdHlQUjM2TXNMWEdoWE5UbmlGT3NuRWxWRFQ4T1Z5RHpPcFRiMG91Y2JEVmFiSHVQdG1oUXh4Mm1LVEsySmo3amFrdVgyMHBVeUlwVUExcFhMbTFHZw?oc=5",
-          "source": "The Times of India",
-          "published": "08 Dec 2026, 01:21 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
