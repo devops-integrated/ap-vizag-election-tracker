@@ -1,8 +1,92 @@
 {
-  "updated_at_ist": "29 Dec 2026, 02:17:20 AM IST",
+  "updated_at_ist": "29 Dec 2026, 08:46:46 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "29 Dec 2026, 08:46:46 AM IST",
+      "baseline": false,
+      "new_count": 8,
+      "total_items": 8,
+      "new_items": [
+        {
+          "title": "Affidavits of Contesting Candidates for Mayor",
+          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
+          "link": "https://www.gvmc.gov.in/",
+          "source": "GVMC official website",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Official source",
+          "note": "Official link collected; the linked notice itself still needs to be checked."
+        },
+        {
+          "title": "Know Your Ward Member",
+          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
+          "link": "https://www.gvmc.gov.in/wss/static_content/GVMC WARD MEMBERS_WITH PHOTOS.pdf",
+          "source": "GVMC official website",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Official source",
+          "note": "Official link collected; the linked notice itself still needs to be checked."
+        },
+        {
+          "title": "Notifications",
+          "summary": "This is a link listed on an official election-related website. The notice text was not extracted automatically; open the official document to confirm its contents.",
+          "link": "https://www.gvmc.gov.in/#notification",
+          "source": "GVMC official website",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Official source",
+          "note": "Official link collected; the linked notice itself still needs to be checked."
+        },
+        {
+          "title": "AP State Election Commission portal: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/",
+          "source": "AP State Election Commission portal",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC election notices: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/electionNotice",
+          "source": "APSEC election notices",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC contesting candidates: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/contestingCandidates",
+          "source": "APSEC contesting candidates",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC results: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/electedRepresentatives",
+          "source": "APSEC results",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        },
+        {
+          "title": "APSEC voter portal: source could not be fetched during this check",
+          "link": "https://demo8.cgg.gov.in/apsec/voterPortalHome",
+          "source": "APSEC voter portal",
+          "published": "",
+          "feed": "Official website monitor",
+          "status": "Source check failed",
+          "note": "The site may be temporarily unavailable or may have changed its page structure."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "29 Dec 2026, 02:17:20 AM IST",
       "baseline": false,
@@ -4567,55 +4651,6 @@
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUkJKVktxSk9zVXJZdXNXRWRaa19TMVIwaDljUmhidkxLUUs3ZlZQNTBPU1E5b2lzR0Nva3VadjlrWUw1NUY0UmJaMW42dDVVeF9mOWhwekN2RHpsMzl2a2hKZERiZWpJYXFIbkF2ZVl5TlF3U2tOdmdaVUFPNlh2TXVCYXJHcUhka05NZGdsMUZwZkpQRUxseExhUmNXY1RLT2hHUF9XMGRMajBrWXNyU0dtMmR3MUVvRlNlS3F3TmNCcThMRU9pa2hZa2JBUjY1WEF2a1c5RUNWRnZSdFlJRThyZU9uaEJpdFlKLTNqaFBrOV9IWEtKT19ibi1yd9IBgwJBVV95cUxOYXpKbTZTdmNsR1RTSG5MLWNTaDVfUGlZcExvU1pHeXBsU3VSUXhOMTlzTktlVEJ2M3dOZ2xxdzF5bHBqbjUyMkh2MXhCa25Qb19wb1NQRTluR3NkNG9LVDhQM1ZQODM3YUpoN2RSWW1NUjJsRUVrZzNiZWRvd3VvS2RBZ2ZTOHV1T19aRm02UnBmcjFxSm5mZExQTHczZEd5eFZaN3oxOFdrNjd1SmZ2elQxZ0NyaHVBRnlFYjEwTlZ2UVY3QmxPeWRwbzFwMlk4bDZPVUkxTVN6Mzg3RlIxeHZPeEpmVV9RVEtVZ2dUeWZKdklxam9RVlVORXBWbjdXeGFz?oc=5",
           "source": "Live Law",
           "published": "27 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "14 Dec 2026, 04:53:40 AM IST",
-      "baseline": false,
-      "new_count": 4,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Andhra Pradesh local body polls: TDP-led NDA wrests 12 of 13 Mayor posts; Anantapur only solace for YSRCP - The Hindu",
-          "summary": "Andhra Pradesh local body polls: TDP-led NDA wrests 12 of 13 Mayor posts; Anantapur only solace for YSRCP The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxON3hGZEUyX0hWTy1KRUd6bDM2b2xvZ0tPdjcta0g5VDZhZ19jbVp1bDRIMWdfYlRCc2JyT1lsWmJrMmdjeUZINjVGNUl6UERqYTVfSVhtek93eDZLUTdZV3dUQzdFX3BlTk01T1lOU0d2OFVTN2dYOG5idlM4c2d5M0RYdWx1VXltZHZTTm5NRGVQbjVoWW12dWZ5UGhLVGo5N1p1ZVIxbDl4NGpKZzAweGpjeDFYNDBPVVFiN1dWellFaE5ldE9ZRUxmdEQ3LThZTFJoanVFN1R0bkR0dnJmeHBmVTFQZlVJeDd1YTVwSTBtVGF6V2xhR1VUYUh2Q2dQRFY4bWxTR3LSAY8CQVVfeXFMT3haWGUwd0FiVFJaSWFmRDFSbm9tS1pfaV9jR2x4bzdLanRLTlBCazM2cld1djRUNjRQOHpkTFNCNE80Y0M4dnlkYUVDZ1BRa3NCb2VNX3V1MElneFBrYkFHSU5xLXBtRDhiWXZCcm1RdmhvM3hLWG5YOEN3cVBNLTc1cHhBaURuTlI1c0tEZDFOSTJsNVI1TzgwSUc4Skk4bXk1SGVCN0V2XzEzZ1BjSUUxa1R1UnFPMnNvTGVxNG56TWFjTTk0TEtvSjFOMXN2NkVSSXZlYml3Z2pvOUN4MWpiSm1nZEVjTm5wRDFVaF9DY0tIeUozSmFtTXQtXy1ON0tITkZST3c0RWF6Q1NTRQ?oc=5",
-          "source": "The Hindu",
-          "published": "04 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh Municipal Election Results: TDP, Jana Sena Record Early Wins - INDToday",
-          "summary": "Andhra Pradesh Municipal Election Results: TDP, Jana Sena Record Early Wins INDToday",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHlCRmlLS1N4S1B4bEFPdXZOX3VqUTFKeVNaRmxhNEROOFNPVmZ0Wl9jYUU1QnNUN251Q1E0aGpVOGpRdGpGcFhNQlo3UXpsTWF5RkJPS0llV2VwdVExLVgwazdCVXpGTkZDdVRqTTZmYmh3bFZTZjI0SXRMRF80YVZhR1paM3ZIRk9vSU9qQk5vS0xoUFZPWGd2NA?oc=5",
-          "source": "INDToday",
-          "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "83.52 Lakh Voters to Participate in Second Phase of Andhra Pradesh Panchayat Elections Today - Hello Vizag",
-          "summary": "83.52 Lakh Voters to Participate in Second Phase of Andhra Pradesh Panchayat Elections Today Hello Vizag",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYW5WM1BEeWxjSkhGc08tRDl4cFlvVDh4NUliRVR6R05pVjJGSEt4TUFBNnpKMURReEkzSWphb1h2emRvOE9wWHVFczNJSXl1OTRIeHduS2VpY2pqRlI0SXFUblNBUGYtdlgxM19BMGN0Qm9CLXA5dWRXYk1MckR4UlpJTWFOMlhKdGh6ZjZCQW5DRjZFckFMcUdUY2FrUEh3Y3VQXy1VQUo4cXFnWTdoU2RRaGwydG1uN0E?oc=5",
-          "source": "Hello Vizag",
-          "published": "29 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh urban local body polls: TDP-led NDA sweeps Kuppam, Macherla and Yemmiganur - The South First",
-          "summary": "Andhra Pradesh urban local body polls: TDP-led NDA sweeps Kuppam, Macherla and Yemmiganur The South First",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXhyaVk2SkEwcTZQdDhINGF0TTdJaGFpX3dHMmc1T1pwdXVrMC11bDJzcVBCTUMwcllsTnJXUjdCVmlkNjJ5eUhJcWdMNjdmbG1PUUEzQ2xwbUtKU3BhOHhMT2w3bXdHbXF1MGpBcVN3OWk2N3l5WXBNMmVQcE43Q1F5NEc0WjhSMnlNdFMzaWN2VVdXVktnYzVDRENBelNLbHBoUV9fTlJJYi04Y3ZnYmd0YkZCN0ZBNUxLUVlVbVdPQ2pHeEs0?oc=5",
-          "source": "The South First",
-          "published": "03 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
