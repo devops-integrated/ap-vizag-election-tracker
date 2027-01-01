@@ -1,8 +1,27 @@
 {
-  "updated_at_ist": "01 Jan 2027, 03:29:01 PM IST",
+  "updated_at_ist": "01 Jan 2027, 11:29:49 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "01 Jan 2027, 11:29:49 PM IST",
+      "baseline": false,
+      "new_count": 1,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Ballot Papers, No EVMs and No SIR: Andhra Pradesh results deliver a reality check to opposition vote chori claims - Organiser",
+          "summary": "Ballot Papers, No EVMs and No SIR: Andhra Pradesh results deliver a reality check to opposition vote chori claims Organiser",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVVdGV3oxUngyWEFwSVY1WGxpQkxrcnZVcENIQXJRZnpJeWpXWVJvQ1AtOHdFZnI2ZkdzeVhnNVFZNzUyVlJyam9QWXdyOXh0T0duT2Y0MzZacG92SDVsMXo1TnNjWThlUlpiUXgtZXkxTGY0cDYxSThLd1NXX1FKWEFYNXFPdFh2eVdxaTVzdE0tcEZKanBHOVFkZ0k5eW1tQlozOU9hV0RiYWNIV2kxVjkySTdEb2JzVWdYelFNeEpZdVVTOUoxSi1FcmVrbGgzVHREaE5vb1FGRnhpaEcwNzNvdzZ0RFNzRlhlc2drY1ZYdUhsMjBWNG9VRnRFVHZUNTVIS9IBigJBVV95cUxQTzNVYlpfMUJUOTZKOFZkUlEyUkMzZjdKYXgzYUYxendTcGZWeldnUzdOaURxNjB3OExUYXk1akFsQl9GbEQ1eVBud25SU2Z3cEdBbFZ5WE1GTk9lRDR5dXRabW9XbnFPQTBkSUVfbVpjZlVyTUpCcHBYRTVaaVhta2QwUGxjWFB6cVF3MV8xVXhpUXNYR3NrSXl0bnlQU010TDh2ZFdGYjQteXowN0Z0bDhkT29UU1lKT3RpXzVGYlZ1VDlJbjEtN2Y4ZVIwMnJfOXN1V2RfSkxDdTFHTWo5X1p3dXNnYllRM0ZhOHNsN1N4Z25TbExlZ3RmRDlzVUNsQmRRbEE4MTBMdw?oc=5",
+          "source": "Organiser",
+          "published": "30 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "01 Jan 2027, 03:29:01 PM IST",
       "baseline": false,
@@ -5887,45 +5906,6 @@
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcF9KZUtJQnBzeXFVaDM2OHdSZno2YWlmWkx3enpCR2JXcmRWenNSNGstNGN6ejlUaVltVnUtbXNrWXdDNEE1MmM5S3FCTVpXeHJyaDZBNGU0WFI0TzNnVWpSUDgyU1NxdXBScFFPUkpMRTBIRldQd0l4WUl5RGt6ak11Z3dJQnZzemxaMGpINTFDTEZEV0IyczgzeGMyOW9VbEF3Qmh2b3NIT3JyemtlQjlGNTJQd0VJUVg0a3RUdDdEREdjSGZUdUttVVo?oc=5",
           "source": "The South First",
           "published": "01 Dec 2026, 07:23 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "18 Dec 2026, 08:49:16 PM IST",
-      "baseline": false,
-      "new_count": 3,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Local body polls in Andhra Pradesh: YSRCP welcomes Supreme Court directions, urges SEC to ensure free and fair elections - The Hindu",
-          "summary": "Local body polls in Andhra Pradesh: YSRCP welcomes Supreme Court directions, urges SEC to ensure free and fair elections The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOX2pMd0E3aFBmQW9nYWcxVEVSNE5Fc2NWRjVseXNuQ0VrS01pTlNubVV4dDRnMFdTRGczVnZhUVBWTENtQzB5N3Blem9uTDBvbVRxVFRZOHVuMUx0Y1BoNWp5bmMtWU03ZzhqWFlqaksydl80Q2tfRGxaRTg4bTBFeGhWWU1abk5ra2g4ZkY0QmV6MXVScG12d1d6V2FTcWZmU3h3c2pzaVdCRTBTWU1DeVNWMXNmcHV6YWFoanJ6MFg3NkVoYkhaWjB1XzdlZFgtT0dUd0VYSXFmd28yTWRHaUhqY0YwVnhvRnJ3blZXN2xMWFVwVFJXY2lWckNGX2JOZDRLZjY0NWZPQ3QtUm9HZ0E5dkZKSnZoaWlBVQ?oc=5",
-          "source": "The Hindu",
-          "published": "21 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order - The News Mill",
-          "summary": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order The News Mill",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORXoxVGpLU3djRnE0R0hYWDM0QTRmM1VtRjc2MDhYZ2NtUTY3VDYwb1VzZDNlU1Y4NldsOHhRdWVJYWdVREhQblJHNlo0Nm95R1dBMDVPV1JpOW93YTdnc05mS3lsT1JtdG5HLTlZWVB2RkVhWWI5cm5hSTgzLVJRdG1wQ2pvTGVHNjBSSlp6aEZxamp5SzcyVlUxMFl2eE9NdVFjTDktcGNMTlUzekkyeFZNTk0tRFB2NzZkVg?oc=5",
-          "source": "The News Mill",
-          "published": "22 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Unanimous rural polls will spur development: AP CM Naidu - The New Indian Express",
-          "summary": "Unanimous rural polls will spur development: AP CM Naidu The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmNWTUktTmhtcE9QWWowd2Zya3VXUE9KNGJXMDgzR3dEWWRXVzRKbjVuX2VSSk5jNlVVMnJfeTJpemhDUkZKSm5jcU1kcTJQbDh6bnZxRVF0Vm42anhoTFhYdXpTTC0tblh5bXE5NTNLdXpYRnAyYzd0aHotMldmRE1QSTRjUUhBNjAwLXdOOUxLV0ZSYjdVWjhVMlduY0thSTd1amJfOTFSRmdFRTdBdXhWbzkwQmNhakkxbTR4UdIBzAFBVV95cUxQT2FabkhBVS1sdDQ2cXd5cVdLdG5vOUVqTm9ZUWJwaS13UEtISlVGMUhqbEFqaGxuRlNwNUpqQVFpUTlYN2pIZE9GTW1MM1EtbWdaM3RFVEdrYWp1cXJBVnkzOVF0eG80cmh4WnhLUnBrLVhoY0p3SFpXRHoySF9SMlJYVmNwamlxMjdZZG1IN19GTmJRbmdKVDQxeFVPWnJjS3VuWWJ6Q1RkR2lQUUREekZqQnVna3VMM0x3b0pfU1pNZXlaMmxFYTVRMGo?oc=5",
-          "source": "The New Indian Express",
-          "published": "23 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
