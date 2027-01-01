@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "01 Jan 2027, 07:54:59 AM IST",
+  "updated_at_ist": "01 Jan 2027, 03:29:01 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "01 Jan 2027, 03:29:01 PM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "YSRCP accuses officials of colluding with NDA to enforce unanimous local body elections - The Hindu",
+          "summary": "YSRCP accuses officials of colluding with NDA to enforce unanimous local body elections The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcXJqWmxKemNfN0lYR294VHZHVm1EWVYxbzdzemtnSG8zRTRTS1hhRVJIa3U2dmNOZUtDRTdTTkV1Wmh3dlVuaHBZQ1Q3anRIN0QyLU0tbmtGcUMwSGEtZ1lDcENVZjI0djFPNlE2YnV2VWIzYUl1YmVUUmFzQzNTQng4b1RubzRsTm1KTkNIOHduSHBpV0ExX0ZIX0NlYzVfMXpxc1hUQlFyLXJzZXUyTW1ZanBFNi1UamM5WGk3amJiVVlFUVVYbDNHY3oyVFVaTUNiX1RkamwtSm9lYUhJM1VFZlpld3FITHVlS2laemk5VW_SAfoBQVVfeXFMUElNN3UweE5haWlXa0tOZmhCRTBsN3cwT1c4X0JtS2NmSHo2OHRic3VMa0ZzbE5ZYmVpYkduUExFRmxSbDdrRDhtbllta1lfMjZodHBGbUYxcmNidDJkX1oyTlpSSFJ3SVFZZkt5cnYxTEVQY3JaOGVCSGlHZ1BhdnJrYW52dE1FeEFycGxDU1RyVFczRGJkZlBWcldNaUgtd2x5UVBCOEhCbVRYRGNYU0JBSllPT2RCUkdEWmw2aVN2dU5OdVN0eENmNlZWdzlLbHlqbmo5Yl9FTFc4d3BEb0FFcjBZQ0tzamFnWk9qLVJHQkUzTTE5SUVxdw?oc=5",
+          "source": "The Hindu",
+          "published": "10 Dec 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order - The News Mill",
+          "summary": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order The News Mill",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORXoxVGpLU3djRnE0R0hYWDM0QTRmM1VtRjc2MDhYZ2NtUTY3VDYwb1VzZDNlU1Y4NldsOHhRdWVJYWdVREhQblJHNlo0Nm95R1dBMDVPV1JpOW93YTdnc05mS3lsT1JtdG5HLTlZWVB2RkVhWWI5cm5hSTgzLVJRdG1wQ2pvTGVHNjBSSlp6aEZxamp5SzcyVlUxMFl2eE9NdVFjTDktcGNMTlUzekkyeFZNTk0tRFB2NzZkVg?oc=5",
+          "source": "The News Mill",
+          "published": "22 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "01 Jan 2027, 07:54:59 AM IST",
       "baseline": false,
@@ -5897,55 +5926,6 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmNWTUktTmhtcE9QWWowd2Zya3VXUE9KNGJXMDgzR3dEWWRXVzRKbjVuX2VSSk5jNlVVMnJfeTJpemhDUkZKSm5jcU1kcTJQbDh6bnZxRVF0Vm42anhoTFhYdXpTTC0tblh5bXE5NTNLdXpYRnAyYzd0aHotMldmRE1QSTRjUUhBNjAwLXdOOUxLV0ZSYjdVWjhVMlduY0thSTd1amJfOTFSRmdFRTdBdXhWbzkwQmNhakkxbTR4UdIBzAFBVV95cUxQT2FabkhBVS1sdDQ2cXd5cVdLdG5vOUVqTm9ZUWJwaS13UEtISlVGMUhqbEFqaGxuRlNwNUpqQVFpUTlYN2pIZE9GTW1MM1EtbWdaM3RFVEdrYWp1cXJBVnkzOVF0eG80cmh4WnhLUnBrLVhoY0p3SFpXRHoySF9SMlJYVmNwamlxMjdZZG1IN19GTmJRbmdKVDQxeFVPWnJjS3VuWWJ6Q1RkR2lQUUREekZqQnVna3VMM0x3b0pfU1pNZXlaMmxFYTVRMGo?oc=5",
           "source": "The New Indian Express",
           "published": "23 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "18 Dec 2026, 02:08:29 PM IST",
-      "baseline": false,
-      "new_count": 4,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Kotia Polls Pushed to Nov 5 as Andhra SEC Avoids Same-Day Clash with Urban Counting - Pragativadi",
-          "summary": "Kotia Polls Pushed to Nov 5 as Andhra SEC Avoids Same-Day Clash with Urban Counting Pragativadi",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWxOUGpkaHZJMmZVV19NaUtEaTFQclRvSnhJcHZjRm02LWhtUllncDZHdTdFd2x0SXg3aThYV2dRc1RUME1vZlNkRXRSck9wQnhfeUt1bE1ZUWRNOF9zSkJPSHVYNlk2Z2JvNURoUEdFSnpQZXRjMUpNNGFwb0RJanlyRkxjV1RrazlMVm9DT2hMeFVGY1pOeDM3d0h0Mlk4bTNjdnNuOXZpbXhr?oc=5",
-          "source": "Pragativadi",
-          "published": "17 Dec 2026, 10:58 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra: SEC halts election process for 100 ULBs after Supreme Court order - ANI News",
-          "summary": "Andhra: SEC halts election process for 100 ULBs after Supreme Court order ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeVdPTm5wNHhUVHBrajVyTjZlVktYamJlaE1CYjYyWWdYMUxUTFlGYXNPZUdndmRINWZ3RTVuUlpzbVNuVmhKekZDRFhLX25MMnVQeW0xYXpmQ1VrRFBwTjl6NVJqSE1tMENYNGo0SEQ4R3V6QkZxRHBvdk02Z1FfWkJDZDlSanI4WUFKZk14RlJNS3VyU0pkRjZzVTRQMnVmSGZ3YjN1MlFlMXRWTzE2SEdEaFJjSkxEMUFnbFlKRGp2UTZFUmZ1MmZNYWpoVy1VcjdJ?oc=5",
-          "source": "ANI News",
-          "published": "22 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Landslide victory for TDP in Mangalagiri -Tadepalli elections - The New Indian Express",
-          "summary": "Landslide victory for TDP in Mangalagiri -Tadepalli elections The New Indian Express",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRnR1d3dHakJ4TXl3dG1nVVFhLURQNlJjVkg2THpsYVdOTGZITWtWejB4Z1o0YVZGbmpnRm44SDJnV0xPSFBreS1HTGZvZ2FPVVNKb09nQ0o3SjJTUGx1eElzc0FyUVJjXzRfcVBrX3A3WGsxS0hvbUNSaUl3WWlLVFZtRF9ERmpvM2hIMC0xQXEwMHFhSEZzMEYzeGlLM084V3l2ZV9JV0V2Q1lkTmFSRl9EeDVEZm1JRFRpNkx0cXFVT3JsOWfSAdMBQVVfeXFMTjlSd2MxdHhSN2tyMGtYOFNGU0l2Y0Z1QnU3U3BLaEdkUVZDSDFkUWhWWnNXTjBERUNlN0NXQVBUTmFJcDVEOWVmUXNRTDc2R0w1TlFwZUFYcFFUWlF0RGlfUFNKdDZ1ZzhXQlBHNjQwc29iaVU5MmFkWXh6amx6Y3U3M0dwRzB4SHJpYmpiQWppaE5mcG5NUnFMc2ZER3ZEUzlzX3prVUU0aWJoYUZ4OXV5QUM1eVNJVHZ6b3JxZ0ZwYi1oOGJXcHRMN3AwTE12UkRpYw?oc=5",
-          "source": "The New Indian Express",
-          "published": "01 Dec 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "First phase notification released for Gram Panchayat Elections in Andhra Pradesh - The South First",
-          "summary": "First phase notification released for Gram Panchayat Elections in Andhra Pradesh The South First",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWdnaVdMdkd5Z2w1bUVUYmNRUzZyZUFNMFZpYWRPRVFVVUtnUEQ0ZkhGTzB3c3A4cjRCSzlPUGFWS081N1A4QVVsaTdXS192QTVWYUZBZ05WYmxBLWt4bVUyalpEdk8tczQ5eV9QeExLejVXWUtCaTR6MUFucExxR3ZPYmpnQnlMT1N2Mjl5M2NCbmN2NUJaczhlaXE1QmlfZnFUbEhvUnZpYTFPSWx2b25NYk1Da0VlZXEyc3l3?oc=5",
-          "source": "The South First",
-          "published": "13 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
