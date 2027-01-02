@@ -1,8 +1,47 @@
 {
-  "updated_at_ist": "02 Jan 2027, 09:06:50 AM IST",
+  "updated_at_ist": "02 Jan 2027, 04:17:58 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "02 Jan 2027, 04:17:58 PM IST",
+      "baseline": false,
+      "new_count": 3,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Local body elections a blot on Democracy under Chandrababu - ysrcongress - ysrcongress",
+          "summary": "Local body elections a blot on Democracy under Chandrababu - ysrcongress ysrcongress",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lWFpkdGRpMUIyWEM1MnUxSzhMVHlxZVBCa0tubnhQLUdvWkZ6dFRFTTNpbV82MEU1a1hTd3hPdTlNRHB4UzBEd2puUGIxNkRHUHB3ejJTcDVIUWlkWVFVMm9ZeU8yOXlIc0pleFZHc2ZhS2RJRldpM3Bsbk3SAbcBQVVfeXFMTUF6T1hRVmNFMUptZk54aUM0cWhsN2VPLWRjMllmRjQtRTRTOXVUMF9QeGg3dUNOOEt2dGtleExwc0JOaEs1OTJmaUxyajhwWnVHUjB6MTlEY2U5eWxNWTRWQVFaYlFRTEdaZWs3bHlJNzNZRHRsWWEwWWk0WklnX3ZhR0ZGTGNBMUEtRG11MEljX1ZfaHlpdnlkT2luRE1tT1BnN0xTM3VEckxSWWFVSVNVaFJ0d3Vj?oc=5",
+          "source": "ysrcongress",
+          "published": "15 Dec 2026, 03:24 PM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign\n\n#burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV - Facebook",
+          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1dPeFphWEROYkx1ZW5pSFFFMnBNSml1RnJLcDNGcGoyd0tNODN3MlE3R0dpMUFVeHJYTzRRbXo4X2FJWXpDWkZCdTUyaFl0akwtLXpZaGNhVHJOSGNmWFhkZ1pZTHAxcWFkZFpsU1N3d1FlamJnOUZIUXFJdGp2aUdmOVdzRGVhT253dTJKUVJvc3lzTE9xQ2ZXZlphWG5neERZSWdjdTY4aHZmeTc3Z05hT1YzNUZiMVVveW9vYzRBejhaU2VNdVpGb0ZBM0hvTHU1WFBtYk1wa19zVzNj?oc=5",
+          "source": "Facebook",
+          "published": "01 Nov 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign\n\n#burradivyasunitharaju #zptccandidate #peddapuram #janasena #pawankalyan #cmchandrababu #apelections2026 - Facebook",
+          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #janasena #pawankalyan #cmchandrababu #apelections2026 Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVXdkRi00QU1LdVB6bTFqdURvcURwbjd0MjY1UjBrVGRRcjBwQzlSQ3NjWDRBazRWM1RkTzNxV1pwejBPUHBmUTVvVTAxMXVfbVZaVmtGWXJnTXJHN0ZyV3VVaHo2b2ZieEVqZ2k3dWczQmhCTE9pbHVtbURBbTliUnNOYWdtbEtTeHR4T2RpdDhTZllvUmxVRWpnd0RJeDNienZWR0xJWXl3UW5NSmRxNUo5SDdZSmNJUnhYeDJpMF9qVFk1b0pLUmhjYzkycjlpenJNWnFsU2VNckRvVDFZQw?oc=5",
+          "source": "Facebook",
+          "published": "03 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "02 Jan 2027, 09:06:50 AM IST",
       "baseline": false,
@@ -5848,55 +5887,6 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOem1idmJiX01TSmgtN3Q2eHhSWmtLR3EtVWRnamxHS3BfbUZwclNTLWtoS3RFdEhpZXpyOG9haGh1X09XdXJucjZkYjFmRm8wTjdPWkJ6RTlSWFJ0ZnhFX0FOVFJiekpEaGR0bzNCQXpubURlbEpTQjFMTnFuQm5CbUxnXzJoRE9sNmfSAZcBQVVfeXFMTldqNVJDYTJ6c3JFX1FQTFZNZk9CT0RyaVNiTy1TY3FfR2dVOGh5NFdMaFdLR1pvZk1DT0l5TXE1Y2xnaTlHSy1qWE5FQmlDVHkzMUJRVHJFU3l4N2ZwQzUzd1hiWEJrLXlQQktKd2Zhdm5OMmdteWNVWTNZSllWMk5TWjJEbDhfR3F6dHVObFVvcUJNZlIwOA?oc=5",
           "source": "The Pioneer",
           "published": "03 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "19 Dec 2026, 07:38:49 AM IST",
-      "baseline": false,
-      "new_count": 4,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "JP Nadda credits people's trust in NDA for Andhra Pradesh local body poll victory - ANI News",
-          "summary": "JP Nadda credits people's trust in NDA for Andhra Pradesh local body poll victory ANI News",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUnladGlFVWZIdXRJVFg1MUFDbnNrWmVEdFFNS211UVF6bjNPOUZpTkowU0Z6REdmOElvLV9HNHpZSjc0LXdONS1wRWNJcjdFVWo0Y09hZXJJa01vVW5UcmJTdnA1VEhqRk14NW9PVk5pcDg0UlhCRG5Sc00tZVBWNmVYdXFCdlZ3dFRITTNvNFFhQUJSd2VZS2VHb1JMZGd6UlJpLWpEYkQtUC00RFlsUExwVGpBc2F0TjZCU3FiMFYxRERlMXpOaWxoT08?oc=5",
-          "source": "ANI News",
-          "published": "14 Dec 2026, 12:10 PM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Local body polls in Andhra Pradesh: YSRCP welcomes Supreme Court directions, urges SEC to ensure free and fair elections - The Hindu",
-          "summary": "Local body polls in Andhra Pradesh: YSRCP welcomes Supreme Court directions, urges SEC to ensure free and fair elections The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOX2pMd0E3aFBmQW9nYWcxVEVSNE5Fc2NWRjVseXNuQ0VrS01pTlNubVV4dDRnMFdTRGczVnZhUVBWTENtQzB5N3Blem9uTDBvbVRxVFRZOHVuMUx0Y1BoNWp5bmMtWU03ZzhqWFlqaksydl80Q2tfRGxaRTg4bTBFeGhWWU1abk5ra2g4ZkY0QmV6MXVScG12d1d6V2FTcWZmU3h3c2pzaVdCRTBTWU1DeVNWMXNmcHV6YWFoanJ6MFg3NkVoYkhaWjB1XzdlZFgtT0dUd0VYSXFmd28yTWRHaUhqY0YwVnhvRnJ3blZXN2xMWFVwVFJXY2lWckNGX2JOZDRLZjY0NWZPQ3QtUm9HZ0E5dkZKSnZoaWlBVQ?oc=5",
-          "source": "The Hindu",
-          "published": "21 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra Pradesh civic polls largely peaceful; Jagan demands repoll in Pulivendula after clashes - The Hindu",
-          "summary": "Andhra Pradesh civic polls largely peaceful; Jagan demands repoll in Pulivendula after clashes The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR1BMeWRfUFBGRTkxaDlVc3VNeUFJTU1rSjdYb1hMOXliZU1YeU11N1N0OWlKcW1xT29YeU1nNkFId2FZd3g1ci1WQ2I3aEp5TDAwcFZiYmdHRVh5akNHTkluYXVLa1IzRnJQc1FNbFM1cTdiUlhlbUNvQzREdG1SLW1LSU55OURqU3hnSWtkTnQxcXFYRnR4VnhYZjNfd29KXzZZbGhmOENZSG9ncnYtUlAwcUd2aXJudWpPdUwzbUJWUWpCbVVBNm1qMllGQ0Y1QzEtWTJIXzF0ZVZLRU5iZlFUYmVtNlA4dl9r0gHyAUFVX3lxTE8xVGlvMy0zR1ZYcDc0RzdZa0p4MVhEdHhvakluNEczbTE4N1g4Qmp1ZFplb25LRzVsMDNSWExlckxLaDM0YmxGZWtCa01nOWhGcHBtNE1YS0E0czVLLVloYkRFMXZCbGZvT2xRWnBVLVlQeTBnM1dvUnlmbWtMX19PMlJiLTNBdm9FUnhIdTFsMGY2WDdBbi0xNndLMmZJMzZkVGJ2RlRwSjhmd2FQTVUtc2lXZlo5Wk15dnpGZ1pXZWFEUnRNS1JLSlNmZjlqbmM1NGFIMGQ1M1NCeDc3Yml2RVhobDlrOHVWT0xBYWR4NVRB?oc=5",
-          "source": "The Hindu",
-          "published": "01 Nov 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Andhra goes ahead with Kotia local body polls despite Odisha’s plea in Supreme Court - The Hindu",
-          "summary": "Andhra goes ahead with Kotia local body polls despite Odisha’s plea in Supreme Court The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMlU4dmprUHFTbndXV2RRUTJrTmZqRDJoNVlrLWJ5SnJ6VlFKbGpJMHl4YnZyRUNHQmkzTzNVeGV2SjA4aS1USXBabW10dmdPNVF1WFJwem5qbmlqUHBfbGx5Y2otbXVXS0psMU1UQXJwRHNLNjZfc1c5LVRiRDV3azhvbDltZUZRN0NBaHZHNWNYOHY5UE1EelhYYmhiWWEybzZJVEwzRFVMT2NEYkRhRzVtTDBQNS1oZll6WEVsVUs3SVp2VFVlT1JWQ0ctTXVqVUpFS2k0aHNhSnNKc1JqTVRYTmlfTTFzSm9FWUJn0gH0AUFVX3lxTE5PMFdJMjVDaEdIdkNNS3lrSjB1VDVSMDk0M1NncmRIZF81QnN5TnpLZWEyTlVPTkxTYXd3aHdTdU1IRmI4eFExNmdEWkF6ZE9kX0tLdzhkeFV5UWUxOWEyNkF4eXZ5WjZxcDJjNWhkMThCMlRqYXQ1VVRHVVZwU3BxQXBncExyQzFYYU51dk9wS3ljRVVxNko2VFRsNWpBeDJHZEpXb3hKc3RVM0xqTjlDemQxOGdTVWZIVHF0Y3pXUEpHNjBuZnVuaEUxcVpYNVVrVFZmREZnQ3FsLU56b3B3OEhVMXFDc2twcVF6YXlydzZRaU4?oc=5",
-          "source": "The Hindu",
-          "published": "02 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
