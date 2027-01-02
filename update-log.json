@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "02 Jan 2027, 10:39:11 PM IST",
+  "updated_at_ist": "03 Jan 2027, 03:07:05 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "03 Jan 2027, 03:07:05 AM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign\n\n#burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV - Facebook",
+          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #apelections2026 #cmchandrababu #pawankalyan #apbodyelections #RTV Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ1dPeFphWEROYkx1ZW5pSFFFMnBNSml1RnJLcDNGcGoyd0tNODN3MlE3R0dpMUFVeHJYTzRRbXo4X2FJWXpDWkZCdTUyaFl0akwtLXpZaGNhVHJOSGNmWFhkZ1pZTHAxcWFkZFpsU1N3d1FlamJnOUZIUXFJdGp2aUdmOVdzRGVhT253dTJKUVJvc3lzTE9xQ2ZXZlphWG5neERZSWdjdTY4aHZmeTc3Z05hT1YzNUZiMVVveW9vYzRBejhaU2VNdVpGb0ZBM0hvTHU1WFBtYk1wa19zVzNj?oc=5",
+          "source": "Facebook",
+          "published": "01 Nov 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh reschedules MPTC, ZPTC polling to November 5 - Telangana Today",
+          "summary": "Andhra Pradesh reschedules MPTC, ZPTC polling to November 5 Telangana Today",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEo2WU1PZTZPQ3IwVnhtMlNqbC1FS1Nwa2ZIdlJCQndha1dOWDFUZ1cxZG9aZGM5QkZYMDNjNklMZ3pCSGcxVmhXaTBLZXB0Mk9Zd0tQanZoTzNvWTNCdDZqbUlWZUlxb2ZpRWRWc25CajhheHd6d2hwMDN3SU5OU0hLdHE1MlctNm8yZkZB?oc=5",
+          "source": "Telangana Today",
+          "published": "28 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "02 Jan 2027, 10:39:11 PM IST",
       "baseline": false,
@@ -5868,25 +5897,6 @@
           "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMnUyR3EzU3J3RDhTS3VuS1hKWjVRZDRXZW1RYnd6S3dFODI1YWNhbEVnX3dya0F6VUMzOGN4bkVXVEpEd2dPX0pqeDVvWmNsQTV0MG14YWtwaERoRGNEMG5NZXhfcGhqZ0s1aW8td2ZsRWJOdHdxUzAwMC1zMnFMWFhpUXRRcnB1U1lPbkVMVzl5bnJXVk8wM2JvMkkzVTQwQkxaVzV2ekNNVWgtWUo3U3RBVFZ4eU9wWDI3aXFibEZkckQ4dUt0RUdlLVFydFRPWXZhMV8wSHJyNVV4eHUzWmowd3BOZTRwdUFHcWVaN3FoNnBwU244TUJJSGdHMkV5cGFrR3kxcVQ5dG5ramJoUFlR0gGYAkFVX3lxTE9pOXRvQTFRZnVxZ3QyRVgxaVdOVjV5ZDF4VG5feVJmendDUHEzZ2hNY21GaWc2T1FsVm9pZEd1YUtQbUJCMW9ib2dPTjlmZWExdDVsREJOLWZlZjNHVVZvaHR1ZVc2ME1sLWRDNVJYeW8weEtuR01CNDZYZTZYamp2NFNTSnFkTGJIZUZqeWRIUDlrY2ZZclI4UWN6YmFyUENXeE0xN2lJT0JoRUVObHBhaUdoeXVkVkpoTGViMXZnUEczNUYzSGF6MlpDT3lBZ1pVOEJjZzNwRDVDYWp5T0xHdE5QTGFBbVpEYmszZEJnUXlXbzQ0dG9XSmtBR2hmU2ZjUzJNMWU2SEVMeXZwbmdyRnNtZHkyNVc?oc=5",
           "source": "The Hindu",
           "published": "23 Oct 2026, 07:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "19 Dec 2026, 07:08:40 PM IST",
-      "baseline": false,
-      "new_count": 1,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "CM Chandrababu sets 2047 goal for ‘Swarnandhra Pradesh’ - The Hans India",
-          "summary": "CM Chandrababu sets 2047 goal for ‘Swarnandhra Pradesh’ The Hans India",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWJXZmt6Q1NJZUpHbU1GdUVrTUt0OW9pYkU2LTMtNnZaZVMxUzE5c0lNZElLOWg2ODlDQ3BqWURiMmlPN2VsVWJJblM5a2wzcmFfZXY3QVYwYW5Xa0F4b1p0amZwUkdDd0hMd04tRVZlckU3eFl3S3lIZ1RTLTlnWWtZamxIbjVDVUs1NVdHYjBZRUg0LUh3Ynhjd0dxbzdiVE5LQVNKX3jSAa4BQVVfeXFMTWI2Nm9TM0JKOWtidHdPRFVXb0JQcEhwZmFrZGY0UjA1YXZUU0oxUnhfTzJlYVNycGdyWkZpTFVyX0lTQ2owSWx2LUxNUTNGY1p6XzJJWldBcUk1TUROazZKVjB1WUZkWmN4bWZNUHM1UTVhVW5YQmJ4QXB1YjRUeUNTZlQxaVRNeDVNc2NGLTZiNlRUTEtEb1BaQVpsYXdhV1VjbkJrdW5icUNreDd3?oc=5",
-          "source": "The Hans India",
-          "published": "19 Dec 2026, 11:29 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
