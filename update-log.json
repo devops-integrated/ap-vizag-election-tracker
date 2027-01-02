@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "02 Jan 2027, 04:56:59 AM IST",
+  "updated_at_ist": "02 Jan 2027, 09:06:50 AM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "02 Jan 2027, 09:06:50 AM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "AP's new sarpanches, panchayat secretaries lock horns over funds - The New Indian Express",
+          "summary": "AP's new sarpanches, panchayat secretaries lock horns over funds The New Indian Express",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDlGZ3F1bTN3RGl1dUZsUDJXTndLWjg1eUhXZWd0MTR6cGlNMmVZQXFKQzlLYWR4N0hUOGt1NTcyeTlMTGNJNFVjTDJPcnNFVFBWeUk3ZlM0VXctSnJqWTZWbE14bEJhRE9udlJoVi1neDRaZDNwaFdfOVBBOTR0S0NfVmFDd0wwbmJHQjNWcnpIUVJZRDNIZzVQRG5Edjh2TjhWXzJGVnZzLVV0UHBWa1lDX1F0X0FwY3dQWHlrVHRiZVJHS1BwTNIB1gFBVV95cUxPWm04a05jLVFNOTgzZWpuenpOM05PUkdkVTVEaTV3TVpXNEktWDk5YW9PVER5TERpaHVRSzNsZVZyMGtVMFEzUlFONWNOOXVfZ2xMZzVxbmd5eTNXUk94dEZoOG1xemxvYVlKX2JHTm04QzhNNWNqZEZJTXVZMmJUTFluajdRbU00NmtxNXd3WjJTZi1rLU5VcjlkVG1tWWJOYVMyT2JSamMyTGx3QVFDN2t6Z0xaYk9JMVh5Snc5QjJjUHhwVjRMcm1wdUFQN3JadDV1OGFn?oc=5",
+          "source": "The New Indian Express",
+          "published": "28 Dec 2026, 03:28 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order - The News Mill",
+          "summary": "Andhra Pradesh halts 100 urban local body polls after Supreme Court order The News Mill",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORXoxVGpLU3djRnE0R0hYWDM0QTRmM1VtRjc2MDhYZ2NtUTY3VDYwb1VzZDNlU1Y4NldsOHhRdWVJYWdVREhQblJHNlo0Nm95R1dBMDVPV1JpOW93YTdnc05mS3lsT1JtdG5HLTlZWVB2RkVhWWI5cm5hSTgzLVJRdG1wQ2pvTGVHNjBSSlp6aEZxamp5SzcyVlUxMFl2eE9NdVFjTDktcGNMTlUzekkyeFZNTk0tRFB2NzZkVg?oc=5",
+          "source": "The News Mill",
+          "published": "22 Oct 2026, 07:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "02 Jan 2027, 04:56:59 AM IST",
       "baseline": false,
@@ -5874,14 +5903,6 @@
         }
       ],
       "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "19 Dec 2026, 04:41:25 AM IST",
-      "baseline": false,
-      "new_count": 0,
-      "total_items": 100,
-      "new_items": [],
-      "note": "Check completed; no additional feed items detected."
     }
   ]
 }
