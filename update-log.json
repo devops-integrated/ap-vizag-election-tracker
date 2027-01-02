@@ -1,8 +1,37 @@
 {
-  "updated_at_ist": "02 Jan 2027, 04:17:58 PM IST",
+  "updated_at_ist": "02 Jan 2027, 10:39:11 PM IST",
   "update_frequency": "Scheduled approximately every 5 minutes; the app checks the published feed every 2 minutes",
   "comparison_note": "New means newly present in the collected feed compared with the previous successful run; it does not mean independently fact-checked.",
   "runs": [
+    {
+      "checked_at_ist": "02 Jan 2027, 10:39:11 PM IST",
+      "baseline": false,
+      "new_count": 2,
+      "total_items": 100,
+      "new_items": [
+        {
+          "title": "Andhra Pradesh Election Results 2026: Who Is Leading? Check TDP, JSP, BJP And YSRCP Candidates, Latest Trends And LIVE Updates - Jagran Josh",
+          "summary": "Andhra Pradesh Election Results 2026: Who Is Leading? Check TDP, JSP, BJP And YSRCP Candidates, Latest Trends And LIVE Updates Jagran Josh",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT2RlSERqWGdWUm9TYjBMckhQb00zVFN0Vk1weFhrQU9ZWE1VaHBPalhOTzJ5UWZMbDdZMG9rY1U0X0dhbDZ1OVpJMk5yY2tJbHNFSXJDb1lISjNQTGdyYUctOVZRQmhJRDNEbjBXamNCekswc3E2U3pGRFVjS1pKakJTdGxNaDd2OVR0MTVPRjRlQWZRb0FjTjdCMG51MloyaFJLSmdRTDg1azAyWlRuZFBPZnNfdDkyTUNFOXh6SnJIVUczWXhOQzAyeGRuUkx4aGdyTXNiOGZValZxcTFPMHZpZWJNZFJucjhoTG9ySzBLaUxCQ1BMbEFoUVp6QjhmcHRDWl9oSFZwclE?oc=5",
+          "source": "Jagran Josh",
+          "published": "04 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        },
+        {
+          "title": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign\n\n#burradivyasunitharaju #zptccandidate #peddapuram #pawankalyan #janasenaparty #apelections2026 - Facebook",
+          "summary": "Peddapuram ZPTC Candidate, Dr. Burra Divya Sunitha Raj's Election Campaign #burradivyasunitharaju #zptccandidate #peddapuram #pawankalyan #janasenaparty #apelections2026 Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR1Nmd3VkLUc3RnhxTjd1QWZ6Xy1laTlBX09ncVh6UHptZjM4ZjlZSEgzdXBLU3NUQjM5RnNTMGVYM2NOUmxGLUdxci1QWWo3RjBLdE9PTkVDMDJqRl81TGxHblluc1M0REJ3MXVVTDBmNmNzX2VWS2N6RnNDUFkzb1lQQ3YwYjFueTlWNGJhODJ6M2doQU1LQXhzR0ltdno1dnktY0lhUkpYV0VMWVRWWUwtMFVLT3p1c2lWZTVteC14RVVXbGJkc0hrRmJQcmt6M3ZSSldDbzJRRXEyRVZr?oc=5",
+          "source": "Facebook",
+          "published": "02 Nov 2026, 08:00 AM UTC",
+          "feed": "Andhra Pradesh elections",
+          "status": "Reported",
+          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
+        }
+      ],
+      "note": "New feed items compared with the previous successful run."
+    },
     {
       "checked_at_ist": "02 Jan 2027, 04:17:58 PM IST",
       "baseline": false,
@@ -5858,35 +5887,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWJXZmt6Q1NJZUpHbU1GdUVrTUt0OW9pYkU2LTMtNnZaZVMxUzE5c0lNZElLOWg2ODlDQ3BqWURiMmlPN2VsVWJJblM5a2wzcmFfZXY3QVYwYW5Xa0F4b1p0amZwUkdDd0hMd04tRVZlckU3eFl3S3lIZ1RTLTlnWWtZamxIbjVDVUs1NVdHYjBZRUg0LUh3Ynhjd0dxbzdiVE5LQVNKX3jSAa4BQVVfeXFMTWI2Nm9TM0JKOWtidHdPRFVXb0JQcEhwZmFrZGY0UjA1YXZUU0oxUnhfTzJlYVNycGdyWkZpTFVyX0lTQ2owSWx2LUxNUTNGY1p6XzJJWldBcUk1TUROazZKVjB1WUZkWmN4bWZNUHM1UTVhVW5YQmJ4QXB1YjRUeUNTZlQxaVRNeDVNc2NGLTZiNlRUTEtEb1BaQVpsYXdhV1VjbkJrdW5icUNreDd3?oc=5",
           "source": "The Hans India",
           "published": "19 Dec 2026, 11:29 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        }
-      ],
-      "note": "New feed items compared with the previous successful run."
-    },
-    {
-      "checked_at_ist": "19 Dec 2026, 01:19:33 PM IST",
-      "baseline": false,
-      "new_count": 2,
-      "total_items": 100,
-      "new_items": [
-        {
-          "title": "Andhra Pradesh ULB Elections 2026: NDA sweeps civic polls, wins 79 of 87 municipalities; TDP dominates - Organiser",
-          "summary": "Andhra Pradesh ULB Elections 2026: NDA sweeps civic polls, wins 79 of 87 municipalities; TDP dominates Organiser",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEZsU1hfRmp4THRMalBZRGdoY1h2aUt0RGVqakc0RXpuRTlKLUZlVVhiMmlINWtJRnp6Zmg3OERFcmd5bTFQWGJWUFpyWjZ1bFgyVnBvVm5KWnF1LVZwV3A3WlhBeC1WOW1BVmhXNkZwc3o5dS1VSmdMWWI4MnZqWFpYMTJkbGR3N1ljU0dXZ1NxYk9DNzZiclZjb214eGlhVlp2WE1MaFJ0UXBhSUQtcWJQY2J3SUk5bWh1dmlnNDJMMUNScHBSbHNzMVF6dTR3Ql9mVzFmZUxkeENqOERNS1VGd9IB6AFBVV95cUxNa0hha25IZzhwbF9RZ3gtTURLLUtjVWJIQXQ1V25OTERNd3gtTll2ekhLTnc2NGVUcTNvSEgtdks3NDV0VDRxbHpESkpkcVpaVEtIQVU5ZHQxa0lzcnU2UEdQaHNLMVZHQktWZlNtdC1FWmZCSlE0WGhOV2pubC1KanY0QTkwTllaZURxOEtTcmNCRnpXUjRwNFd4cTZPMTRVNXNGaG80SmxobkVtRE94R1ZyOW5CNHR5Q25Xc01IeEF0RnVVNzRHRTVBV0FCMVBDbkl1X3otNUNpSUhpRFhEeE1iUU5kbUR1?oc=5",
-          "source": "Organiser",
-          "published": "04 Nov 2026, 08:00 AM UTC",
-          "feed": "Andhra Pradesh elections",
-          "status": "Reported",
-          "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
-        },
-        {
-          "title": "Vote counting underway in 92 urban local bodies across Andhra Pradesh - The Pioneer",
-          "summary": "Vote counting underway in 92 urban local bodies across Andhra Pradesh The Pioneer",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOem1idmJiX01TSmgtN3Q2eHhSWmtLR3EtVWRnamxHS3BfbUZwclNTLWtoS3RFdEhpZXpyOG9haGh1X09XdXJucjZkYjFmRm8wTjdPWkJ6RTlSWFJ0ZnhFX0FOVFJiekpEaGR0bzNCQXpubURlbEpTQjFMTnFuQm5CbUxnXzJoRE9sNmfSAZcBQVVfeXFMTldqNVJDYTJ6c3JFX1FQTFZNZk9CT0RyaVNiTy1TY3FfR2dVOGh5NFdMaFdLR1pvZk1DT0l5TXE1Y2xnaTlHSy1qWE5FQmlDVHkzMUJRVHJFU3l4N2ZwQzUzd1hiWEJrLXlQQktKd2Zhdm5OMmdteWNVWTNZSllWMk5TWjJEbDhfR3F6dHVObFVvcUJNZlIwOA?oc=5",
-          "source": "The Pioneer",
-          "published": "03 Nov 2026, 08:00 AM UTC",
           "feed": "Andhra Pradesh elections",
           "status": "Reported",
           "note": "Summary based on the publisher's RSS description; allegations are attributed to the report and are not treated as proven."
